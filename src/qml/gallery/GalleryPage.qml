@@ -734,7 +734,8 @@ Kirigami.ScrollablePage {
         function calculateThumbnailPriority(delegate: Item): int {
             const distance = Math.abs(delegate.index - gridView.currentIndex);
             const isAfter = delegate.index > gridView.currentIndex;
-            return (distance * 2) - (isAfter ? 1 : 0);
+            const coveredPenalty = page.mainWindow.pageStack.layers.depth > 1 ? 1000000 : 0;
+            return coveredPenalty + (distance * 2) - (isAfter ? 1 : 0);
         }
 
         Drag.dragType: Drag.Automatic
