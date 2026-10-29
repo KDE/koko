@@ -663,7 +663,7 @@ Kirigami.Page {
         }
 
         onCurrentItemChanged: {
-            if (currentItem) {
+            if (currentItem && root.modelReady) {
                 root.url = currentItem.url;
             }
             zoomBox.updateDisplayedZoom();
@@ -674,6 +674,10 @@ Kirigami.Page {
             width: ListView.view.width
             height: ListView.view.height
             visible: {
+                if (!root.modelReady) {
+                    return false;
+                }
+
                 if (ListView.isCurrentItem) {
                     return true;
                 }
