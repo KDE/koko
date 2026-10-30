@@ -148,10 +148,6 @@ Kirigami.ScrollablePage {
     property int pendingMediaViewIndex: -1;
 
     function openMediaViewPage(url) {
-        if (page.isTrashView) {
-            return;
-        }
-
         const mediaViewPage = page.mainWindow.pageStack.layers.push(Qt.resolvedUrl("MediaViewPage.qml"), {
             navigationActions: page.navigationActions,
             mainWindow: page.mainWindow,

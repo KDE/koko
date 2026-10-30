@@ -154,7 +154,7 @@ Kirigami.Page {
             AC.ActionCollection.action: "EditImage"
             AC.ActionCollection.collection: "org.kde.koko.mediaview"
 
-            visible: (listView.currentItem && listView.currentItem.type === Koko.FileInfo.RasterImageType) || (imagePlaceholder && imagePlaceholder.type === Koko.FileInfo.RasterImageType)
+            visible: !root.url.toString().startsWith("trash:") && ((listView.currentItem && listView.currentItem.type === Koko.FileInfo.RasterImageType) || (imagePlaceholder && imagePlaceholder.type === Koko.FileInfo.RasterImageType))
             enabled: mainWindow.pageStack.layers.depth < 3
             onTriggered: {
                 const sourceUrl = root.url;
