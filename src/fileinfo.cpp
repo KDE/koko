@@ -22,13 +22,16 @@
 #include <QTemporaryDir>
 #include <QThreadPool>
 
+#include <KFileItem>
 #include <KIO/FileCopyJob>
 #include <KIO/StatJob>
 #include <KProtocolInfo>
+#include <KProtocolManager>
 
 struct FileInfoCacheEntry {
     QUrl source;
     QUrl localSource;
+    bool writable = false;
     QString mimeType;
     FileInfo::Type type = FileInfo::UnknownType;
     int width = -1;
@@ -51,8 +54,8 @@ public:
     std::shared_ptr<FileInfoCacheEntry> get(const QUrl &url);
 
     void read(const QUrl &url);
-    void download(const QUrl &url);
-    void startReading(const QUrl &url, const QUrl &localUrl);
+    void download(const QUrl &url, bool writable);
+    void startReading(const QUrl &url, const QUrl &localUrl, bool writable);
     void readingFinished(const QUrl &url, std::shared_ptr<FileInfoCacheEntry> entry);
     void upload(const QUrl &url, FileInfo *requester);
     void startUpload(const QUrl &url, const QUrl &localUrl);
@@ -77,12 +80,14 @@ class FileInfoRunnable : public QRunnable
 public:
     QUrl source;
     QUrl localSource;
+    bool writable = false;
 
     void run() override
     {
         auto entry = std::make_shared<FileInfoCacheEntry>();
         entry->source = source;
         entry->localSource = localSource;
+        entry->writable = writable;
 
         QMimeDatabase db;
         auto mimeType = db.mimeTypeForFile(localSource.toLocalFile(), QMimeDatabase::MatchContent);
@@ -186,27 +191,23 @@ void FileInfoCache::read(const QUrl &url)
     pending.insert(url);
 
     if (url.isLocalFile()) {
-        startReading(url, url);
+        startReading(url, url, KProtocolManager::supportsWriting(url) && KFileItem(url).isWritable());
         return;
     }
 
-    if (KProtocolInfo::protocolClass(url.scheme()) == QLatin1String(":local")) {
-        auto job = KIO::mostLocalUrl(url, KIO::HideProgressInfo);
-        connect(job, &KJob::result, this, [this, url, job]() {
-            const QUrl localUrl = job->error() ? QUrl() : job->mostLocalUrl();
-            if (localUrl.isLocalFile()) {
-                startReading(url, localUrl);
-            } else {
-                download(url);
-            }
-        });
-        return;
-    }
-
-    download(url);
+    auto job = KIO::stat(url, KIO::HideProgressInfo);
+    connect(job, &KJob::result, this, [this, url, job]() {
+        const bool writable = !job->error() && KProtocolManager::supportsWriting(url) && KFileItem(job->statResult(), url).isWritable();
+        const QUrl localUrl = !job->error() && KProtocolInfo::protocolClass(url.scheme()) == QLatin1String(":local") ? job->mostLocalUrl() : QUrl();
+        if (localUrl.isLocalFile()) {
+            startReading(url, localUrl, writable);
+        } else {
+            download(url, writable);
+        }
+    });
 }
 
-void FileInfoCache::download(const QUrl &url)
+void FileInfoCache::download(const QUrl &url, bool writable)
 {
     if (!downloadDir.isValid()) {
         qWarning() << "Could not create a temporary directory to download" << url;
@@ -224,7 +225,7 @@ void FileInfoCache::download(const QUrl &url)
     const QUrl localUrl = QUrl::fromLocalFile(dir.filePath(url.fileName()));
 
     auto job = KIO::file_copy(url, localUrl, -1, KIO::Overwrite | KIO::HideProgressInfo);
-    connect(job, &KJob::result, this, [this, url, localUrl, job, dir = std::move(dir)]() mutable {
+    connect(job, &KJob::result, this, [this, url, localUrl, writable, job, dir = std::move(dir)]() mutable {
         if (job->error()) {
             qWarning() << "Could not download" << url << ":" << job->errorString();
             dir.remove();
@@ -232,15 +233,16 @@ void FileInfoCache::download(const QUrl &url)
             return;
         }
 
-        startReading(url, localUrl);
+        startReading(url, localUrl, writable);
     });
 }
 
-void FileInfoCache::startReading(const QUrl &url, const QUrl &localUrl)
+void FileInfoCache::startReading(const QUrl &url, const QUrl &localUrl, bool writable)
 {
     auto runnable = new FileInfoRunnable;
     runnable->source = url;
     runnable->localSource = localUrl;
+    runnable->writable = writable;
     threadPool.start(runnable);
 }
 
@@ -381,6 +383,11 @@ QUrl FileInfo::localSource() const
     }
 
     return m_info->localSource;
+}
+
+bool FileInfo::isWritable() const
+{
+    return m_info && m_info->source == m_source && m_info->writable;
 }
 
 void FileInfo::upload(const QUrl &url)

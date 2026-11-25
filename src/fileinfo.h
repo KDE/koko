@@ -69,6 +69,9 @@ public:
     QUrl localSource() const;
     Q_SIGNAL void localSourceChanged();
 
+    Q_PROPERTY(bool writable READ isWritable NOTIFY localSourceChanged)
+    bool isWritable() const;
+
     Q_INVOKABLE void upload(const QUrl &url);
     Q_SIGNAL void uploaded(const QUrl &url);
     Q_SIGNAL void uploadFailed(const QUrl &url, const QString &backupPath);
