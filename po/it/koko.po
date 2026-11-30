@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-20 01:07+0000\n"
-"PO-Revision-Date: 2026-11-11 15:28+0100\n"
+"PO-Revision-Date: 2026-11-22 08:34+0100\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -991,13 +991,13 @@ msgstr "Inverti i contenuti multimediali selezionati"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Show File Names"
-msgstr ""
+msgstr "Mostra i nomi dei file"
 
 #: qml/ActionCollection.qml:41
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Toggle the visibility of file names"
-msgstr ""
+msgstr "Mostra o nascondi i nomi dei file"
 
 #: qml/ActionCollection.qml:48
 #, kde-format
@@ -2007,19 +2007,19 @@ msgstr "Tutti i contenuti multimediali"
 #, kde-format
 msgctxt "@info: button's text"
 msgid "Hide sidebar"
-msgstr ""
+msgstr "Nascondi la barra laterale"
 
 #: qml/Sidebar.qml:361
 #, kde-format
 msgctxt "@info: tooltip"
 msgid "Show sidebar"
-msgstr ""
+msgstr "Mostra la barra laterale"
 
 #: qml/Sidebar.qml:361
 #, kde-format
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
-msgstr ""
+msgstr "Nascondi la barra laterale"
 
 #~ msgctxt "@info:tooltip, %1 is a size in pixels"
 #~ msgid "%1 px"
