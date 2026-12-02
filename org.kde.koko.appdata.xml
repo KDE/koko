@@ -167,6 +167,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
         <heading xml:lang="pt-BR">Novas funcionalidades</heading>
         <heading xml:lang="ru">Новые возможности</heading>
         <heading xml:lang="sk">Nové funkcie</heading>
+        <heading xml:lang="sl">Nove zmožnosti</heading>
         <heading xml:lang="uk">Нові можливості</heading>
         <heading xml:lang="zh-TW">新功能</heading>
         <ul>
@@ -183,6 +184,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Visualização "Todas as fotos"</li>
           <li xml:lang="ru">Режим «Все фотографии»</li>
           <li xml:lang="sk">Zobrazenie „Všetky fotky“</li>
+          <li xml:lang="sl">Pogled "Vse fotografije"</li>
           <li xml:lang="uk">Режим перегляду «Усі фотографії»</li>
           <li>Rename items</li>
           <li xml:lang="ar">تغيير التّسمية</li>
@@ -198,6 +200,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Renomear itens</li>
           <li xml:lang="ru">Переименование элементов</li>
           <li xml:lang="sk">Premenovanie položiek</li>
+          <li xml:lang="sl">Preimenuj elemente</li>
           <li xml:lang="uk">Перейменування об'єктів</li>
           <li xml:lang="zh-TW">重新命名項目</li>
           <li>Show standard "properties" window</li>
@@ -213,6 +216,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Exibir a janela padrão de “propriedades”</li>
           <li xml:lang="ru">Показ стандартного окна «Свойства»</li>
           <li xml:lang="sk">Zobrazenie štandardného okna „vlastnosti“</li>
+          <li xml:lang="sl">Prikaže standardno okno "lastnosti"</li>
           <li xml:lang="uk">Показ стандартного вікна «Властивості»</li>
           <li>Cut &amp; paste items</li>
           <li xml:lang="ar">اقطع والصق العناصر</li>
@@ -228,6 +232,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Recortar e colar itens</li>
           <li xml:lang="ru">Вырезание и вставка элементов</li>
           <li xml:lang="sk">Vystrihnutie a vloženie položiek</li>
+          <li xml:lang="sl">Izreži in prilepi elemente</li>
           <li xml:lang="uk">Вирізання і вставлення об'єктів</li>
           <li xml:lang="zh-TW">剪下與貼上項目</li>
           <li>"Fit" and "Fill" zoom modes</li>
@@ -243,6 +248,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Modos de zoom “Ajustar” e “Preencher”</li>
           <li xml:lang="ru">Режимы масштабирования «Вместить» и «Заполнить»</li>
           <li xml:lang="sk">Režimy zväčšenia „Prispôsobiť“ a „Vyplniť“</li>
+          <li xml:lang="sl">Načina povečave »Prilagodi« in »Zapolni«</li>
           <li xml:lang="uk">Режими масштабування «Підбір» і «Заповнення»</li>
           <li>Drag-and-drop</li>
           <li xml:lang="ar">السحب والإفلات</li>
@@ -258,6 +264,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Arrastar e soltar</li>
           <li xml:lang="ru">Перетаскивание</li>
           <li xml:lang="sk">Ťahanie a pustenie</li>
+          <li xml:lang="sl">Povleci in spusti</li>
           <li xml:lang="uk">Перетягування зі скиданням</li>
           <li xml:lang="zh-TW">拖放</li>
           <li>Adjustable brightness, contrast, and gamma for images</li>
@@ -274,6 +281,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Brilho, contraste e gama ajustáveis ​​para imagens</li>
           <li xml:lang="ru">Настройка яркости, контраста и гаммы изображений</li>
           <li xml:lang="sk">Nastaviteľný jas, kontrast a gama obrázkov</li>
+          <li xml:lang="sl">Nastavljiva svetlost, kontrast in gama slik</li>
           <li xml:lang="uk">Коригування яскравості, контрастності та гамми зображень</li>
           <li xml:lang="zh-TW">調整圖片亮度、對比、gamma 值</li>
           <li>Option for a neutral gray background</li>
@@ -290,6 +298,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Opção de fundo cinza neutro</li>
           <li xml:lang="ru">Возможность использовать нейтральный серый фон</li>
           <li xml:lang="sk">Možnosť neutrálneho sivého pozadia</li>
+          <li xml:lang="sl">Možnost nevtralnega sivega ozadja</li>
           <li xml:lang="uk">Можливість використання нейтрального сірого тла</li>
           <li xml:lang="zh-TW">提供中性灰色背景的選項</li>
           <li>Option for an app-specific color scheme</li>
@@ -306,6 +315,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Opção de um esquema de cores específico para o aplicativo</li>
           <li xml:lang="ru">Возможность задать отдельную цветовую схему для приложения</li>
           <li xml:lang="sk">Možnosť farebnej schémy špecifickej pre aplikáciu</li>
+          <li xml:lang="sl">Možnost barvne sheme, specifične za aplikacijo</li>
           <li xml:lang="uk">Можливість використання специфічної для програми схеми кольорів</li>
           <li xml:lang="zh-TW">讓 Koko 可以使用與系統不同的配色方案</li>
           <li>Open more than one instance of the app</li>
@@ -322,6 +332,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Abrir mais de uma instância do aplicativo</li>
           <li xml:lang="ru">Возможность открывать несколько экземпляров приложения</li>
           <li xml:lang="sk">Otvorenie viac ako jednej inštancie aplikácie</li>
+          <li xml:lang="sl">Odpre več primerkov aplikacije</li>
           <li xml:lang="uk">Можливість відкривати декілька екземплярів програми одночасно</li>
           <li xml:lang="zh-TW">為應用程式開啟多於一個實體</li>
         </ul>
@@ -339,6 +350,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
         <heading xml:lang="pt-BR">Melhorias significativas na interface do usuário</heading>
         <heading xml:lang="ru">Значительные улучшения интерфейса</heading>
         <heading xml:lang="sk">Výrazné vylepšenia používateľského rozhrania</heading>
+        <heading xml:lang="sl">Bistvene izboljšave uporabniškega vmesnika</heading>
         <heading xml:lang="uk">Значні удосконалення у інтерфейсі користувача</heading>
         <heading xml:lang="zh-TW">大幅改進使用者介面</heading>
         <ul>
@@ -356,6 +368,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Pressionar a barra de espaço reproduz e pausa vídeos</li>
           <li xml:lang="ru">Воспроизведение и приостановка видео клавишей «Пробел»</li>
           <li xml:lang="sk">Medzerník spúšťa a pozastavuje videá</li>
+          <li xml:lang="sl">S pritiskom na preslednico predvaja ali ustavi videoposnetke</li>
           <li xml:lang="uk">Натискання пробілу призводитиме до запуску відтворення і призупинення відтворення відео</li>
           <li xml:lang="zh-TW">用空白鍵播放或暫停影片</li>
           <li>Pressing Esc exits from the editing view</li>
@@ -372,6 +385,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Pressionar Esc sai da visualização de edição</li>
           <li xml:lang="ru">Выход из режима редактирования клавишей Esc</li>
           <li xml:lang="sk">Esc ukončí zobrazenie úprav</li>
+          <li xml:lang="sl">S pritiskom na tipko Esc zapusti pogled za urejanje</li>
           <li xml:lang="uk">Натискання Esc призводить до виходу з режиму редагування</li>
           <li xml:lang="zh-TW">用 Esc 離開編輯檢視</li>
           <li>Pressing F11 and Ctrl+Shift+F also enter and exit full screen mode, in addition to the
@@ -389,6 +403,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Pressionar F11 e Ctrl+Shift+F também permite entrar e sair do modo de tela cheia, além do atalho de tecla F já existente</li>
           <li xml:lang="ru">Полноэкранный режим теперь включается и выключается не только клавишей F, но и клавишей F11 или сочетанием Ctrl+Shift+F</li>
           <li xml:lang="sk">Klávesy F11 a Ctrl+Shift+F okrem existujúceho klávesu F tiež zapínajú a vypínajú režim celej obrazovky</li>
+          <li xml:lang="sl">Tipka F11 ter kombinacija tipk Ctrl+Shift+F omogočata vstop v celozaslonski način in izstop iz njega poleg že obstoječe bližnjice s tipko F</li>
           <li xml:lang="uk">Натискання F11 і Ctrl+Shift+F запускає і завершує роботу повноекранного режиму, на додачу до наявної клавіатурної прив'язки до клавіші F</li>
           <li xml:lang="zh-TW">除了目前的快捷鍵 F 以外，也可以用 F11 或 Ctrl+Shift+F 進入或離開全螢幕模式</li>
           <li>The previous visibility state of the controls is now remembered when entering and exiting
@@ -406,6 +421,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">O estado de visibilidade anterior dos controles agora é lembrado ao entrar e sair do modo de tela cheia</li>
           <li xml:lang="ru">При входе в полноэкранный режим и выходе из него теперь сохраняется прежнее состояние видимости элементов управления</li>
           <li xml:lang="sk">Predchádzajúci stav viditeľnosti ovládacích prvkov sa teraz pri prechode do režimu celej obrazovky a späť zapamätá</li>
+          <li xml:lang="sl">Prejšnje stanje vidnosti kontrolnikov se zdaj shrani ob vstopu v celozaslonski način in izstopu iz njega</li>
           <li xml:lang="uk">Тепер стан видимості елементів керування запам’ятовується під час переходу в повноекранний режим і виходу з нього</li>
           <li xml:lang="zh-TW">進入或離開全螢幕的時候會記住控制元件原本是否可見</li>
           <li>Pressing the Delete key trashes an image, with a visible option to undo it</li>
@@ -422,6 +438,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Pressionar a tecla Delete envia uma imagem para a lixeira, com uma opção visível para desfazer a ação</li>
           <li xml:lang="ru">Клавиша Delete перемещает изображение в корзину, а на экране появляется возможность отменить действие</li>
           <li xml:lang="sk">Kláves Delete presunie obrázok do koša s viditeľnou možnosťou vrátenia</li>
+          <li xml:lang="sl">S pritiskom na tipko Delete sliko premaknete v smetnjak, pri čemer je na voljo vidna možnost razveljavitve tega dejanja</li>
           <li xml:lang="uk">Натискання клавіші Delete пересуває зображення у смітник, причому існує можливість скасувати цю дію</li>
           <li xml:lang="zh-TW">用 Delete 鍵將圖片移到垃圾桶，並提供復原的功能</li>
           <li>Shortcuts for all actions in the editing view</li>
@@ -438,6 +455,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Atalhos para todas as ações na visualização de edição</li>
           <li xml:lang="ru">Комбинации клавиш для всех действий в режиме редактирования</li>
           <li xml:lang="sk">Klávesové skratky pre všetky akcie v zobrazení úprav</li>
+          <li xml:lang="sl">Bližnjice za vsa dejanja v pogledu urejanja</li>
           <li xml:lang="uk">Клавіатурні скорочення для всіх дій у режимі редагування</li>
           <li xml:lang="zh-TW">編輯器所有動作的快捷鍵</li>
           <li>You can get to the settings from the menu on the viewer page</li>
@@ -454,6 +472,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Você pode acessar as configurações a partir do menu na página de visualização</li>
           <li xml:lang="ru">Доступ к параметрам из меню на странице просмотра</li>
           <li xml:lang="sk">Do nastavení sa dostanete z ponuky na stránke prehliadača</li>
+          <li xml:lang="sl">Do nastavitev lahko dostopate prek menija na strani za ogled</li>
           <li xml:lang="uk">До параметрів роботи програми можна перейти за допомогою меню на сторінці перегляду</li>
           <li xml:lang="zh-TW">從檢視器頁面的選單可以開啟設定</li>
           <li>Images smaller than the viewport are scaled up fit within it by default</li>
@@ -470,6 +489,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Imagens menores que a viewport são, por padrão, redimensionadas para caber nela</li>
           <li xml:lang="ru">Изображения меньше области просмотра по умолчанию увеличиваются до её размеров</li>
           <li xml:lang="sk">Obrázky menšie ako zobrazovacia plocha sa predvolene zväčšia, aby ju vyplnili</li>
+          <li xml:lang="sl">Slike, ki so manjše od vidnega polja, se privzeto povečajo, da se vanj prilegajo</li>
           <li xml:lang="uk">Зображення, менші за область перегляду, типово масштабуються так, щоб уміститися у  ній</li>
           <li xml:lang="zh-TW">小於檢視埠的圖片預設會放大以符合顯示</li>
           <li>You can independently scroll the thumbnail strip</li>
@@ -486,6 +506,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Você pode rolar a faixa de miniaturas de forma independente</li>
           <li xml:lang="ru">Возможность независимо прокручивать полосу миниатюр</li>
           <li xml:lang="sk">Pás miniatúr sa dá posúvať nezávisle</li>
+          <li xml:lang="sl">Neodvisno lahko pomikate trak z sličicami</li>
           <li xml:lang="uk">Ви можете незалежно гортати стрічку мініатюр</li>
           <li xml:lang="zh-TW">讓縮圖列可以獨立捲動</li>
           <li>More natural text in the sharing notification</li>
@@ -502,6 +523,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Texto mais natural na notificação de compartilhamento</li>
           <li xml:lang="ru">Более естественный текст уведомления об отправке</li>
           <li xml:lang="sk">Prirodzenejší text v oznámení o zdieľaní</li>
+          <li xml:lang="sl">Bolj naravno besedilo v obvestilu o deljenju</li>
           <li xml:lang="uk">Більш природний текст у сповіщенні про надання доступу</li>
           <li xml:lang="zh-TW">讓分享通知的文字更自然</li>
           <li>Fewer separator lines in toolbars</li>
@@ -518,6 +540,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Menos linhas separadoras nas barras de ferramentas</li>
           <li xml:lang="ru">Меньше разделительных линий на панелях инструментов</li>
           <li xml:lang="sk">Menej oddeľovacích čiar na paneloch nástrojov</li>
+          <li xml:lang="sl">Manj ločilnih črt v orodnih vrsticah</li>
           <li xml:lang="uk">Менше ліній-роздільників на панелях інструментів</li>
           <li xml:lang="zh-TW">工具列減少使用分隔線</li>
         </ul>
@@ -535,6 +558,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
         <heading xml:lang="pt-BR">Correções de bugs importantes</heading>
         <heading xml:lang="ru">Значительные исправления ошибок</heading>
         <heading xml:lang="sk">Výrazné opravy chýb</heading>
+        <heading xml:lang="sl">Pomembni popravki napak</heading>
         <heading xml:lang="uk">Виправлення значних вад</heading>
         <heading xml:lang="zh-TW">顯著錯誤修正</heading>
         <ul>
@@ -552,6 +576,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Não é mais possível abrir várias visualizações de edição de imagem sobrepostas pressionando Ctrl+E repetidamente</li>
           <li xml:lang="ru">Повторное нажатие Ctrl+E больше не открывает несколько перекрывающихся окон редактирования изображения</li>
           <li xml:lang="sk">Opakovaným stláčaním Ctrl+E sa už nedá otvoriť viacero prekrývajúcich sa zobrazení úprav obrázka</li>
+          <li xml:lang="sl">Z večkratnim pritiskanjem tipk Ctrl+E ni več mogoče odpreti več prekrivajočih se pogledov za urejanje slik</li>
           <li xml:lang="uk">Більше не можна відкривати кілька перекритих вікон редагування зображень шляхом багаторазового натискання Ctrl+E</li>
           <li xml:lang="zh-TW">修正重複按 Ctrl+E 會開啟多個重疊的圖片編輯檢視的問題</li>
           <li>Thumbnails refresh when the source image is updated elsewhere</li>
@@ -568,6 +593,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">As miniaturas são atualizadas quando a imagem de origem é alterada em outro local</li>
           <li xml:lang="ru">Миниатюры обновляются при изменении исходного изображения в другом месте</li>
           <li xml:lang="sk">Miniatúry sa obnovia, keď sa zdrojový obrázok aktualizuje inde</li>
+          <li xml:lang="sl">Predogledne sličice se osvežijo, ko se izvorna slika posodobi drugje</li>
           <li xml:lang="uk">Мініатюри оновлюються, коли базове зображення змінюється в іншому місці</li>
           <li xml:lang="zh-TW">來源圖片在其他地方被改變時縮圖會重新整理</li>
           <li>Editing images with square brackets in their names now works</li>
@@ -584,6 +610,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">Agora é possível editar imagens que contenham colchetes em seus nomes</li>
           <li xml:lang="ru">Исправлено редактирование изображений с квадратными скобками в именах</li>
           <li xml:lang="sk">Úprava obrázkov s hranatými zátvorkami v názve teraz funguje</li>
+          <li xml:lang="sl">Urejanje slik, ki imajo v imenih oglate oklepaje, zdaj deluje</li>
           <li xml:lang="uk">У новій версії працює редагування зображень, у назвах яких є квадратні дужки</li>
           <li xml:lang="zh-TW">修正無法編輯名稱含有中括號的圖片的問題</li>
           <li>Cropping is now accessible on mobile and with small window sizes</li>
@@ -600,6 +627,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="pt-BR">O recorte agora está disponível em dispositivos móveis e com janelas de tamanho reduzido</li>
           <li xml:lang="ru">Кадрирование теперь доступно на мобильных устройствах и при небольших размерах окна</li>
           <li xml:lang="sk">Orezávanie je teraz dostupné na mobiloch a pri malých oknách</li>
+          <li xml:lang="sl">Obrezovanje je zdaj dostopno na mobilnih napravah in z majhnimi okni</li>
           <li xml:lang="uk">Обрізання тепер доступне на мобільних пристроях і за невеликим розміром вікна</li>
           <li xml:lang="zh-TW">修正行動版或小視窗無法使用裁切功能的問題</li>
         </ul>
