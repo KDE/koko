@@ -30,6 +30,7 @@ public:
 
 Q_SIGNALS:
     void droppedThumbnail(const QUrl &url);
+    void droppedThumbnails();
 
 private:
     explicit ThumbnailManager(QObject *parent = nullptr);
@@ -50,16 +51,23 @@ private:
         CacheKey cacheKey;
     };
 
+    struct JobEntry {
+        QList<QPointer<ThumbnailItem>> items;
+        CacheKey cacheKey;
+        KIO::PreviewJob *previewJob;
+    };
+
     void sortQueueLater();
     void generateLater();
     void sortQueue();
     void generate();
+    void finishJob(KIO::PreviewJob *job, std::optional<QImage> image);
 
     bool m_sortQueued = false;
     bool m_generateQueued = false;
 
     QList<QueueEntry> m_thumbnailQueue;
-    QList<KIO::PreviewJob *> m_previewJobs;
+    QList<JobEntry> m_thumbnailJobs;
     QCache<CacheKey, QImage> m_thumbnailCache;
 };
 

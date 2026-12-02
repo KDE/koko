@@ -4,8 +4,6 @@
  *  SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
  */
 
-#include <ranges>
-
 #include <QIcon>
 
 #include "thumbnailmanager.h"
@@ -26,7 +24,7 @@ ThumbnailManager *ThumbnailManager::instance()
 {
     static ThumbnailManager *instance = new ThumbnailManager(QCoreApplication::instance());
     return instance;
-};
+}
 
 ThumbnailManager *ThumbnailManager::create(QQmlEngine *, QJSEngine *)
 {
@@ -46,25 +44,29 @@ void ThumbnailManager::requestThumbnail(ThumbnailItem *item, const KFileItem &fi
         return;
     }
 
-    // Check if thumbnail exists in cache first
+    // Any previously queued request is superseded
+    auto queueIt = std::ranges::find(m_thumbnailQueue, QPointer(item), &QueueEntry::item);
+    if (queueIt != m_thumbnailQueue.end()) {
+        m_thumbnailQueue.erase(queueIt);
+    }
+
+    // Check cache for thumbnail
     CacheKey cacheKey{fileItem, size};
     if (const QImage *cachedImage = m_thumbnailCache.object(cacheKey); cachedImage) {
         item->setThumbnail(*cachedImage, fileItem.url());
         return;
     }
 
-    // Find any queued request by this item
-    auto it = std::ranges::find_if(m_thumbnailQueue, [&item](const QueueEntry &entry) {
-        return entry.item == item;
-    });
-
-    if (it != m_thumbnailQueue.end()) {
-        // Replace already queued request
-        it->cacheKey = cacheKey;
-    } else {
-        // Add new request
-        m_thumbnailQueue.append({item, cacheKey});
+    // Check if the thumbnail is already pending
+    auto pendingIt = std::ranges::find(m_thumbnailJobs, cacheKey, &JobEntry::cacheKey);
+    if (pendingIt != m_thumbnailJobs.end()) {
+        if (!pendingIt->items.contains(item)) {
+            pendingIt->items.append(item);
+        }
+        return;
     }
+
+    m_thumbnailQueue.append({item, cacheKey});
 
     sortQueueLater();
     generateLater();
@@ -78,15 +80,33 @@ void ThumbnailManager::dropThumbnail(const QUrl &url)
         }
     }
 
+    m_thumbnailQueue.removeIf([&url](const QueueEntry &entry) {
+        return entry.cacheKey.fileItem.url() == url;
+    });
+
+    for (auto it = m_thumbnailJobs.begin(); it != m_thumbnailJobs.end();) {
+        if (it->cacheKey.fileItem.url() == url) {
+            it->previewJob->kill();
+            it = m_thumbnailJobs.erase(it);
+        } else {
+            ++it;
+        }
+    }
+
     Q_EMIT droppedThumbnail(url);
 }
 
 void ThumbnailManager::dropThumbnails()
 {
-    for (const CacheKey &key : m_thumbnailCache.keys()) {
-        m_thumbnailCache.remove(key);
-        Q_EMIT droppedThumbnail(key.fileItem.url());
+    m_thumbnailCache.clear();
+    m_thumbnailQueue.clear();
+
+    for (const auto &pending : m_thumbnailJobs) {
+        pending.previewJob->kill();
     }
+    m_thumbnailJobs.clear();
+
+    Q_EMIT droppedThumbnails();
 }
 
 void ThumbnailManager::sortQueueLater()
@@ -113,7 +133,7 @@ void ThumbnailManager::sortQueue()
         return !entry.item;
     });
 
-    std::ranges::sort(m_thumbnailQueue.begin(), m_thumbnailQueue.end(), [](const QueueEntry &a, const QueueEntry &b) {
+    std::ranges::sort(m_thumbnailQueue, [](const QueueEntry &a, const QueueEntry &b) {
         return a.item->priority() < b.item->priority();
     });
 }
@@ -122,14 +142,13 @@ void ThumbnailManager::generate()
 {
     m_generateQueued = false;
 
-    if (m_previewJobs.count() >= s_previewJobLimit || m_thumbnailQueue.isEmpty()) {
+    if (m_thumbnailJobs.count() >= s_previewJobLimit || m_thumbnailQueue.isEmpty()) {
         return;
     }
 
     const QueueEntry entry = m_thumbnailQueue.takeFirst();
-
     if (!entry.item) {
-        generate();
+        generateLater();
         return;
     }
 
@@ -144,34 +163,54 @@ void ThumbnailManager::generate()
 
     KIO::PreviewJob *previewJob = KIO::filePreview({entry.cacheKey.fileItem}, entry.cacheKey.thumbnailSize, &plugins);
     previewJob->setIgnoreMaximumSize(true);
-    m_previewJobs.append(previewJob);
 
-    connect(previewJob, &KIO::PreviewJob::generated, this, [this, previewJob, entry](const KFileItem &item, const QImage &preview) {
-        Q_UNUSED(item)
+    JobEntry jobEntry{{entry.item}, entry.cacheKey, previewJob};
 
-        m_thumbnailCache.insert(entry.cacheKey, new QImage(preview));
-
-        if (entry.item) {
-            entry.item->setThumbnail(preview, entry.cacheKey.fileItem.url());
+    // Collect any queued requests for the same thumbnail by other items
+    m_thumbnailQueue.removeIf([&](const QueueEntry &queueEntry) {
+        if (queueEntry.cacheKey != jobEntry.cacheKey) {
+            return false;
         }
 
-        m_previewJobs.removeAll(previewJob);
-        generateLater();
+        jobEntry.items << queueEntry.item;
+        return true;
     });
 
-    connect(previewJob, &KIO::PreviewJob::failed, this, [this, previewJob, entry](const KFileItem &item) {
+    m_thumbnailJobs.append(jobEntry);
+
+    connect(previewJob, &KIO::PreviewJob::generated, this, [this, previewJob](const KFileItem &, const QImage &preview) {
+        finishJob(previewJob, preview);
+    });
+
+    connect(previewJob, &KIO::PreviewJob::failed, this, [this, previewJob](const KFileItem &) {
+        finishJob(previewJob, std::nullopt);
+    });
+
+    generateLater();
+}
+
+void ThumbnailManager::finishJob(KIO::PreviewJob *job, std::optional<QImage> image)
+{
+    auto it = std::ranges::find(m_thumbnailJobs, job, &JobEntry::previewJob);
+    if (it == m_thumbnailJobs.end()) {
+        return;
+    }
+
+    const JobEntry jobEntry = *it;
+    m_thumbnailJobs.erase(it);
+
+    if (!image) {
         // Use file icon when preview generation fails
-        const QImage image = QIcon::fromTheme(item.iconName()).pixmap(entry.cacheKey.thumbnailSize).toImage();
+        image = QIcon::fromTheme(jobEntry.cacheKey.fileItem.iconName()).pixmap(jobEntry.cacheKey.thumbnailSize).toImage();
+    }
 
-        m_thumbnailCache.insert(entry.cacheKey, new QImage(image));
+    m_thumbnailCache.insert(jobEntry.cacheKey, new QImage(*image));
 
-        if (entry.item) {
-            entry.item->setThumbnail(image, entry.cacheKey.fileItem.url());
+    for (const auto &item : jobEntry.items) {
+        if (item) {
+            item->setThumbnail(*image, jobEntry.cacheKey.fileItem.url());
         }
-
-        m_previewJobs.removeAll(previewJob);
-        generateLater();
-    });
+    }
 
     generateLater();
 }
