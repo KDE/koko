@@ -146,7 +146,6 @@ void ThumbnailManager::generate()
     previewJob->setIgnoreMaximumSize(true);
     m_previewJobs.append(previewJob);
 
-#if KIO_VERSION >= QT_VERSION_CHECK(6, 15, 0)
     connect(previewJob, &KIO::PreviewJob::generated, this, [this, previewJob, entry](const KFileItem &item, const QImage &preview) {
         Q_UNUSED(item)
 
@@ -159,22 +158,6 @@ void ThumbnailManager::generate()
         m_previewJobs.removeAll(previewJob);
         generateLater();
     });
-#else
-    connect(previewJob, &KIO::PreviewJob::gotPreview, this, [this, previewJob, entry](const KFileItem &item, const QPixmap &preview) {
-        Q_UNUSED(item)
-
-        const QImage image = preview.toImage();
-
-        m_thumbnailCache.insert(entry.cacheKey, new QImage(image));
-
-        if (entry.item) {
-            entry.item->setThumbnail(image, entry.cacheKey.fileItem.url());
-        }
-
-        m_previewJobs.removeAll(previewJob);
-        generateLater();
-    });
-#endif
 
     connect(previewJob, &KIO::PreviewJob::failed, this, [this, previewJob, entry](const KFileItem &item) {
         // Use file icon when preview generation fails
