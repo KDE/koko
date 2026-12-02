@@ -25,6 +25,10 @@ ThumbnailItem::ThumbnailItem(QQuickItem *parent)
             ThumbnailManager::instance()->requestThumbnail(this, m_fileItem, m_thumbnailSize);
         }
     });
+    connect(ThumbnailManager::instance(), &ThumbnailManager::droppedThumbnails, this, [this]() {
+        m_fileItem.refresh();
+        ThumbnailManager::instance()->requestThumbnail(this, m_fileItem, m_thumbnailSize);
+    });
 }
 
 ThumbnailItem::~ThumbnailItem() = default;
