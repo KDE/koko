@@ -19,7 +19,7 @@ ThumbnailItem::ThumbnailItem(QQuickItem *parent)
     setFlag(ItemHasContents, true);
 
     // If an image has changed, we must re-request the thumbnail
-    connect(ThumbnailManager::instance(), &ThumbnailManager::refreshedThumbnail, this, [this](const QUrl &url) {
+    connect(ThumbnailManager::instance(), &ThumbnailManager::droppedThumbnail, this, [this](const QUrl &url) {
         if (m_fileItem.url() == url) {
             m_fileItem.refresh();
             ThumbnailManager::instance()->requestThumbnail(this, m_fileItem, m_thumbnailSize);

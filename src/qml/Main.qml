@@ -28,11 +28,11 @@ Kirigami.ApplicationWindow {
         window: root
     }
 
-    //Update gallery folder icons on color palette changes
-    //Dummy property referencing palette seems to be needed to actually activate handling of onPaletteChanged
-    //For reference: https://invent.kde.org/multimedia/elisa/-/merge_requests/782
+    // Update gallery folder icons on color palette changes
+    // Dummy property referencing palette seems to be needed to actually activate handling of onPaletteChanged
+    // For reference: https://invent.kde.org/multimedia/elisa/-/merge_requests/782
     readonly property bool dummyHasPalette: (palette !== null)
-    onPaletteChanged: KokoThumbnails.ThumbnailManager.clearCache();
+    onPaletteChanged: KokoThumbnails.ThumbnailManager.dropThumbnails();
 
     Config.WindowStateSaver {
         configGroupName: "MainWindow"
