@@ -8,15 +8,27 @@
 
 #include <optional>
 
+#include <QDebug>
+#include <QDir>
+#include <QFileInfo>
 #include <QGlobalStatic>
 #include <QImageReader>
 #include <QMetaObject>
 #include <QMimeDatabase>
+#include <QPointer>
 #include <QRunnable>
+#include <QSet>
+#include <QStandardPaths>
+#include <QTemporaryDir>
 #include <QThreadPool>
+
+#include <KIO/FileCopyJob>
+#include <KIO/StatJob>
+#include <KProtocolInfo>
 
 struct FileInfoCacheEntry {
     QUrl source;
+    QUrl localSource;
     QString mimeType;
     FileInfo::Type type = FileInfo::UnknownType;
     int width = -1;
@@ -39,12 +51,23 @@ public:
     std::shared_ptr<FileInfoCacheEntry> get(const QUrl &url);
 
     void read(const QUrl &url);
+    void download(const QUrl &url);
+    void startReading(const QUrl &url, const QUrl &localUrl);
     void readingFinished(const QUrl &url, std::shared_ptr<FileInfoCacheEntry> entry);
+    void upload(const QUrl &url, FileInfo *requester);
+    void startUpload(const QUrl &url, const QUrl &localUrl);
+    void uploadFinished(const QUrl &url, bool success, const QString &backupPath);
 
     Q_SIGNAL void cacheUpdated(const QUrl &url);
 
     QThreadPool threadPool;
     QHash<QUrl, std::shared_ptr<FileInfoCacheEntry>> cache;
+    QSet<QUrl> pending;
+    QSet<QUrl> uploading;
+    QSet<QUrl> queuedUploads;
+    QHash<QUrl, QString> failedUploads;
+    QMultiHash<QUrl, QPointer<FileInfo>> uploadRequesters;
+    QTemporaryDir downloadDir;
 };
 
 Q_GLOBAL_STATIC(FileInfoCache, cache);
@@ -53,14 +76,16 @@ class FileInfoRunnable : public QRunnable
 {
 public:
     QUrl source;
+    QUrl localSource;
 
     void run() override
     {
         auto entry = std::make_shared<FileInfoCacheEntry>();
         entry->source = source;
+        entry->localSource = localSource;
 
         QMimeDatabase db;
-        auto mimeType = db.mimeTypeForFile(source.toLocalFile(), QMimeDatabase::MatchContent);
+        auto mimeType = db.mimeTypeForFile(localSource.toLocalFile(), QMimeDatabase::MatchContent);
 
         if (!mimeType.isValid()) {
             // Mime type is not valid, so either the source does not exist or we
@@ -93,7 +118,7 @@ public:
         }
 
         if (entry->type != FileInfo::VideoType) {
-            QImageReader reader(source.toLocalFile());
+            QImageReader reader(localSource.toLocalFile());
             reader.setAutoTransform(true);
 
             if (entry->type == FileInfo::RasterImageType && reader.supportsAnimation()) {
@@ -155,17 +180,157 @@ std::shared_ptr<FileInfoCacheEntry> FileInfoCache::get(const QUrl &url)
 
 void FileInfoCache::read(const QUrl &url)
 {
+    if (pending.contains(url)) {
+        return;
+    }
+    pending.insert(url);
+
+    if (url.isLocalFile()) {
+        startReading(url, url);
+        return;
+    }
+
+    if (KProtocolInfo::protocolClass(url.scheme()) == QLatin1String(":local")) {
+        auto job = KIO::mostLocalUrl(url, KIO::HideProgressInfo);
+        connect(job, &KJob::result, this, [this, url, job]() {
+            const QUrl localUrl = job->error() ? QUrl() : job->mostLocalUrl();
+            if (localUrl.isLocalFile()) {
+                startReading(url, localUrl);
+            } else {
+                download(url);
+            }
+        });
+        return;
+    }
+
+    download(url);
+}
+
+void FileInfoCache::download(const QUrl &url)
+{
+    if (!downloadDir.isValid()) {
+        qWarning() << "Could not create a temporary directory to download" << url;
+        readingFinished(url, nullptr);
+        return;
+    }
+
+    QTemporaryDir dir(downloadDir.filePath(QStringLiteral("XXXXXX")));
+    dir.setAutoRemove(false);
+    if (!dir.isValid()) {
+        qWarning() << "Could not create a temporary directory to download" << url;
+        readingFinished(url, nullptr);
+        return;
+    }
+    const QUrl localUrl = QUrl::fromLocalFile(dir.filePath(url.fileName()));
+
+    auto job = KIO::file_copy(url, localUrl, -1, KIO::Overwrite | KIO::HideProgressInfo);
+    connect(job, &KJob::result, this, [this, url, localUrl, job, dir = std::move(dir)]() mutable {
+        if (job->error()) {
+            qWarning() << "Could not download" << url << ":" << job->errorString();
+            dir.remove();
+            readingFinished(url, nullptr);
+            return;
+        }
+
+        startReading(url, localUrl);
+    });
+}
+
+void FileInfoCache::startReading(const QUrl &url, const QUrl &localUrl)
+{
     auto runnable = new FileInfoRunnable;
     runnable->source = url;
+    runnable->localSource = localUrl;
     threadPool.start(runnable);
 }
 
 void FileInfoCache::readingFinished(const QUrl &source, std::shared_ptr<FileInfoCacheEntry> entry)
 {
+    pending.remove(source);
     if (entry) {
         cache.insert(source, entry);
     }
     Q_EMIT cacheUpdated(source);
+}
+
+void FileInfoCache::upload(const QUrl &url, FileInfo *requester)
+{
+    const auto entry = cache.value(url);
+    if (!entry || !entry->localSource.toLocalFile().startsWith(downloadDir.path() + QLatin1Char('/'))) {
+        return;
+    }
+
+    if (!uploadRequesters.contains(url, requester)) {
+        uploadRequesters.insert(url, requester);
+    }
+
+    if (uploading.contains(url)) {
+        queuedUploads.insert(url);
+        return;
+    }
+
+    startUpload(url, entry->localSource);
+}
+
+void FileInfoCache::startUpload(const QUrl &url, const QUrl &localUrl)
+{
+    const QString backupRoot = QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation) + QStringLiteral("/unsaved-edits");
+    QDir().mkpath(backupRoot);
+
+    QTemporaryDir backupDir(backupRoot + QStringLiteral("/XXXXXX"));
+    backupDir.setAutoRemove(false);
+    const QString backupPath = backupDir.filePath(url.fileName());
+    if (!backupDir.isValid() || !QFile::copy(localUrl.toLocalFile(), backupPath)) {
+        qWarning() << "Could not back up" << localUrl << "before uploading it to" << url;
+        if (backupDir.isValid()) {
+            backupDir.remove();
+        }
+        uploadFinished(url, false, failedUploads.value(url));
+        return;
+    }
+
+    if (failedUploads.contains(url)) {
+        QFileInfo(failedUploads.take(url)).dir().removeRecursively();
+    }
+
+    uploading.insert(url);
+
+    auto job = KIO::file_copy(QUrl::fromLocalFile(backupPath), url, -1, KIO::Overwrite | KIO::HideProgressInfo);
+    connect(job, &KJob::result, this, [this, url, localUrl, backupPath, job]() {
+        uploading.remove(url);
+
+        if (job->error()) {
+            qWarning() << "Could not upload" << url << ":" << job->errorString() << "- the edited file was kept at" << backupPath;
+            failedUploads.insert(url, backupPath);
+        } else {
+            QFileInfo(backupPath).dir().removeRecursively();
+        }
+
+        if (queuedUploads.remove(url)) {
+            startUpload(url, localUrl);
+            return;
+        }
+
+        uploadFinished(url, !job->error(), job->error() ? backupPath : QString());
+    });
+}
+
+void FileInfoCache::uploadFinished(const QUrl &url, bool success, const QString &backupPath)
+{
+    const auto requesters = uploadRequesters.values(url);
+    uploadRequesters.remove(url);
+
+    for (const auto &requester : requesters) {
+        if (!requester) {
+            continue;
+        }
+
+        if (success) {
+            Q_EMIT requester->uploaded(url);
+        } else {
+            Q_EMIT requester->uploadFailed(url, backupPath);
+        }
+    }
 }
 
 FileInfo::FileInfo(QObject *parent)
@@ -189,6 +354,7 @@ void FileInfo::setSource(const QUrl &source)
 
     m_source = source;
     Q_EMIT sourceChanged();
+    Q_EMIT localSourceChanged();
 
     auto result = cache()->get(source);
     if (!result) {
@@ -201,6 +367,25 @@ void FileInfo::setSource(const QUrl &source)
     setStatus(Ready);
 
     Q_EMIT infoChanged();
+    Q_EMIT localSourceChanged();
+}
+
+QUrl FileInfo::localSource() const
+{
+    if (m_source.isLocalFile()) {
+        return m_source;
+    }
+
+    if (!m_info || m_info->source != m_source) {
+        return QUrl{};
+    }
+
+    return m_info->localSource;
+}
+
+void FileInfo::upload(const QUrl &url)
+{
+    cache()->upload(url, this);
 }
 
 FileInfo::Status FileInfo::status() const
@@ -264,6 +449,7 @@ void FileInfo::onCacheUpdated(const QUrl &source)
     if (result) {
         m_info = result;
         Q_EMIT infoChanged();
+        Q_EMIT localSourceChanged();
 
         setStatus(Ready);
     } else {

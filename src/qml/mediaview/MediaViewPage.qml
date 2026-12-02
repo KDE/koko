@@ -113,10 +113,23 @@ Kirigami.Page {
     topPadding: 0
     bottomPadding: 0
 
+    Koko.FileInfo {
+        id: currentFileInfo
+        source: root.url
+
+        onUploaded: url => KokoThumbnails.ThumbnailManager.refreshThumbnail(url)
+        onUploadFailed: (url, backupPath) => {
+            const message = backupPath
+                ? xi18nc("@info", "Could not save changes to <filename>%1</filename>. The edited image was kept at <filename>%2</filename>.", Koko.DirModelUtils.fileNameOfUrl(url), backupPath)
+                : xi18nc("@info", "Could not save changes to <filename>%1</filename>.", Koko.DirModelUtils.fileNameOfUrl(url));
+            mainWindow.showPassiveNotification(message, "long", i18nc("@action:button", "Retry"), () => currentFileInfo.upload(url));
+        }
+    }
+
     onUrlChanged: exiv2Extractor.updateFavorite(root.url.toString().replace("file://", ""))
     Koko.Exiv2Extractor {
         id: exiv2Extractor
-        filePath: root.url
+        filePath: currentFileInfo.localSource
     }
 
     readonly property list<QtObject> toolBarActions: [
@@ -144,9 +157,11 @@ Kirigami.Page {
             visible: (listView.currentItem && listView.currentItem.type === Koko.FileInfo.RasterImageType) || (imagePlaceholder && imagePlaceholder.type === Koko.FileInfo.RasterImageType)
             enabled: mainWindow.pageStack.layers.depth < 3
             onTriggered: {
+                const sourceUrl = root.url;
+                const localUrl = currentFileInfo.localSource;
                 const page = root.mainWindow.pageStack.layers.push(Qt.createComponent("org.kde.photos.editor", "EditorView"), {
                     mainWindow: root.mainWindow,
-                    imageUrl: listView.currentItem.url,
+                    imageUrl: localUrl,
                     mimeType: listView.currentItem.mimeType,
                     // Without this, there's an odd glitch where the page will show for a brief moment
                     // before the show animation runs.
@@ -154,6 +169,9 @@ Kirigami.Page {
                 })
                 page.imageEdited.connect(function() {
                     KokoThumbnails.ThumbnailManager.refreshThumbnail(page.imageUrl);
+                    if (page.imageUrl.toString() === localUrl.toString()) {
+                        currentFileInfo.upload(sourceUrl);
+                    }
                 });
             }
         },

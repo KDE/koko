@@ -67,7 +67,7 @@ Loader {
 
             let delegate = "";
             let properties = {
-                source: Qt.binding(() => loader.url),
+                source: Qt.binding(() => info.localSource),
                 isCurrent: Qt.binding(() => loader.ListView.isCurrentItem),
                 mainWindow: root.mainWindow,
                 zoomToFill: Qt.binding(() => root.zoomToFill),

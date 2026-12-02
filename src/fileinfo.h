@@ -59,13 +59,19 @@ public:
 
     /**
      * The URL of the file to check.
-     *
-     * Note that only local files are currently supported.
      */
     Q_PROPERTY(QUrl source READ source WRITE setSource NOTIFY sourceChanged)
     QUrl source() const;
     void setSource(const QUrl &newSource);
     Q_SIGNAL void sourceChanged();
+
+    Q_PROPERTY(QUrl localSource READ localSource NOTIFY localSourceChanged)
+    QUrl localSource() const;
+    Q_SIGNAL void localSourceChanged();
+
+    Q_INVOKABLE void upload(const QUrl &url);
+    Q_SIGNAL void uploaded(const QUrl &url);
+    Q_SIGNAL void uploadFailed(const QUrl &url, const QString &backupPath);
 
     /**
      * The status of information retrieval.
