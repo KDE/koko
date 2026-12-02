@@ -60,11 +60,10 @@ void ThumbnailManager::requestThumbnail(ThumbnailItem *item, const KFileItem &fi
 
     if (it != m_thumbnailQueue.end()) {
         // Replace already queued request
-        it->fileItem = fileItem;
-        it->size = size;
+        it->cacheKey = cacheKey;
     } else {
         // Add new request
-        m_thumbnailQueue.append({item, fileItem, size});
+        m_thumbnailQueue.append({item, cacheKey});
     }
 
     sortQueueLater();
@@ -134,9 +133,8 @@ void ThumbnailManager::generate()
         return;
     }
 
-    CacheKey cacheKey{entry.fileItem, entry.size};
-    if (const QImage *cachedImage = m_thumbnailCache.object(cacheKey); cachedImage) {
-        entry.item->setThumbnail(*cachedImage, entry.fileItem.url());
+    if (const QImage *cachedImage = m_thumbnailCache.object(entry.cacheKey); cachedImage) {
+        entry.item->setThumbnail(*cachedImage, entry.cacheKey.fileItem.url());
 
         generateLater();
         return;
@@ -144,33 +142,33 @@ void ThumbnailManager::generate()
 
     static const auto plugins = KIO::PreviewJob::availablePlugins();
 
-    KIO::PreviewJob *previewJob = KIO::filePreview({entry.fileItem}, entry.size, &plugins);
+    KIO::PreviewJob *previewJob = KIO::filePreview({entry.cacheKey.fileItem}, entry.cacheKey.thumbnailSize, &plugins);
     previewJob->setIgnoreMaximumSize(true);
     m_previewJobs.append(previewJob);
 
 #if KIO_VERSION >= QT_VERSION_CHECK(6, 15, 0)
-    connect(previewJob, &KIO::PreviewJob::generated, this, [this, previewJob, entry, cacheKey](const KFileItem &item, const QImage &preview) {
+    connect(previewJob, &KIO::PreviewJob::generated, this, [this, previewJob, entry](const KFileItem &item, const QImage &preview) {
         Q_UNUSED(item)
 
-        m_thumbnailCache.insert(cacheKey, new QImage(preview));
+        m_thumbnailCache.insert(entry.cacheKey, new QImage(preview));
 
         if (entry.item) {
-            entry.item->setThumbnail(preview, entry.fileItem.url());
+            entry.item->setThumbnail(preview, entry.cacheKey.fileItem.url());
         }
 
         m_previewJobs.removeAll(previewJob);
         generateLater();
     });
 #else
-    connect(previewJob, &KIO::PreviewJob::gotPreview, this, [this, previewJob, entry, cacheKey](const KFileItem &item, const QPixmap &preview) {
+    connect(previewJob, &KIO::PreviewJob::gotPreview, this, [this, previewJob, entry](const KFileItem &item, const QPixmap &preview) {
         Q_UNUSED(item)
 
         const QImage image = preview.toImage();
 
-        m_thumbnailCache.insert(cacheKey, new QImage(image));
+        m_thumbnailCache.insert(entry.cacheKey, new QImage(image));
 
         if (entry.item) {
-            entry.item->setThumbnail(image, entry.fileItem.url());
+            entry.item->setThumbnail(image, entry.cacheKey.fileItem.url());
         }
 
         m_previewJobs.removeAll(previewJob);
@@ -178,14 +176,14 @@ void ThumbnailManager::generate()
     });
 #endif
 
-    connect(previewJob, &KIO::PreviewJob::failed, this, [this, previewJob, entry, cacheKey](const KFileItem &item) {
+    connect(previewJob, &KIO::PreviewJob::failed, this, [this, previewJob, entry](const KFileItem &item) {
         // Use file icon when preview generation fails
-        const QImage image = QIcon::fromTheme(item.iconName()).pixmap(entry.size).toImage();
+        const QImage image = QIcon::fromTheme(item.iconName()).pixmap(entry.cacheKey.thumbnailSize).toImage();
 
-        m_thumbnailCache.insert(cacheKey, new QImage(image));
+        m_thumbnailCache.insert(entry.cacheKey, new QImage(image));
 
         if (entry.item) {
-            entry.item->setThumbnail(image, entry.fileItem.url());
+            entry.item->setThumbnail(image, entry.cacheKey.fileItem.url());
         }
 
         m_previewJobs.removeAll(previewJob);

@@ -34,23 +34,21 @@ Q_SIGNALS:
 private:
     explicit ThumbnailManager(QObject *parent = nullptr);
 
-    struct QueueEntry {
-        QPointer<ThumbnailItem> item;
-        KFileItem fileItem;
-        QSize size;
-    };
-
     struct CacheKey {
         KFileItem fileItem;
-        QSize size;
+        QSize thumbnailSize;
 
         bool operator==(const CacheKey &other) const
         {
-            return fileItem == other.fileItem && size == other.size;
+            return fileItem == other.fileItem && thumbnailSize == other.thumbnailSize;
         }
     };
-
     friend size_t qHash(const ThumbnailManager::CacheKey &, size_t) noexcept;
+
+    struct QueueEntry {
+        QPointer<ThumbnailItem> item;
+        CacheKey cacheKey;
+    };
 
     void sortQueueLater();
     void generateLater();
@@ -61,12 +59,11 @@ private:
     bool m_generateQueued = false;
 
     QList<QueueEntry> m_thumbnailQueue;
-    QCache<CacheKey, QImage> m_thumbnailCache;
-
     QList<KIO::PreviewJob *> m_previewJobs;
+    QCache<CacheKey, QImage> m_thumbnailCache;
 };
 
 inline size_t qHash(const ThumbnailManager::CacheKey &key, size_t seed) noexcept
 {
-    return qHashMulti(seed, key.fileItem, key.size.width(), key.size.height());
+    return qHashMulti(seed, key.fileItem, key.thumbnailSize.width(), key.thumbnailSize.height());
 }
