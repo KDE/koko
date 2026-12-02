@@ -117,7 +117,7 @@ Kirigami.Page {
         id: currentFileInfo
         source: root.url
 
-        onUploaded: url => KokoThumbnails.ThumbnailManager.refreshThumbnail(url)
+        onUploaded: url => KokoThumbnails.ThumbnailManager.dropThumbnail(url)
         onUploadFailed: (url, backupPath) => {
             const message = backupPath
                 ? xi18nc("@info", "Could not save changes to <filename>%1</filename>. The edited image was kept at <filename>%2</filename>.", Koko.DirModelUtils.fileNameOfUrl(url), backupPath)
@@ -168,7 +168,7 @@ Kirigami.Page {
                     visible: false
                 })
                 page.imageEdited.connect(function() {
-                    KokoThumbnails.ThumbnailManager.refreshThumbnail(page.imageUrl);
+                    KokoThumbnails.ThumbnailManager.dropThumbnail(page.imageUrl);
                     if (page.imageUrl.toString() === localUrl.toString()) {
                         currentFileInfo.upload(sourceUrl);
                     }

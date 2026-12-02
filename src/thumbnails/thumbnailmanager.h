@@ -25,12 +25,11 @@ public:
 
     void requestThumbnail(ThumbnailItem *item, const KFileItem &fileItem, const QSize &size);
 
-    Q_INVOKABLE void refreshThumbnail(const QUrl &imageUrl);
-
-    Q_INVOKABLE void clearCache();
+    Q_INVOKABLE void dropThumbnail(const QUrl &imageUrl);
+    Q_INVOKABLE void dropThumbnails();
 
 Q_SIGNALS:
-    void refreshedThumbnail(const QUrl &url);
+    void droppedThumbnail(const QUrl &url);
 
 private:
     explicit ThumbnailManager(QObject *parent = nullptr);
@@ -41,17 +40,17 @@ private:
         QSize size;
     };
 
-    struct CacheEntry {
+    struct CacheKey {
         KFileItem fileItem;
         QSize size;
 
-        bool operator==(const CacheEntry &other) const
+        bool operator==(const CacheKey &other) const
         {
             return fileItem == other.fileItem && size == other.size;
         }
     };
 
-    friend size_t qHash(const ThumbnailManager::CacheEntry &, size_t) noexcept;
+    friend size_t qHash(const ThumbnailManager::CacheKey &, size_t) noexcept;
 
     void sortQueueLater();
     void generateLater();
@@ -62,12 +61,12 @@ private:
     bool m_generateQueued = false;
 
     QList<QueueEntry> m_thumbnailQueue;
-    QCache<CacheEntry, QImage> m_thumbnailCache;
+    QCache<CacheKey, QImage> m_thumbnailCache;
 
     QList<KIO::PreviewJob *> m_previewJobs;
 };
 
-inline size_t qHash(const ThumbnailManager::CacheEntry &key, size_t seed) noexcept
+inline size_t qHash(const ThumbnailManager::CacheKey &key, size_t seed) noexcept
 {
     return qHashMulti(seed, key.fileItem, key.size.width(), key.size.height());
 }

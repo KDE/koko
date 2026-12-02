@@ -47,7 +47,7 @@ void ThumbnailManager::requestThumbnail(ThumbnailItem *item, const KFileItem &fi
     }
 
     // Check if thumbnail exists in cache first
-    CacheEntry cacheKey{fileItem, size};
+    CacheKey cacheKey{fileItem, size};
     if (const QImage *cachedImage = m_thumbnailCache.object(cacheKey); cachedImage) {
         item->setThumbnail(*cachedImage, fileItem.url());
         return;
@@ -71,15 +71,23 @@ void ThumbnailManager::requestThumbnail(ThumbnailItem *item, const KFileItem &fi
     generateLater();
 }
 
-void ThumbnailManager::refreshThumbnail(const QUrl &url)
+void ThumbnailManager::dropThumbnail(const QUrl &url)
 {
-    for (const CacheEntry &key : m_thumbnailCache.keys()) {
+    for (const CacheKey &key : m_thumbnailCache.keys()) {
         if (key.fileItem.url() == url) {
             m_thumbnailCache.remove(key);
         }
     }
 
-    Q_EMIT refreshedThumbnail(url);
+    Q_EMIT droppedThumbnail(url);
+}
+
+void ThumbnailManager::dropThumbnails()
+{
+    for (const CacheKey &key : m_thumbnailCache.keys()) {
+        m_thumbnailCache.remove(key);
+        Q_EMIT droppedThumbnail(key.fileItem.url());
+    }
 }
 
 void ThumbnailManager::sortQueueLater()
@@ -126,7 +134,7 @@ void ThumbnailManager::generate()
         return;
     }
 
-    CacheEntry cacheKey{entry.fileItem, entry.size};
+    CacheKey cacheKey{entry.fileItem, entry.size};
     if (const QImage *cachedImage = m_thumbnailCache.object(cacheKey); cachedImage) {
         entry.item->setThumbnail(*cachedImage, entry.fileItem.url());
 
@@ -185,15 +193,6 @@ void ThumbnailManager::generate()
     });
 
     generateLater();
-}
-
-// This method is needed to update the gallery folder icons on color scheme change.
-void ThumbnailManager::clearCache()
-{
-    for (const CacheEntry &key : m_thumbnailCache.keys()) {
-        m_thumbnailCache.remove(key);
-        Q_EMIT refreshedThumbnail(key.fileItem.url());
-    }
 }
 
 #include "moc_thumbnailmanager.cpp"
