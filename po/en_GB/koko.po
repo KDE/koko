@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-20 01:07+0000\n"
+"POT-Creation-Date: 2026-12-03 00:59+0000\n"
 "PO-Revision-Date: 2024-11-01 13:56+0000\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -1278,7 +1278,7 @@ msgid_plural "%1 items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: qml/gallery/GalleryPage.qml:182 qml/mediaview/MediaViewPage.qml:75
+#: qml/gallery/GalleryPage.qml:178 qml/mediaview/MediaViewPage.qml:75
 #, kde-format
 msgctxt "@info"
 msgid "%1 item moved to trash"
@@ -1286,7 +1286,7 @@ msgid_plural "%1 items moved to trash"
 msgstr[0] ""
 msgstr[1] ""
 
-#: qml/gallery/GalleryPage.qml:184
+#: qml/gallery/GalleryPage.qml:180
 #, fuzzy, kde-format
 #| msgctxt "@action:button Undo modification"
 #| msgid "Undo"
@@ -1294,52 +1294,52 @@ msgctxt "@action:button Undo moving items to trash"
 msgid "Undo"
 msgstr "Undo"
 
-#: qml/gallery/GalleryPage.qml:197
+#: qml/gallery/GalleryPage.qml:193
 #, kde-format
 msgctxt "@action:button Restore the selected media from the trash"
 msgid "Restore"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:198
+#: qml/gallery/GalleryPage.qml:194
 #, fuzzy, kde-format
 #| msgid "Restore selected items from trash"
 msgctxt "@info:tooltip"
 msgid "Restore the selected media to their former locations"
 msgstr "Restore selected items from waste bin"
 
-#: qml/gallery/GalleryPage.qml:217
+#: qml/gallery/GalleryPage.qml:213
 #, fuzzy, kde-format
 #| msgid "Sort by"
 msgctxt "@action:button %1 is the selected sort order, e.g. Name"
 msgid "Sort: %1"
 msgstr "Sort by"
 
-#: qml/gallery/GalleryPage.qml:223
+#: qml/gallery/GalleryPage.qml:219
 #, kde-format
 msgctxt "@action:inmenu An order to sort media items"
 msgid "Name"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:230
+#: qml/gallery/GalleryPage.qml:226
 #, fuzzy, kde-format
 #| msgid "Size"
 msgctxt "@action:inmenu An order to sort media items"
 msgid "Size"
 msgstr "Size"
 
-#: qml/gallery/GalleryPage.qml:237
+#: qml/gallery/GalleryPage.qml:233
 #, kde-format
 msgctxt "@action:inmenu An order to sort media items"
 msgid "Modified"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:238
+#: qml/gallery/GalleryPage.qml:234
 #, kde-format
 msgctxt "@info:tooltip An order to sort media items"
 msgid "Date Modified"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:245
+#: qml/gallery/GalleryPage.qml:241
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid "Created:"
@@ -1347,7 +1347,7 @@ msgctxt "@action:inmenu An order to sort media items"
 msgid "Created"
 msgstr "Created:"
 
-#: qml/gallery/GalleryPage.qml:246
+#: qml/gallery/GalleryPage.qml:242
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid "Created:"
@@ -1355,13 +1355,13 @@ msgctxt "@info:tooltip An order to sort media items"
 msgid "Date Created"
 msgstr "Created:"
 
-#: qml/gallery/GalleryPage.qml:253
+#: qml/gallery/GalleryPage.qml:249
 #, kde-format
 msgctxt "@action:inmenu An order to sort media items"
 msgid "Accessed"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:254
+#: qml/gallery/GalleryPage.qml:250
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid "Created:"
@@ -1369,67 +1369,67 @@ msgctxt "@info:tooltip An order to sort media items"
 msgid "Date Accessed"
 msgstr "Created:"
 
-#: qml/gallery/GalleryPage.qml:267
+#: qml/gallery/GalleryPage.qml:263
 #, kde-format
 msgctxt "@action:inmenu Sort media items in ascending order"
 msgid "Ascending"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:269
+#: qml/gallery/GalleryPage.qml:265
 #, kde-format
 msgctxt "@action:inmenu Sort media items by name in ascending order"
 msgid "A-Z"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:271
+#: qml/gallery/GalleryPage.qml:267
 #, kde-format
 msgctxt "@action:inmenu Sort media items by size in ascending order"
 msgid "Smallest First"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:275
+#: qml/gallery/GalleryPage.qml:271
 #, kde-format
 msgctxt "@action:inmenu Sort media items by date in ascending order"
 msgid "Oldest First"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:278
+#: qml/gallery/GalleryPage.qml:274
 #, kde-format
 msgctxt "@info:tooltip Sort media items in ascending order"
 msgid "Ascending"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:289
+#: qml/gallery/GalleryPage.qml:285
 #, kde-format
 msgctxt "@action:inmenu Sort media items in descending order"
 msgid "Descending"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:291
+#: qml/gallery/GalleryPage.qml:287
 #, kde-format
 msgctxt "@action:inmenu Sort media items by name in descending order"
 msgid "Z-A"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:293
+#: qml/gallery/GalleryPage.qml:289
 #, kde-format
 msgctxt "@action:inmenu Sort media items by size in descending order"
 msgid "Largest First"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:297
+#: qml/gallery/GalleryPage.qml:293
 #, kde-format
 msgctxt "@action:inmenu Sort media items by date in descending order"
 msgid "Newest First"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:300
+#: qml/gallery/GalleryPage.qml:296
 #, kde-format
 msgctxt "@info:tooltip Sort media items in descending order"
 msgid "Descending"
 msgstr ""
 
-#: qml/gallery/GalleryPage.qml:319
+#: qml/gallery/GalleryPage.qml:315
 #, fuzzy, kde-format
 #| msgctxt "@action:button Bookmarks the current folder"
 #| msgid "Bookmark Folder"
@@ -1437,7 +1437,7 @@ msgctxt "@action:button Bookmark the current folder"
 msgid "Bookmark Folder"
 msgstr "Bookmark Folder"
 
-#: qml/gallery/GalleryPage.qml:320
+#: qml/gallery/GalleryPage.qml:316
 #, fuzzy, kde-format
 #| msgctxt "@action:button Bookmarks the current folder"
 #| msgid "Bookmark Folder"
@@ -1445,41 +1445,41 @@ msgctxt "@info:tooltip"
 msgid "Bookmark the current folder"
 msgstr "Bookmark Folder"
 
-#: qml/gallery/GalleryPage.qml:359 qml/mediaview/MediaViewPage.qml:129
+#: qml/gallery/GalleryPage.qml:355 qml/mediaview/MediaViewPage.qml:142
 #, fuzzy, kde-format
 #| msgid "Remove from favorites"
 msgctxt "@info:tooltip"
 msgid "Remove from favorites"
 msgstr "Remove from favorites"
 
-#: qml/gallery/GalleryPage.qml:359 qml/mediaview/MediaViewPage.qml:129
+#: qml/gallery/GalleryPage.qml:355 qml/mediaview/MediaViewPage.qml:142
 #, fuzzy, kde-format
 #| msgid "Add to favorites"
 msgctxt "@info:tooltip"
 msgid "Add to favorites"
 msgstr "Add to favourites"
 
-#: qml/gallery/GalleryPage.qml:374
+#: qml/gallery/GalleryPage.qml:370
 #, fuzzy, kde-format
 #| msgid "Share the selected media"
 msgctxt "@info:tooltip"
 msgid "Share the selected media"
 msgstr "Share the selected media"
 
-#: qml/gallery/GalleryPage.qml:959
+#: qml/gallery/GalleryPage.qml:956
 #, kde-format
 msgid "%1 item"
 msgid_plural "%1 items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: qml/gallery/GalleryPage.qml:997
+#: qml/gallery/GalleryPage.qml:994
 #, fuzzy, kde-format
 #| msgid "No Media Found"
 msgid "No media found"
 msgstr "No Media Found"
 
-#: qml/gallery/GalleryPage.qml:1023
+#: qml/gallery/GalleryPage.qml:1020
 #, kde-format
 msgctxt "@info:status"
 msgid "%1 item selected"
@@ -1487,7 +1487,7 @@ msgid_plural "%1 items selected"
 msgstr[0] ""
 msgstr[1] ""
 
-#: qml/gallery/GalleryPage.qml:1028
+#: qml/gallery/GalleryPage.qml:1025
 #, kde-format
 msgctxt "@info:status"
 msgid "%1 item"
@@ -1660,150 +1660,170 @@ msgctxt "@info"
 msgid "%1 of %2"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:170
+#: qml/mediaview/MediaViewPage.qml:123
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Could not save changes to <filename>%1</filename>. The edited image was kept "
+"at <filename>%2</filename>."
+msgstr ""
+
+#: qml/mediaview/MediaViewPage.qml:124
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not save changes to <filename>%1</filename>."
+msgstr ""
+
+#: qml/mediaview/MediaViewPage.qml:125
+#, kde-format
+msgctxt "@action:button"
+msgid "Retry"
+msgstr ""
+
+#: qml/mediaview/MediaViewPage.qml:188
 #, fuzzy, kde-format
 #| msgid "Share Video"
 msgctxt "@info:tooltip"
 msgid "Share this video"
 msgstr "Share Video"
 
-#: qml/mediaview/MediaViewPage.qml:172
+#: qml/mediaview/MediaViewPage.qml:190
 #, fuzzy, kde-format
 #| msgid "Share Image"
 msgctxt "@info:tooltip"
 msgid "Share this image"
 msgstr "Share Image"
 
-#: qml/mediaview/MediaViewPage.qml:194
+#: qml/mediaview/MediaViewPage.qml:212
 #, fuzzy, kde-format
 #| msgid "See information about video"
 msgctxt "@info:tooltip"
 msgid "See information about this video"
 msgstr "See information about video"
 
-#: qml/mediaview/MediaViewPage.qml:196
+#: qml/mediaview/MediaViewPage.qml:214
 #, fuzzy, kde-format
 #| msgid "See information about image"
 msgctxt "@info:tooltip"
 msgid "See information about this image"
 msgstr "See information about image"
 
-#: qml/mediaview/MediaViewPage.qml:213
+#: qml/mediaview/MediaViewPage.qml:231
 #, fuzzy, kde-format
 #| msgid "Locations"
 msgctxt "@info:tooltip"
 msgid "Actions"
 msgstr "Locations"
 
-#: qml/mediaview/MediaViewPage.qml:364
+#: qml/mediaview/MediaViewPage.qml:382
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter immersive viewing mode"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:365
+#: qml/mediaview/MediaViewPage.qml:383
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Exit immersive viewing mode"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:931
+#: qml/mediaview/MediaViewPage.qml:953
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "25%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:932
+#: qml/mediaview/MediaViewPage.qml:954
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "50%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:933
+#: qml/mediaview/MediaViewPage.qml:955
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "75%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:934
+#: qml/mediaview/MediaViewPage.qml:956
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "100%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:935
+#: qml/mediaview/MediaViewPage.qml:957
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "150%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:936
+#: qml/mediaview/MediaViewPage.qml:958
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "200%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:937
+#: qml/mediaview/MediaViewPage.qml:959
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "300%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:938
+#: qml/mediaview/MediaViewPage.qml:960
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "400%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:939
+#: qml/mediaview/MediaViewPage.qml:961
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "600%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:940
+#: qml/mediaview/MediaViewPage.qml:962
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "800%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:992
+#: qml/mediaview/MediaViewPage.qml:1014
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "%1%"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:1008
+#: qml/mediaview/MediaViewPage.qml:1030
 #, kde-format
 msgctxt "@action"
 msgid "Zoom Out"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:1017
+#: qml/mediaview/MediaViewPage.qml:1039
 #, kde-format
 msgctxt "@action"
 msgid "Zoom In"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:1027
+#: qml/mediaview/MediaViewPage.qml:1049
 #, kde-format
 msgctxt "@action:button Fit the whole image within the view"
 msgid "Fit"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:1034
+#: qml/mediaview/MediaViewPage.qml:1056
 #, kde-format
 msgctxt "@action:button Fill the view with the image, cropping it if necessary"
 msgid "Fill"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:1276 qml/Settings/GeneralConfigPage.qml:255
+#: qml/mediaview/MediaViewPage.qml:1298 qml/Settings/GeneralConfigPage.qml:255
 #, kde-format
 msgctxt "@label:spinbox Slideshow image changing interval"
 msgid "Slideshow interval:"
 msgstr "Slideshow interval:"
 
-#: qml/mediaview/MediaViewPage.qml:1293 qml/Settings/GeneralConfigPage.qml:266
+#: qml/mediaview/MediaViewPage.qml:1315 qml/Settings/GeneralConfigPage.qml:266
 #, kde-format
 msgctxt "Slideshow image changing interval"
 msgid "1 second"
@@ -1811,48 +1831,48 @@ msgid_plural "%1 seconds"
 msgstr[0] "1 second"
 msgstr[1] "%1 seconds"
 
-#: qml/mediaview/MediaViewPage.qml:1348 qml/mediaview/MediaViewPage.qml:1446
+#: qml/mediaview/MediaViewPage.qml:1370 qml/mediaview/MediaViewPage.qml:1468
 #, kde-format
 msgctxt "@option:check"
 msgid "Loop"
 msgstr "Loop"
 
-#: qml/mediaview/MediaViewPage.qml:1357 qml/mediaview/MediaViewPage.qml:1455
+#: qml/mediaview/MediaViewPage.qml:1379 qml/mediaview/MediaViewPage.qml:1477
 #: qml/Settings/GeneralConfigPage.qml:243
 #, kde-format
 msgctxt "@option:check"
 msgid "Randomize"
 msgstr "Randomise"
 
-#: qml/mediaview/MediaViewPage.qml:1369
+#: qml/mediaview/MediaViewPage.qml:1391
 #, kde-format
 msgid "Stop Slideshow"
 msgstr "Stop Slideshow"
 
-#: qml/mediaview/MediaViewPage.qml:1380
+#: qml/mediaview/MediaViewPage.qml:1402
 #, kde-format
 msgid "Show All Controls"
 msgstr "Show All Controls"
 
-#: qml/mediaview/MediaViewPage.qml:1409
+#: qml/mediaview/MediaViewPage.qml:1431
 #, kde-format
 msgctxt "@action: button"
 msgid "Stop"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:1409
+#: qml/mediaview/MediaViewPage.qml:1431
 #, kde-format
 msgctxt "@action: button"
 msgid "Start"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:1428
+#: qml/mediaview/MediaViewPage.qml:1450
 #, kde-format
 msgctxt "@label:Slideshow image changing interval"
 msgid "Interval:"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:1441
+#: qml/mediaview/MediaViewPage.qml:1463
 #, fuzzy, kde-format
 #| msgctxt "Slideshow image changing interval"
 #| msgid "1 second"
