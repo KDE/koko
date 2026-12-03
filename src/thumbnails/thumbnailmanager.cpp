@@ -6,6 +6,8 @@
 
 #include <QIcon>
 
+#include "koko_thumbnails_logging.h"
+
 #include "thumbnailmanager.h"
 
 // How many images we keep in our local cache (KIO's cache is utilized,
@@ -210,6 +212,21 @@ void ThumbnailManager::finishJob(KIO::PreviewJob *job, std::optional<QImage> ima
         if (item) {
             item->setThumbnail(*image, jobEntry.cacheKey.fileItem.url());
         }
+    }
+
+    if (KOKO_THUMBNAILS_LOG().isDebugEnabled()) {
+        qCDebug(KOKO_THUMBNAILS_LOG).nospace() << "Image cached with cost " << image->sizeInBytes() << "; " << image->size();
+
+        const int cacheSize = m_thumbnailCache.size();
+        const int totalCost = m_thumbnailCache.totalCost();
+        const int maxCost = m_thumbnailCache.maxCost();
+
+        const int percent =
+            maxCost > 0 ? static_cast<int>((m_thumbnailCache.totalCost() * 100 + m_thumbnailCache.maxCost() / 2) / m_thumbnailCache.maxCost()) : 0;
+        const int averageCost = cacheSize > 0 ? totalCost / cacheSize : 0;
+
+        qCDebug(KOKO_THUMBNAILS_LOG).nospace() << "Thumbnail cache size " << cacheSize << ", cost " << totalCost << "/" << maxCost << " (" << percent
+                                               << "%), average cost " << averageCost;
     }
 
     generateLater();

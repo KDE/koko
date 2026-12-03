@@ -8,6 +8,14 @@ qt_add_library(photos_thumbnails_static STATIC
     thumbnailmanager.h
 )
 
+ecm_qt_declare_logging_category(photos_thumbnails_static
+    HEADER koko_thumbnails_logging.h
+    IDENTIFIER KOKO_THUMBNAILS_LOG
+    CATEGORY_NAME org.kde.koko.thumbnails
+    EXPORT KOKO
+    DESCRIPTION "Koko (thumbnails)"
+)
+
 target_link_libraries(photos_thumbnails_static PUBLIC
     Qt::Quick
     KF6::KIOGui
