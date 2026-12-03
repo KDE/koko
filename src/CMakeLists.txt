@@ -151,3 +151,5 @@ target_link_libraries(koko PRIVATE
 install(FILES koko.notifyrc DESTINATION ${KDE_INSTALL_KNOTIFYRCDIR})
 install(FILES org.kde.koko.desktop DESTINATION ${KDE_INSTALL_APPDIR})
 install(TARGETS koko ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
+
+ecm_qt_install_logging_categories(EXPORT koko FILE org.kde.koko.categories DESTINATION ${KDE_INSTALL_LOGGINGCATEGORIESDIR})
