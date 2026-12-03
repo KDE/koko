@@ -11,6 +11,7 @@ qt_add_library(photos_thumbnails_static STATIC
 target_link_libraries(photos_thumbnails_static PUBLIC
     Qt::Quick
     KF6::KIOGui
+    photos_settings_static
 )
 
 ecm_add_qml_module(photos_thumbnails_static

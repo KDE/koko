@@ -4,9 +4,11 @@
 # SPDX-License-Identifier: LGPL-2.1-or-later
 
 add_subdirectory(settings)
+
 add_subdirectory(models)
 
 add_subdirectory(thumbnails)
+
 add_subdirectory(editor)
 
 qt_add_library(koko_static STATIC
@@ -37,9 +39,9 @@ qt_add_library(koko_static STATIC
 )
 
 target_link_libraries(koko_static PUBLIC
+    photos_settings_static
     photos_models_static
     photos_thumbnails_static
-    photos_settings_static
     Qt::Widgets
     Qt::Core
     Qt::Svg

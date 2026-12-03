@@ -6,11 +6,9 @@
 
 #include <QIcon>
 
-#include "thumbnailmanager.h"
+#include "kokoconfig.h"
 
-// How many images we keep in our local cache (KIO's cache is utilised,
-// but this lets us avoid going to disk)
-static constexpr int s_cacheSize = 2000;
+#include "thumbnailmanager.h"
 
 // How many preview jobs we allow to exist at the same time, so that KIO
 // is kept well-fed with thumbnailing work. Best kept low to avoid working
@@ -33,8 +31,15 @@ ThumbnailManager *ThumbnailManager::create(QQmlEngine *, QJSEngine *)
 
 ThumbnailManager::ThumbnailManager(QObject *parent)
     : QObject(parent)
-    , m_thumbnailCache(s_cacheSize)
 {
+    Config *config = Config::self();
+
+    auto updateThumbnailCacheSize = [this, config]() {
+        m_thumbnailCache.setMaxCost(static_cast<qsizetype>(config->thumbnailCacheSize()) * 1024 * 1024);
+    };
+
+    updateThumbnailCacheSize();
+    connect(config, &Config::ThumbnailCacheSizeChanged, this, updateThumbnailCacheSize);
 }
 
 void ThumbnailManager::requestThumbnail(ThumbnailItem *item, const KFileItem &fileItem, const QSize &size)
@@ -204,7 +209,7 @@ void ThumbnailManager::finishJob(KIO::PreviewJob *job, std::optional<QImage> ima
         image = QIcon::fromTheme(jobEntry.cacheKey.fileItem.iconName()).pixmap(jobEntry.cacheKey.thumbnailSize).toImage();
     }
 
-    m_thumbnailCache.insert(jobEntry.cacheKey, new QImage(*image));
+    m_thumbnailCache.insert(jobEntry.cacheKey, new QImage(*image), image->sizeInBytes());
 
     for (const auto &item : jobEntry.items) {
         if (item) {

@@ -316,5 +316,56 @@ Kirigami.ScrollablePage {
                 }
             }
         }
+
+        Kirigami.FormGroup {
+            Kirigami.FormEntry {
+                title: i18nc("@label:slider", "Thumbnail cache size:")
+
+                contentItem: QQC2.Slider {
+                    id: thumbnailCacheSizeSlider
+                    Layout.fillWidth: true
+
+                    from: 0
+                    to: 256
+                    stepSize: 16
+                    value: Koko.Config.thumbnailCacheSize
+                    snapMode: QQC2.Slider.SnapAlways
+                    onMoved: {
+                        Koko.Config.thumbnailCacheSize = value;
+                        Koko.Config.save();
+                    }
+
+                    QQC2.ToolTip {
+                        parent: thumbnailCacheSizeSlider.handle
+                        delay: 0
+                        visible: thumbnailCacheSizeSlider.pressed
+                        text: i18nc("@info:tooltip, %1 is a size in MiB", "%1 MiB", thumbnailCacheSizeSlider.value)
+                    }
+                }
+
+                subtitle: {
+                    const maxBytes = Koko.Config.thumbnailCacheSize * 1024 * 1024;
+                    const bytesPerPixel = 4; // Images will be 32bpp (QImage::Format_ RGB32, ARGB32, ARGB32_Premultiplied)
+
+                    const biggestImageBytes = Koko.Config.iconSize * Koko.Config.iconSize * bytesPerPixel;
+
+                    // A 48 MiB cache of 128x128 thumbnails fits at least 768, and is
+                    // observed to fit ~1000; this will of course vary based on the
+                    // aspect of the thumbnails being cached, but this seems reasonable.
+                    const typicalImageBytes = biggestImageBytes * (768/1000);
+
+                    const biggestImageCount = Math.round(maxBytes / biggestImageBytes);
+                    const typicalImageCount = Math.round(maxBytes / typicalImageBytes);
+
+                    if (biggestImageCount === 0) {
+                        return i18nc("@info", "Koko stores thumbnails in memory to reduce disk usage and improve performance when scrolling the gallery.<br/><br/>No thumbnails will be cached, and thumbnails will be directly retrieved from the disk cache.")
+                    }
+
+                    return i18nc("@info, %1 and %2 are counts of thumbnails, and can be assumed to never be <= 1, i.e. always plural",
+                                 "Koko stores thumbnails in memory to reduce disk usage and improve performance when scrolling the gallery.<br/><br/>At the current thumbnail size, at least %1 thumbnails will be cached, typically an estimated %2 thumbnails.",
+                                 biggestImageCount, typicalImageCount);
+                }
+            }
+        }
     }
 }
