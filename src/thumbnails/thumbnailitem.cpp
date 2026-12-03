@@ -138,13 +138,21 @@ void ThumbnailItem::updatePaintedRect()
 
     // NOTE:
     // KIO::PreviewJob returns an image smaller than the bounds when the aspect ratio is not square.
-    // In order to show at least most images square, we ask for a preview twice as big as needed and
-    // can therefore fill when the image has an aspect of less than or equal to 2:1 or 1:2, else fit.
-    //
-    // In the future, we should have a better solution for getting a preview that can fill the size
-    // we specify, so all thumbnails are filled.
+    // For example, a 128x128 thumbnail of an image that is 768x256 (3:1) returns a thumbnail of size
+    // 128x42.
+
+    // Previously, updateThumbnailSize doubled the requested thumbnail size:
+    //     const QSize thumbnailSize = (size() * devicePixelRatio * 2).toSize();
+    // It did this to show the center of an image up to a 2:1 aspect ratio, but this wastes memory and
+    // disk space for many thumbnails. We can't ask KIO for a centered preview up to a certain aspect,
+    // so we'll just go with KeepAspectRatio, which is what Dolphin previews do anyway. This also makes
+    // memory usage predictable (i.e. 128x128 is 64 KiB max with 4 bpp).
+    /*
     const Qt::AspectRatioMode aspectRatioMode =
         (boundingRect.width() <= imageSize.width() && boundingRect.height() <= imageSize.height()) ? Qt::KeepAspectRatioByExpanding : Qt::KeepAspectRatio;
+    */
+
+    const Qt::AspectRatioMode aspectRatioMode = Qt::KeepAspectRatio;
 
     scaled.scale(boundingRect.size(), aspectRatioMode);
     QRectF rect(QPointF(0, 0), scaled);
@@ -167,7 +175,7 @@ void ThumbnailItem::updateThumbnailSize(qreal devicePixelRatio)
     }
 
     // Double size as noted above
-    const QSize thumbnailSize = (size() * devicePixelRatio * 2).toSize();
+    const QSize thumbnailSize = (size() * devicePixelRatio).toSize();
     if (m_thumbnailSize != thumbnailSize) {
         m_thumbnailSize = thumbnailSize;
 
