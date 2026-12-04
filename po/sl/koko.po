@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 00:59+0000\n"
-"PO-Revision-Date: 2026-11-30 19:01+0100\n"
+"PO-Revision-Date: 2026-12-03 07:36+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -1582,20 +1582,20 @@ msgid ""
 "Could not save changes to <filename>%1</filename>. The edited image was kept "
 "at <filename>%2</filename>."
 msgstr ""
+"Ni bilo mogoče shraniti sprememb v <filename>%1</filename>. Urejena slika je "
+"bila shranjena v <filename>%2</filename>."
 
 #: qml/mediaview/MediaViewPage.qml:124
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title"
-#| msgid "Edit <filename>%1</filename>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "Could not save changes to <filename>%1</filename>."
-msgstr "Uredi <filename>%1</filename>"
+msgstr "Ni bilo mogoče shraniti sprememb v <filename>%1</filename>."
 
 #: qml/mediaview/MediaViewPage.qml:125
 #, kde-format
 msgctxt "@action:button"
 msgid "Retry"
-msgstr ""
+msgstr "Poskusi znova"
 
 #: qml/mediaview/MediaViewPage.qml:188
 #, kde-format
