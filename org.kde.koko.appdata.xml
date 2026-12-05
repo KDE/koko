@@ -161,6 +161,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
         <heading xml:lang="cs">Nové funkce</heading>
         <heading xml:lang="es">Nuevas funcionalidades</heading>
         <heading xml:lang="he">יכולות חדשות</heading>
+        <heading xml:lang="ia">Nove Characteristicas</heading>
         <heading xml:lang="it">Nuove funzionalità</heading>
         <heading xml:lang="ka">ახალი ფუნქციები</heading>
         <heading xml:lang="nl">Nieuwe mogelijkheden</heading>
@@ -194,6 +195,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="cs">Přejmenování položek</li>
           <li xml:lang="es">Cambio de nombre de elementos</li>
           <li xml:lang="he">שינוי שמות פריטים</li>
+          <li xml:lang="ia">Renomina elementos </li>
           <li xml:lang="it">Rinomina elementi</li>
           <li xml:lang="ka">ელემენტების სახელის გადარქმევა</li>
           <li xml:lang="nl">Items hernoemen</li>
@@ -258,6 +260,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="cs">Táhnout a pustit</li>
           <li xml:lang="es">Arrastrar y soltar</li>
           <li xml:lang="he">גרירה ושחרור</li>
+          <li xml:lang="ia">Traher e Poner</li>
           <li xml:lang="it">Trascinamento</li>
           <li xml:lang="ka">გადათრევა და დაგდება</li>
           <li xml:lang="nl">Slepen-en-loslaten</li>
@@ -344,6 +347,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
         <heading xml:lang="cs">Významná vylepšení uživatelského rozhraní</heading>
         <heading xml:lang="es">Mejoras significativas de la interfaz de usuario</heading>
         <heading xml:lang="he">שיפורי ממשק משתמש משמעותיים</heading>
+        <heading xml:lang="ia">Perfectionamentos de UI (interfacie de usator) significative  </heading>
         <heading xml:lang="it">Miglioramenti significativi all'interfaccia utente</heading>
         <heading xml:lang="ka">ინტერფეისი მნიშვნელოვნად გაუმჯობესდა</heading>
         <heading xml:lang="nl">Significante verbeteringen aan het gebruikersinterface</heading>
