@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 00:55+0000\n"
-"PO-Revision-Date: 2026-10-30 16:30+0100\n"
+"PO-Revision-Date: 2026-12-04 16:11+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -1811,7 +1811,7 @@ msgstr "Dies"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Color scheme:"
-msgstr ""
+msgstr "Schema de color"
 
 #: qml/Settings/GeneralConfigPage.qml:17
 #, kde-format
@@ -1820,8 +1820,7 @@ msgid "Thumbnail size:"
 msgstr "Dimension de miniatura:"
 
 #: qml/Settings/GeneralConfigPage.qml:37
-#, fuzzy, kde-format
-#| msgid "%1 px"
+#, kde-format
 msgctxt "@info:tooltip, %1 is a size in pixels"
 msgid "%1 px"
 msgstr "%1 px"
