@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 00:59+0000\n"
-"PO-Revision-Date: 2026-10-06 13:02+0300\n"
+"PO-Revision-Date: 2026-11-09 16:16+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -1079,12 +1079,10 @@ msgid "Previous image"
 msgstr "Edellinen kuva"
 
 #: qml/ActionCollection.qml:103
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the previous image"
-msgstr "Edellinen kuva"
+msgstr "Näytä edellinen kuva"
 
 #: qml/ActionCollection.qml:109
 #, kde-format
@@ -1093,12 +1091,10 @@ msgid "Next image"
 msgstr "Seuraava kuva"
 
 #: qml/ActionCollection.qml:110
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Share this image"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the next image"
-msgstr "Jaa tämä kuva"
+msgstr "Näytä seuraava kuva"
 
 #: qml/ActionCollection.qml:117
 #, kde-format
@@ -1707,15 +1703,13 @@ msgstr "Lähennä"
 #, kde-format
 msgctxt "@action:button Fit the whole image within the view"
 msgid "Fit"
-msgstr ""
+msgstr "Sovita"
 
 #: qml/mediaview/MediaViewPage.qml:1056
-#, fuzzy, kde-format
-#| msgctxt "@label, annotation tool option"
-#| msgid "Fill:"
+#, kde-format
 msgctxt "@action:button Fill the view with the image, cropping it if necessary"
 msgid "Fill"
-msgstr "Täyttö:"
+msgstr "Täytä"
 
 #: qml/mediaview/MediaViewPage.qml:1298 qml/Settings/GeneralConfigPage.qml:255
 #, kde-format
@@ -1851,7 +1845,7 @@ msgstr "Päivät"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Color scheme:"
-msgstr ""
+msgstr "Väriteema:"
 
 #: qml/Settings/GeneralConfigPage.qml:17
 #, kde-format
