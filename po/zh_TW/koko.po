@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 00:59+0000\n"
-"PO-Revision-Date: 2026-12-02 17:13+0900\n"
+"PO-Revision-Date: 2026-12-09 00:16+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -1554,20 +1554,20 @@ msgid ""
 "Could not save changes to <filename>%1</filename>. The edited image was kept "
 "at <filename>%2</filename>."
 msgstr ""
+"無法儲存變更到 <filename>%1</filename>。編輯後的影像已保留在 <filename>%2</"
+"filename>。"
 
 #: qml/mediaview/MediaViewPage.qml:124
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title"
-#| msgid "Edit <filename>%1</filename>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "Could not save changes to <filename>%1</filename>."
-msgstr "編輯<filename>%1</filename>"
+msgstr "無法儲存變更到 <filename>%1</filename>。"
 
 #: qml/mediaview/MediaViewPage.qml:125
 #, kde-format
 msgctxt "@action:button"
 msgid "Retry"
-msgstr ""
+msgstr "重試"
 
 #: qml/mediaview/MediaViewPage.qml:188
 #, kde-format
