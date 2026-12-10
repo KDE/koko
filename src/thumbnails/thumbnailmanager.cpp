@@ -10,7 +10,7 @@
 
 #include "thumbnailmanager.h"
 
-// How many images we keep in our local cache (KIO's cache is utilised,
+// How many images we keep in our local cache (KIO's cache is utilized,
 // but this lets us avoid going to disk)
 static constexpr int s_cacheSize = 2000;
 

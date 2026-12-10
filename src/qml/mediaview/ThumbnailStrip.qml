@@ -114,7 +114,7 @@ ListView {
         positionViewAtIndex(currentIndex, ListView.Center);
     }
 
-    // Prioritise thumbnailing delegates closest to the currentIndex
+    // Prioritize thumbnailing delegates closest to the currentIndex
     function calculateThumbnailPriority(delegate: Item): int {
         const distance = Math.abs(delegate.index - thumbnailView.currentIndex);
         const isAfter = delegate.index > thumbnailView.currentIndex;

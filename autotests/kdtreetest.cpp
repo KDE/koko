@@ -51,7 +51,7 @@ void KdTreeTest::testSearch()
     tree.insert(52.5069312, 13.1445517, berlin);
 
     KdNode *res = tree.findNearest(51.5287718, -0.2416818); // London, United Kingdom coordinates
-    QCOMPARE(res->data.value("name"), berlin.value("name")); // Berlin is the nearest neighbour of London
+    QCOMPARE(res->data.value("name"), berlin.value("name")); // Berlin is the nearest neighbor of London
 
     // Numbers should not lose precision (Apart from the normal loss with floats)
     // This prevents someone from using int variables to store the positions

@@ -90,7 +90,7 @@ Kirigami.ScrollablePage {
                     text: i18nc("@option:radio As in, sorting mode", "Natural sorting")
                     QQC2.ButtonGroup.group: sortBehaviorGroup
                     checked: Koko.Config.sortBehavior === Koko.Config.Natural
-                    enabled: !Koko.Config.isSortBehavorImmutable
+                    enabled: !Koko.Config.isSortBehaviorImmutable
                     onToggled: {
                         Koko.Config.sortBehavior = Koko.Config.Natural;
                         Koko.Config.save();
@@ -103,7 +103,7 @@ Kirigami.ScrollablePage {
                     text: i18nc("@option:radio As in, sorting mode", "Alphabetical (case insensitive)")
                     QQC2.ButtonGroup.group: sortBehaviorGroup
                     checked: Koko.Config.sortBehavior === Koko.Config.AlphabeticalCaseInsensitive
-                    enabled: !Koko.Config.isSortBehavorImmutable
+                    enabled: !Koko.Config.isSortBehaviorImmutable
                     onToggled: {
                         Koko.Config.sortBehavior = Koko.Config.AlphabeticalCaseInsensitive;
                         Koko.Config.save();
@@ -116,7 +116,7 @@ Kirigami.ScrollablePage {
                     text: i18nc("@option:radio As in, sorting mode", "Alphabetical (case sensitive)")
                     QQC2.ButtonGroup.group: sortBehaviorGroup
                     checked: Koko.Config.sortBehavior === Koko.Config.AlphabeticalCaseSensitive
-                    enabled: !Koko.Config.isSortBehavorImmutable
+                    enabled: !Koko.Config.isSortBehaviorImmutable
                     onToggled: {
                         Koko.Config.sortBehavior = Koko.Config.AlphabeticalCaseSensitive;
                         Koko.Config.save();

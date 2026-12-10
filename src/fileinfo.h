@@ -46,7 +46,7 @@ public:
      * The type of file.
      */
     enum Type {
-        UnknownType, ///< This is an unknown file, we don't recognise it as anything we can display.
+        UnknownType, ///< This is an unknown file, we don't recognize it as anything we can display.
         RasterImageType, ///< A static raster image.
         VectorImageType, ///< A vector image.
         AnimatedImageType, ///< An animated raster image.

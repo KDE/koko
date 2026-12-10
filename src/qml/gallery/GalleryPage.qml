@@ -730,7 +730,7 @@ Kirigami.ScrollablePage {
 
         model: gallerySortFilterProxyModel
 
-        // Prioritise thumbnailing delegates closest to the currentIndex
+        // Prioritize thumbnailing delegates closest to the currentIndex
         function calculateThumbnailPriority(delegate: Item): int {
             const distance = Math.abs(delegate.index - gridView.currentIndex);
             const isAfter = delegate.index > gridView.currentIndex;

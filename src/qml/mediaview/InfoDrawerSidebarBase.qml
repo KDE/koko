@@ -148,7 +148,7 @@ Flickable {
                     MouseArea {
                         anchors.fill: parent
 
-                        // Only recognise a drag when we move this distance
+                        // Only recognize a drag when we move this distance
                         readonly property int minimumDragDistance: 2
 
                         property int pressX: 0
@@ -177,7 +177,7 @@ Flickable {
                         }
 
                         onPressed: (mouse) => {
-                            // Store x,y such that we can recognise a drag when we move far enough
+                            // Store x,y such that we can recognize a drag when we move far enough
                             pressX = mouse.x;
                             pressY = mouse.y;
                             isDrag = false;

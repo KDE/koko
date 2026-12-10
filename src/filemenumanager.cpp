@@ -296,7 +296,7 @@ void FileMenuManager::updateActions()
     }
     Q_EMIT canSaveAsChanged();
 
-    // Open Containg Folder action
+    // Open Containing Folder action
     m_canOpenFolder = false;
     disconnectNamedAction(u"OpenFolder"_s);
     if (m_enabled && hasFile && std::all_of(m_urls.cbegin(), m_urls.cend(), [](const QUrl &url) {
@@ -390,7 +390,7 @@ void FileMenuManager::updateActions()
                 return;
             }
 
-            // TODO: Is better behaviour possible for multiple fileItems?
+            // TODO: Is better behavior possible for multiple fileItems?
             //       Maybe with multiple, we don't have fallback and verify that all
             //       localPath is the same first? Is fallback even proper?
             QString path = fileItems[0].localPath();
