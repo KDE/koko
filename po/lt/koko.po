@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 00:59+0000\n"
-"PO-Revision-Date: 2026-11-09 16:27+0200\n"
+"PO-Revision-Date: 2026-12-09 16:33+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -999,13 +999,13 @@ msgstr "Invertuoti pažymėtą mediją"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Show File Names"
-msgstr ""
+msgstr "Rodyti failų pavadinimus"
 
 #: qml/ActionCollection.qml:41
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Toggle the visibility of file names"
-msgstr ""
+msgstr "Perjungti failų pavadinimų matomumą"
 
 #: qml/ActionCollection.qml:48
 #, kde-format
@@ -1583,20 +1583,20 @@ msgid ""
 "Could not save changes to <filename>%1</filename>. The edited image was kept "
 "at <filename>%2</filename>."
 msgstr ""
+"Nepavyko įrašyti pakeitimų į <filename>%1</filename>. Pataisytas paveikslas "
+"buvo paliktas ties <filename>%2</filename>."
 
 #: qml/mediaview/MediaViewPage.qml:124
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title"
-#| msgid "Edit <filename>%1</filename>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "Could not save changes to <filename>%1</filename>."
-msgstr "Taisyti <filename>%1</filename>"
+msgstr "Nepavyko įrašyti pakeitimų į <filename>%1</filename>."
 
 #: qml/mediaview/MediaViewPage.qml:125
 #, kde-format
 msgctxt "@action:button"
 msgid "Retry"
-msgstr ""
+msgstr "Bandyti dar kartą"
 
 #: qml/mediaview/MediaViewPage.qml:188
 #, kde-format
@@ -2049,19 +2049,19 @@ msgstr "Visa medija"
 #, kde-format
 msgctxt "@info: button's text"
 msgid "Hide sidebar"
-msgstr ""
+msgstr "Slėpti šoninę juostą"
 
 #: qml/Sidebar.qml:361
 #, kde-format
 msgctxt "@info: tooltip"
 msgid "Show sidebar"
-msgstr ""
+msgstr "Rodyti šoninę juostą"
 
 #: qml/Sidebar.qml:361
 #, kde-format
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
-msgstr ""
+msgstr "Slėpti šoninę juostą"
 
 #~ msgctxt "@info:tooltip, %1 is a size in pixels"
 #~ msgid "%1 px"
