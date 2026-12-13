@@ -193,6 +193,7 @@ Keywords[sl]=Slika;Predstavitev;Grafika;Galerija;fotografije;
 Keywords[sv]=Bild;Bildspel;Grafik;Galleri;foton;
 Keywords[tr]=Resim;Slayt Gösterisi;Grafikler;Galeri;Fotoğraf;Görsel;koko;Fotoğraf;Görüntü;
 Keywords[uk]=Picture;Slideshow;Graphics;Gallery;koko;малюнок;слайд;показ;графіка;галерея;фото;
+Keywords[zh_CN]=图片；幻灯片；图形；画廊；照片；
 Keywords[zh_TW]=Picture;Slideshow;Graphics;Gallery;影像;幻燈片;相簿;圖片;koko;相片;
 Exec=koko %U
 Terminal=false
