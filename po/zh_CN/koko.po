@@ -41,7 +41,7 @@ msgstr "线条："
 msgctxt "px: pixels"
 msgid "%1px"
 msgid_plural "%1px"
-msgstr[0] "%1 像素"
+msgstr[0] "%1p像素"
 
 #: editor/AnnotationOptionsToolBarContents.qml:97
 #, kde-format
@@ -90,14 +90,14 @@ msgstr "字体："
 msgctxt "%2 font family, %3 font style name, %1 font point size"
 msgid "%2 %3 %1pt"
 msgid_plural "%2 %3 %1pts"
-msgstr[0] "%2 %3 %1 点"
+msgstr[0] "%2 %3 %1p点"
 
 #: editor/AnnotationOptionsToolBarContents.qml:300
 #, kde-format
 msgctxt "%2 font family %1 font point size"
 msgid "%2 %1pt"
 msgid_plural "%2 %1pts"
-msgstr[0] "%2 %1 点"
+msgstr[0] "%2 %1p 点"
 
 #: editor/AnnotationOptionsToolBarContents.qml:345
 #, kde-format
@@ -495,55 +495,55 @@ msgstr "翻转 (垂直)"
 #, kde-format
 msgctxt "@action:button Adjust the colors of an image"
 msgid "Adjust Colors"
-msgstr ""
+msgstr "调整颜色"
 
 #: editor/EditorView.qml:685
 #, kde-format
 msgctxt "@label:slider"
 msgid "Brightness:"
-msgstr ""
+msgstr "亮度："
 
 #: editor/EditorView.qml:735
 #, kde-format
 msgctxt "@info:tooltip color brightness spinbox"
 msgid "Brightness"
-msgstr ""
+msgstr "亮度"
 
 #: editor/EditorView.qml:766
 #, kde-format
 msgctxt "@label:slider"
 msgid "Contrast:"
-msgstr ""
+msgstr "对比度："
 
 #: editor/EditorView.qml:814
 #, kde-format
 msgctxt "@info:tooltip color contrast spinbox"
 msgid "Contrast"
-msgstr ""
+msgstr "对比度"
 
 #: editor/EditorView.qml:835
 #, kde-format
 msgctxt "@label:slider"
 msgid "Gamma:"
-msgstr ""
+msgstr "伽玛值："
 
 #: editor/EditorView.qml:887
 #, kde-format
 msgctxt "@info:tooltip color gamma spinbox"
 msgid "Gamma"
-msgstr ""
+msgstr "伽马"
 
 #: editor/EditorView.qml:913
 #, kde-format
 msgctxt "@action:button reset color adjustment controls"
 msgid "Reset"
-msgstr ""
+msgstr "重置"
 
 #: editor/EditorView.qml:920
 #, kde-format
 msgctxt "@action:button apply color adjustment to image"
 msgid "Apply"
-msgstr ""
+msgstr "应用"
 
 #: editor/EditorView.qml:950
 #, kde-format
@@ -695,13 +695,13 @@ msgstr "注释"
 #, kde-kuit-format
 msgctxt "@title"
 msgid "<application>Koko</application>"
-msgstr ""
+msgstr "<application>Koko</application>"
 
 #: main.cpp:68
 #, kde-kuit-format
 msgctxt "@title"
 msgid "Koko is an image viewer for your image collection."
-msgstr ""
+msgstr "Koko 是一个用于查看你的图片集合的图像查看器。"
 
 #: main.cpp:70
 #, kde-kuit-format
@@ -772,7 +772,7 @@ msgstr "您想打开的图像路径"
 #, kde-format
 msgctxt "@title"
 msgid "All media"
-msgstr ""
+msgstr "所有媒体"
 
 #: models/galleryfavoritesmodel.cpp:23
 #, kde-format
@@ -783,22 +783,22 @@ msgstr "收藏"
 #: models/galleryfoldermodel.cpp:64
 #, kde-format
 msgid "Root"
-msgstr ""
+msgstr "根相册"
 
 #: models/galleryfoldermodel.cpp:68
 #, kde-format
 msgid "Home"
-msgstr ""
+msgstr "主页"
 
 #: models/galleryfoldermodel.cpp:73
 #, kde-format
 msgid "Trash"
-msgstr ""
+msgstr "回收站"
 
 #: models/galleryfoldermodel.cpp:77
 #, kde-format
 msgid "Network"
-msgstr ""
+msgstr "网络"
 
 #: models/gallerylocationmodel.cpp:56 models/gallerylocationmodel.cpp:191
 #, kde-format
@@ -860,7 +860,7 @@ msgstr "时间"
 #, kde-format
 msgctxt "Navigation buttons actions group"
 msgid "Navigation"
-msgstr ""
+msgstr "导航"
 
 #: navigationactions.cpp:52
 #, kde-format
@@ -878,7 +878,7 @@ msgstr "转到视频"
 #, kde-format
 msgctxt "@action:button Navigation button"
 msgid "Navigate to all media"
-msgstr ""
+msgstr "导航到所有媒体"
 
 #: navigationactions.cpp:60
 #, kde-format
@@ -954,7 +954,7 @@ msgstr "此图像的分享 URL 为 <a href='%1'>%1</a>"
 #, kde-format
 msgctxt "Actions category"
 msgid "Gallery"
-msgstr ""
+msgstr "相册"
 
 #: qml/ActionCollection.qml:24
 #, kde-format
@@ -984,25 +984,25 @@ msgstr "反向选中的媒体文件"
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Show File Names"
-msgstr ""
+msgstr "显示文件名"
 
 #: qml/ActionCollection.qml:41
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Toggle the visibility of file names"
-msgstr ""
+msgstr "切换文件名的可见性"
 
 #: qml/ActionCollection.qml:48
 #, kde-format
 msgctxt "Actions category"
 msgid "Media View"
-msgstr ""
+msgstr "媒体视图"
 
 #: qml/ActionCollection.qml:53
 #, kde-format
 msgctxt "@action:intoolbar Edit an image"
 msgid "Edit"
-msgstr ""
+msgstr "编辑"
 
 #: qml/ActionCollection.qml:54
 #, kde-format
@@ -1014,19 +1014,19 @@ msgstr "编辑此图像"
 #, kde-format
 msgctxt "@action:intoolbar Share an image/video"
 msgid "Share"
-msgstr ""
+msgstr "分享"
 
 #: qml/ActionCollection.qml:65
 #, kde-format
 msgctxt "@action:intoolbar Show information about an image/video"
 msgid "Info"
-msgstr ""
+msgstr "详情"
 
 #: qml/ActionCollection.qml:72
 #, kde-format
 msgctxt "@action:intoolbar Start a slideshow"
 msgid "Slideshow"
-msgstr ""
+msgstr "幻灯片放映"
 
 #: qml/ActionCollection.qml:74
 #, kde-format
@@ -1038,13 +1038,13 @@ msgstr "开始幻灯片放映"
 #, kde-format
 msgctxt "@action:intoolbar Toggle visibility of toolbars and other UI elements"
 msgid "Show Controls"
-msgstr ""
+msgstr "显示控件"
 
 #: qml/ActionCollection.qml:83
 #, kde-format
 msgctxt "@action:intoolbar Toggle visibility of toolbar"
 msgid "Show Thumbnail Toolbar"
-msgstr ""
+msgstr "显示缩略图工具栏"
 
 #: qml/ActionCollection.qml:84
 #, kde-format
@@ -1062,7 +1062,7 @@ msgstr "隐藏缩略图工具栏"
 #, kde-format
 msgctxt "@action:button Play or pause video"
 msgid "Play/Pause Video"
-msgstr ""
+msgstr "播放/暂停视频"
 
 #: qml/ActionCollection.qml:102
 #, kde-format
@@ -1074,7 +1074,7 @@ msgstr "上一张图像"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the previous image"
-msgstr ""
+msgstr "显示上一张图片"
 
 #: qml/ActionCollection.qml:109
 #, kde-format
@@ -1086,13 +1086,13 @@ msgstr "下一张图像"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the next image"
-msgstr ""
+msgstr "显示下一张图片"
 
 #: qml/ActionCollection.qml:117
 #, kde-format
 msgctxt "Actions category"
 msgid "File"
-msgstr ""
+msgstr "文件"
 
 #: qml/ActionCollection.qml:122
 #, kde-format
@@ -1122,13 +1122,13 @@ msgstr "复制位置"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Properties"
-msgstr ""
+msgstr "&属性"
 
 #: qml/ActionCollection.qml:175
 #, kde-format
 msgctxt "Actions category"
 msgid "Edit mode actions"
-msgstr ""
+msgstr "编辑操作"
 
 #: qml/ActionCollection.qml:179
 #, kde-format
@@ -1194,13 +1194,13 @@ msgstr[0] "%1 个项目"
 msgctxt "@info"
 msgid "%1 item moved to trash"
 msgid_plural "%1 items moved to trash"
-msgstr[0] ""
+msgstr[0] "已将%1个项目移至回收站。"
 
 #: qml/gallery/GalleryPage.qml:180
 #, kde-format
 msgctxt "@action:button Undo moving items to trash"
 msgid "Undo"
-msgstr ""
+msgstr "撤销"
 
 #: qml/gallery/GalleryPage.qml:193
 #, kde-format
@@ -1374,14 +1374,14 @@ msgstr "未找到媒体"
 msgctxt "@info:status"
 msgid "%1 item selected"
 msgid_plural "%1 items selected"
-msgstr[0] ""
+msgstr[0] "选中了 %1 个项目"
 
 #: qml/gallery/GalleryPage.qml:1025
 #, kde-format
 msgctxt "@info:status"
 msgid "%1 item"
 msgid_plural "%1 items"
-msgstr[0] ""
+msgstr[0] "%1个项目"
 
 #: qml/gallery/NavigatorComponent.qml:53
 #, kde-format
@@ -1469,7 +1469,7 @@ msgstr "当前评分 %1"
 #, kde-format
 msgctxt "@label"
 msgid "Comment:"
-msgstr ""
+msgstr "备注:"
 
 #: qml/mediaview/InfoDrawerSidebarBase.qml:247
 #, kde-format
@@ -1535,13 +1535,13 @@ msgstr "—"
 #, kde-format
 msgctxt "Undo moving items to trash"
 msgid "Undo"
-msgstr ""
+msgstr "撤销"
 
 #: qml/mediaview/MediaViewPage.qml:108
 #, kde-format
 msgctxt "@info"
 msgid "%1 of %2"
-msgstr ""
+msgstr "第 %1 个，共 %2 个"
 
 #: qml/mediaview/MediaViewPage.qml:123
 #, kde-kuit-format
@@ -1550,20 +1550,20 @@ msgid ""
 "Could not save changes to <filename>%1</filename>. The edited image was kept "
 "at <filename>%2</filename>."
 msgstr ""
+"无法保存对 <filename>%1</filename> 的更改。编辑后的图片已保存在 <filename>"
+"%2</filename>。"
 
 #: qml/mediaview/MediaViewPage.qml:124
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title"
-#| msgid "Edit <filename>%1</filename>"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "Could not save changes to <filename>%1</filename>."
-msgstr "编辑 <filename>%1</filename>"
+msgstr "无法保存对 <filename>%1</filename> 的更改。"
 
 #: qml/mediaview/MediaViewPage.qml:125
 #, kde-format
 msgctxt "@action:button"
 msgid "Retry"
-msgstr ""
+msgstr "重试"
 
 #: qml/mediaview/MediaViewPage.qml:188
 #, kde-format
@@ -1593,7 +1593,7 @@ msgstr "查看该图像的信息"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Actions"
-msgstr ""
+msgstr "操作"
 
 #: qml/mediaview/MediaViewPage.qml:382
 #, kde-format
@@ -1689,13 +1689,13 @@ msgstr "放大"
 #, kde-format
 msgctxt "@action:button Fit the whole image within the view"
 msgid "Fit"
-msgstr ""
+msgstr "适合"
 
 #: qml/mediaview/MediaViewPage.qml:1056
 #, kde-format
 msgctxt "@action:button Fill the view with the image, cropping it if necessary"
 msgid "Fill"
-msgstr ""
+msgstr "填满视图"
 
 #: qml/mediaview/MediaViewPage.qml:1298 qml/Settings/GeneralConfigPage.qml:255
 #, kde-format
@@ -1830,7 +1830,7 @@ msgstr "日"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Color scheme:"
-msgstr ""
+msgstr "配色方案："
 
 #: qml/Settings/GeneralConfigPage.qml:17
 #, kde-format
@@ -1842,55 +1842,55 @@ msgstr "缩略图大小："
 #, kde-format
 msgctxt "@info:tooltip, %1 is a size in pixels"
 msgid "%1 px"
-msgstr ""
+msgstr "%1 像素"
 
 #: qml/Settings/GeneralConfigPage.qml:48
 #, kde-format
 msgctxt "@title:group"
 msgid "File types"
-msgstr ""
+msgstr "文件类型"
 
 #: qml/Settings/GeneralConfigPage.qml:56
 #, kde-format
 msgctxt "@option:check"
 msgid "Images and videos"
-msgstr ""
+msgstr "图片和视频"
 
 #: qml/Settings/GeneralConfigPage.qml:69
 #, kde-format
 msgctxt "@option:check"
 msgid "Images only"
-msgstr ""
+msgstr "仅图像"
 
 #: qml/Settings/GeneralConfigPage.qml:82
 #, kde-format
 msgctxt "@title:group"
 msgid "Gallery Sorting"
-msgstr ""
+msgstr "相册排序"
 
 #: qml/Settings/GeneralConfigPage.qml:90
 #, kde-format
 msgctxt "@option:radio As in, sorting mode"
 msgid "Natural sorting"
-msgstr ""
+msgstr "自然排序"
 
 #: qml/Settings/GeneralConfigPage.qml:103
 #, kde-format
 msgctxt "@option:radio As in, sorting mode"
 msgid "Alphabetical (case insensitive)"
-msgstr ""
+msgstr "按字母顺序（不区分大小写）"
 
 #: qml/Settings/GeneralConfigPage.qml:116
 #, kde-format
 msgctxt "@option:radio As in, sorting mode"
 msgid "Alphabetical (case sensitive)"
-msgstr ""
+msgstr "按字母顺序（区分大小写）"
 
 #: qml/Settings/GeneralConfigPage.qml:129
 #, kde-format
 msgctxt "@title:group"
 msgid "Image Background"
-msgstr ""
+msgstr "图像背景"
 
 #: qml/Settings/GeneralConfigPage.qml:137
 #, kde-format
@@ -1926,13 +1926,13 @@ msgstr "主题默认"
 #, kde-format
 msgctxt "@option:check"
 msgid "Show a checkerboard behind transparent images"
-msgstr ""
+msgstr "在透明图像后方显示棋盘格"
 
 #: qml/Settings/GeneralConfigPage.qml:207
 #, kde-format
 msgctxt "@title:group"
 msgid "Image View"
-msgstr ""
+msgstr "图像视图"
 
 #: qml/Settings/GeneralConfigPage.qml:212
 #, kde-format
@@ -1962,7 +1962,7 @@ msgstr "常规"
 #, kde-format
 msgctxt "@action:button"
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "键盘快捷键"
 
 #: qml/Settings/PhotosConfigurationView.qml:30
 #, kde-format
@@ -1996,33 +1996,33 @@ msgstr "显示菜单"
 #: qml/Sidebar.qml:225
 #, kde-format
 msgid "Folders"
-msgstr ""
+msgstr "文件夹"
 
 #: qml/Sidebar.qml:251
 #, kde-format
 msgid "Collections"
-msgstr ""
+msgstr "相册集合"
 
 #: qml/Sidebar.qml:259
 #, kde-format
 msgctxt "@action:button Navigation entry in sidebar"
 msgid "All media"
-msgstr ""
+msgstr "所有媒体"
 
 #: qml/Sidebar.qml:359
 #, kde-format
 msgctxt "@info: button's text"
 msgid "Hide sidebar"
-msgstr ""
+msgstr "隐藏侧边栏"
 
 #: qml/Sidebar.qml:361
 #, kde-format
 msgctxt "@info: tooltip"
 msgid "Show sidebar"
-msgstr ""
+msgstr "展开侧边栏"
 
 #: qml/Sidebar.qml:361
 #, kde-format
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
-msgstr ""
+msgstr "隐藏侧边栏"
