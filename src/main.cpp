@@ -25,6 +25,7 @@
 #include <QApplication>
 #include <QCommandLineOption>
 #include <QCommandLineParser>
+#include <QImageReader>
 #include <QQuickStyle>
 #include <QQuickView>
 
@@ -54,6 +55,10 @@ using namespace Qt::StringLiterals;
 int main(int argc, char **argv)
 {
     QApplication app(argc, argv);
+
+    // Raise Qt's default 256 MB limit so large images can be opened
+    QImageReader::setAllocationLimit(2048);
+
 #ifndef Q_OS_ANDROID
     // Default to org.kde.desktop style unless the user forces another style
     if (qEnvironmentVariableIsEmpty("QT_QUICK_CONTROLS_STYLE")) {
