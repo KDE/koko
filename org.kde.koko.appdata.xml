@@ -191,6 +191,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="ru">Режим «Все фотографии»</li>
           <li xml:lang="sk">Zobrazenie „Všetky fotky“</li>
           <li xml:lang="sl">Pogled "Vse fotografije"</li>
+          <li xml:lang="tr">“Tüm Fotoğraflar” görünümü</li>
           <li xml:lang="uk">Режим перегляду «Усі фотографії»</li>
           <li>Rename items</li>
           <li xml:lang="ar">تغيير التّسمية</li>
@@ -228,6 +229,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="ru">Показ стандартного окна «Свойства»</li>
           <li xml:lang="sk">Zobrazenie štandardného okna „vlastnosti“</li>
           <li xml:lang="sl">Prikaže standardno okno "lastnosti"</li>
+          <li xml:lang="tr">Standart “Özellikler” penceresini göster</li>
           <li xml:lang="uk">Показ стандартного вікна «Властивості»</li>
           <li>Cut &amp; paste items</li>
           <li xml:lang="ar">اقطع والصق العناصر</li>
@@ -264,6 +266,7 @@ SPDX-FileCopyrightText: 2018 Aleix Pol <aleixpol@kde.org>
           <li xml:lang="ru">Режимы масштабирования «Вместить» и «Заполнить»</li>
           <li xml:lang="sk">Režimy zväčšenia „Prispôsobiť“ a „Vyplniť“</li>
           <li xml:lang="sl">Načina povečave »Prilagodi« in »Zapolni«</li>
+          <li xml:lang="tr">“Sığdır” ve “Doldur” yakınlaştırma kipleri</li>
           <li xml:lang="uk">Режими масштабування «Підбір» і «Заповнення»</li>
           <li>Drag-and-drop</li>
           <li xml:lang="ar">السحب والإفلات</li>
