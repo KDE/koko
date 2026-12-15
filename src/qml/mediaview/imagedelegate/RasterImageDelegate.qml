@@ -15,7 +15,29 @@ import org.kde.koko
 BaseImageDelegate {
     id: root
 
-    loaded: image.status == Image.Ready
+    readonly property alias pageIndex: image.currentFrame
+    readonly property alias pageCount: image.frameCount
+    property real pageZoom: -1
+    property bool requestingPage: false
+
+    zoomOnLoad: pageZoom >= 0 ? pageZoom : (Config.rememberZoom ? State.zoom : 0)
+    onIsCurrentChanged: {
+        if (!isCurrent) {
+            pageZoom = -1;
+        }
+    }
+
+    function stepPage(step: int): void {
+        const page = image.currentFrame + step;
+        if (root.isCurrent && root.loaded && page >= 0 && page < image.frameCount) {
+            root.pageZoom = root.autoFit ? 0 : root.zoomFactor;
+            root.requestingPage = true;
+            image.currentFrame = page;
+            root.requestingPage = false;
+        }
+    }
+
+    loaded: !requestingPage && image.status === Image.Ready
     loading: image.status == Image.Loading
 
     sourceWidth: image.implicitWidth

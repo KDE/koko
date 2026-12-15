@@ -100,6 +100,17 @@ public:
     Q_PROPERTY(Type type READ type NOTIFY infoChanged)
     Type type() const;
 
+    enum PageNavigationUnit {
+        NoPageNavigation,
+        DocumentPage,
+        StaticImage,
+        ImageView,
+    };
+    Q_ENUM(PageNavigationUnit)
+
+    Q_PROPERTY(PageNavigationUnit pageNavigationUnit READ pageNavigationUnit NOTIFY infoChanged)
+    PageNavigationUnit pageNavigationUnit() const;
+
     /**
      * The width of the file.
      *

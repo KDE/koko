@@ -155,8 +155,12 @@ Kirigami.Page {
             AC.ActionCollection.collection: "org.kde.koko.mediaview"
 
             visible: currentFileInfo.writable && ((listView.currentItem && listView.currentItem.type === Koko.FileInfo.RasterImageType) || (imagePlaceholder && imagePlaceholder.type === Koko.FileInfo.RasterImageType))
-            enabled: mainWindow.pageStack.layers.depth < 3
+            enabled: visible && listView.currentItem?.url === root.url && listView.currentItem.canEdit
+                && mainWindow.pageStack.layers.depth < 3
             onTriggered: {
+                if (!editAction.enabled) {
+                    return;
+                }
                 const sourceUrl = root.url;
                 const localUrl = currentFileInfo.localSource;
                 const page = root.mainWindow.pageStack.layers.push(Qt.createComponent("org.kde.photos.editor", "EditorView"), {
@@ -758,6 +762,88 @@ Kirigami.Page {
 
             display: QQC2.AbstractButton.IconOnly
             action: nextImageAction
+        }
+
+        KAC.FloatingToolBar {
+            id: pageBar
+
+            readonly property var raster: listView.currentItem?.rasterItem ?? null
+            readonly property int pageCount: raster?.pageCount ?? 0
+            readonly property var labels: {
+                switch (listView.currentItem?.pageNavigationUnit) {
+                case Koko.FileInfo.DocumentPage:
+                    return {
+                        previous: i18nc("@action:button", "Previous page"),
+                        next: i18nc("@action:button", "Next page"),
+                        status: (number) => i18nc("@info:status", "Page %1 of %2", number, pageBar.pageCount)
+                    };
+                case Koko.FileInfo.StaticImage:
+                    return {
+                        previous: i18nc("@action:button", "Previous image"),
+                        next: i18nc("@action:button", "Next image"),
+                        status: (number) => i18nc("@info:status", "Image %1 of %2", number, pageBar.pageCount)
+                    };
+                case Koko.FileInfo.ImageView:
+                    return {
+                        previous: i18nc("@action:button", "Previous view"),
+                        next: i18nc("@action:button", "Next view"),
+                        status: (number) => i18nc("@info:status", "View %1 of %2", number, pageBar.pageCount)
+                    };
+                default:
+                    return { previous: "", next: "", status: () => "" };
+                }
+            }
+
+            Kirigami.Theme.colorSet: Kirigami.Theme.Complementary
+            parent: listView
+            anchors {
+                top: parent.top
+                horizontalCenter: parent.horizontalCenter
+                margins: Kirigami.Units.largeSpacing
+            }
+            z: 1
+            visible: root.mainWindow.controlsVisible && listView.currentItem?.supportsPageNavigation === true
+            padding: Kirigami.Units.smallSpacing
+            leftPadding: padding + (Application.layoutDirection === Qt.LeftToRight ? Kirigami.Units.smallSpacing : 0)
+            rightPadding: padding + (Application.layoutDirection === Qt.RightToLeft ? Kirigami.Units.smallSpacing : 0)
+
+            contentItem: RowLayout {
+                layoutDirection: Application.layoutDirection
+
+                QQC2.Label {
+                    id: pageStatus
+
+                    horizontalAlignment: Text.AlignHCenter
+                    text: pageBar.labels.status((pageBar.raster?.pageIndex ?? 0) + 1)
+                    font.features: Object.assign({}, Kirigami.Theme.defaultFont.features, { "tnum": 1 })
+                }
+
+                QQC2.ToolButton {
+                    id: previousPageButton
+
+                    text: pageBar.labels.previous
+                    icon.name: Application.layoutDirection === Qt.RightToLeft ? "go-previous-rtl-symbolic" : "go-previous-symbolic"
+                    display: QQC2.AbstractButton.IconOnly
+                    enabled: pageBar.raster?.loaded === true && pageBar.raster.pageIndex > 0
+                    onClicked: pageBar.raster.stepPage(-1)
+                    QQC2.ToolTip.text: text
+                    QQC2.ToolTip.visible: hovered || visualFocus
+                    QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                }
+
+                QQC2.ToolButton {
+                    id: nextPageButton
+
+                    text: pageBar.labels.next
+                    icon.name: Application.layoutDirection === Qt.RightToLeft ? "go-next-rtl-symbolic" : "go-next-symbolic"
+                    display: QQC2.AbstractButton.IconOnly
+                    enabled: pageBar.raster?.loaded === true && pageBar.raster.pageIndex < pageBar.raster.pageCount - 1
+                    onClicked: pageBar.raster.stepPage(1)
+                    QQC2.ToolTip.text: text
+                    QQC2.ToolTip.visible: hovered || visualFocus
+                    QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
+                }
+            }
         }
 
         OverviewControl {

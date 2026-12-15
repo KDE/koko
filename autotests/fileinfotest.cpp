@@ -6,6 +6,7 @@
 #include <QTest>
 
 #include <QImage>
+#include <QImageReader>
 #include <QTemporaryFile>
 
 #include "fileinfo.h"
@@ -17,6 +18,7 @@ class FileInfoTest : public QObject
 private slots:
     void testSimple();
     void testCache();
+    void testMultipageTiff();
 };
 
 void FileInfoTest::testSimple()
@@ -72,6 +74,69 @@ void FileInfoTest::testCache()
         // still ready because cached
         QCOMPARE(fileInfo.status(), FileInfo::Status::Ready);
     }
+}
+
+void FileInfoTest::testMultipageTiff()
+{
+    if (!QImageReader::supportedImageFormats().contains("tiff")) {
+        QSKIP("The Qt TIFF plugin is unavailable.");
+    }
+
+    // Two grayscale pages with different sizes and pixel values.
+    const auto data = QByteArray::fromBase64(
+        "SUkqAAgAAAAJAAABBAABAAAAAgAAAAEBBAABAAAAAQAAAAIBAwABAAAACAAAAAMBAwABAAAAAQAAAAYBAwABAAAAAQAAABEBBAABAAAAegAAABYBBAABAAAAAQAA"
+        "ABcBBAABAAAAAgAAABwBAwABAAAAAQAAAIgAAAAKCgAAAABJSSoACAAAAAkAAAEEAAEAAAABAAAAAQEEAAEAAAACAAAAAgEDAAEAAAAIAAAAAwEDAAEAAAABAAAA"
+        "BgEDAAEAAAABAAAAEQEEAAEAAAD6AAAAFgEEAAEAAAACAAAAFwEEAAEAAAACAAAAHAEDAAEAAAABAAAAAAAAAPDwAAAAAA==");
+    QTemporaryFile tiff(QStringLiteral("XXXXXX.tiff"));
+    QVERIFY(tiff.open());
+    QCOMPARE(tiff.write(data), data.size());
+    tiff.close();
+
+    FileInfo info;
+    info.setSource(QUrl::fromLocalFile(tiff.fileName()));
+    QTRY_COMPARE(info.status(), FileInfo::Ready);
+    QCOMPARE(info.type(), FileInfo::RasterImageType);
+    QCOMPARE(info.pageNavigationUnit(), FileInfo::DocumentPage);
+
+    QImageReader reader(tiff.fileName());
+    QCOMPARE(reader.imageCount(), 2);
+    QVERIFY(!reader.jumpToImage(-1));
+    QVERIFY(!reader.jumpToImage(2));
+    QVERIFY(reader.jumpToImage(0));
+    const auto firstPage = reader.read();
+    QCOMPARE(firstPage.size(), QSize(2, 1));
+    QVERIFY(reader.jumpToImage(1));
+    const auto secondPage = reader.read();
+    QCOMPARE(secondPage.size(), QSize(1, 2));
+    QVERIFY(firstPage.pixelColor(0, 0) != secondPage.pixelColor(0, 0));
+    QVERIFY(reader.jumpToImage(0));
+    QCOMPARE(reader.read(), firstPage);
+
+    QTemporaryFile png(QStringLiteral("XXXXXX.png"));
+    QVERIFY(png.open());
+    QVERIFY(firstPage.save(&png, "PNG"));
+    png.close();
+    info.setSource(QUrl::fromLocalFile(png.fileName()));
+    QTRY_COMPARE(info.status(), FileInfo::Ready);
+    QCOMPARE(info.pageNavigationUnit(), FileInfo::NoPageNavigation);
+
+    info.setSource(QUrl::fromLocalFile(tiff.fileName()));
+    QCOMPARE(info.status(), FileInfo::Ready);
+    QCOMPARE(info.pageNavigationUnit(), FileInfo::DocumentPage);
+
+    QTemporaryFile pending(QStringLiteral("XXXXXX.tiff"));
+    QVERIFY(pending.open());
+    QCOMPARE(pending.write(data), data.size());
+    pending.close();
+    const auto pendingUrl = QUrl::fromLocalFile(pending.fileName());
+    info.setSource(pendingUrl);
+    QCOMPARE(info.status(), FileInfo::Reading);
+    info.setSource(QUrl::fromLocalFile(png.fileName()));
+
+    FileInfo pendingInfo;
+    pendingInfo.setSource(pendingUrl);
+    QTRY_COMPARE(pendingInfo.status(), FileInfo::Ready);
+    QCOMPARE(info.pageNavigationUnit(), FileInfo::NoPageNavigation);
 }
 
 QTEST_MAIN(FileInfoTest)

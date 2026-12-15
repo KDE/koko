@@ -34,6 +34,7 @@ struct FileInfoCacheEntry {
     bool writable = false;
     QString mimeType;
     FileInfo::Type type = FileInfo::UnknownType;
+    FileInfo::PageNavigationUnit pageNavigationUnit = FileInfo::NoPageNavigation;
     int width = -1;
     int height = -1;
 };
@@ -126,8 +127,29 @@ public:
             QImageReader reader(localSource.toLocalFile());
             reader.setAutoTransform(true);
 
-            if (entry->type == FileInfo::RasterImageType && reader.supportsAnimation()) {
-                entry->type = FileInfo::AnimatedImageType;
+            if (entry->type == FileInfo::UnknownType && (mimeType.isDefault() || mimeTypeName == QStringLiteral("application/x-iff"))) {
+                // An IFF collection may lack the magic of a single ILBM image.
+                reader.setDecideFormatFromContent(true);
+                if (reader.format() == "iff") {
+                    entry->type = FileInfo::RasterImageType;
+                    entry->mimeType = QStringLiteral("image/x-ilbm");
+                }
+            }
+
+            if (entry->type == FileInfo::RasterImageType) {
+                if (reader.supportsAnimation()) {
+                    entry->type = FileInfo::AnimatedImageType;
+                } else {
+                    // Other formats can expose icon sizes or mip levels as frames.
+                    const auto format = reader.format();
+                    if (format == "tiff" || format == "tif") {
+                        entry->pageNavigationUnit = FileInfo::DocumentPage;
+                    } else if (format == "iff" || format == "ilbm" || format == "lbm") {
+                        entry->pageNavigationUnit = FileInfo::StaticImage;
+                    } else if (format == "exr") {
+                        entry->pageNavigationUnit = FileInfo::ImageView;
+                    }
+                }
             }
 
             auto size = reader.size();
@@ -416,6 +438,11 @@ FileInfo::Type FileInfo::type() const
     }
 
     return m_info->type;
+}
+
+FileInfo::PageNavigationUnit FileInfo::pageNavigationUnit() const
+{
+    return m_info ? m_info->pageNavigationUnit : NoPageNavigation;
 }
 
 int FileInfo::width() const

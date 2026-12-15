@@ -79,13 +79,15 @@ ZoomArea {
     // not have the right implicit size yet. An delegate is also not always the
     // current item when loaded.
     property bool isZoomSet: false
+    property real zoomOnLoad: Koko.Config.rememberZoom ? Koko.State.zoom : 0
     function resetZoomContentSize() {
         if (loaded && isCurrent && !isZoomSet) {
-            if (Koko.Config.rememberZoom && Koko.State.zoom * sourceWidth > 1 && Koko.State.zoom * sourceHeight > 1) {
+            const zoom = root.zoomOnLoad
+            if (zoom * sourceWidth > 1 && zoom * sourceHeight > 1) {
                 root.autoFit = false
-                const size = multiplyContentSize(Koko.State.zoom, implicitContentWidth, implicitContentHeight)
-                root.contentX = root.boundedContentX(root.contentX / root.zoomFactor * Koko.State.zoom, size.width)
-                root.contentY = root.boundedContentY(root.contentY / root.zoomFactor * Koko.State.zoom, size.height)
+                const size = multiplyContentSize(zoom, implicitContentWidth, implicitContentHeight)
+                root.contentX = root.boundedContentX(root.contentX / root.zoomFactor * zoom, size.width)
+                root.contentY = root.boundedContentY(root.contentY / root.zoomFactor * zoom, size.height)
                 root.contentWidth = size.width
                 root.contentHeight = size.height
                 isZoomSet = true

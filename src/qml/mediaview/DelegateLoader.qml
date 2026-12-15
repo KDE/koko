@@ -20,6 +20,22 @@ Loader {
     required property url url
     readonly property alias type: info.type
     readonly property alias mimeType: info.mimeType
+    readonly property alias pageNavigationUnit: info.pageNavigationUnit
+    readonly property bool isCurrent: loader.ListView.isCurrentItem
+    readonly property RasterImageDelegate rasterItem: status === Loader.Ready && item?.source === info.localSource
+        ? (item as RasterImageDelegate) : null
+    readonly property bool supportsPageNavigation: info.status === Koko.FileInfo.Ready
+        && pageNavigationUnit !== Koko.FileInfo.NoPageNavigation && (rasterItem?.pageCount ?? 0) > 1
+    readonly property bool canEdit: info.status === Koko.FileInfo.Ready
+        && rasterItem?.loaded === true && rasterItem.pageCount === 1
+
+    onIsCurrentChanged: {
+        if (!isCurrent && rasterItem && rasterItem.pageIndex > 0) {
+            // A neighboring delegate can stay loaded, even during an asynchronous page change.
+            source = "";
+            setSource(info.delegateSource, info.initialProperties);
+        }
+    }
 
     readonly property bool dragging: item && item.dragging
     readonly property bool interactive: item && item.interactive
@@ -33,7 +49,7 @@ Loader {
     // Don't load images that are not going to be visible.
     active: visible
     onActiveChanged: {
-        if (active && info.delegateSource && info.initialProperties) {
+        if (active && info.status === Koko.FileInfo.Ready && info.delegateSource) {
             setSource(info.delegateSource, info.initialProperties);
         }
     }
@@ -45,30 +61,22 @@ Loader {
 
         source: loader.url
 
-        // Unfortunately, just binding active to visible above and using
-        // setSource in the onStatusChanged handler leads to occasional
-        // invisible images due to a slight race condition. Therefore,
-        // we need to store them separately and update whenever either
-        // delegateSource changes or the loader's active property changes.
+        // The loader can become active either before or after metadata arrives.
         property var initialProperties
         property url delegateSource
 
-        onDelegateSourceChanged: {
-            if (loader.active && delegateSource && initialProperties) {
-                loader.setSource(delegateSource, initialProperties);
-            }
-        }
-
-        onInfoChanged: statusChanged()
-        onStatusChanged: {
-            if (status != Koko.FileInfo.Ready) {
+        onInfoChanged: updateDelegate()
+        onStatusChanged: updateDelegate()
+        function updateDelegate(): void {
+            if (status !== Koko.FileInfo.Ready) {
+                loader.source = "";
                 return;
             }
 
             let delegate = "";
             let properties = {
                 source: Qt.binding(() => info.localSource),
-                isCurrent: Qt.binding(() => loader.ListView.isCurrentItem),
+                isCurrent: Qt.binding(() => loader.isCurrent),
                 mainWindow: root.mainWindow,
                 zoomToFill: Qt.binding(() => root.zoomToFill),
                 preferAsync: loader.asynchronous
@@ -77,7 +85,7 @@ Loader {
             switch (type) {
             case Koko.FileInfo.VideoType:
                 if (!loader.supportsVideo) {
-                    return;
+                    break;
                 }
                 properties.autoplay = false;
                 properties.slideShow = slideshowManager;
@@ -90,6 +98,8 @@ Loader {
                 delegate = Qt.resolvedUrl("AnimatedImageDelegate.qml");
                 break;
             case Koko.FileInfo.RasterImageType:
+                // Keep each Image tied to one file so its currentFrame cannot leak on reuse.
+                properties.source = localSource;
                 delegate = Qt.resolvedUrl("RasterImageDelegate.qml");
                 break;
             default:
@@ -98,16 +108,20 @@ Loader {
             }
 
             if (delegate) {
-                // Important: Since the signal handler responsible for
-                // loading is attached to the onDelegateSourceChanged,
-                // this needs to make sure initialProperties is changed
-                // before delegateSource, as otherwise the code will
-                // ignore the new initialProperties.
+                const reloadRaster = type === Koko.FileInfo.RasterImageType
+                    && initialProperties?.source !== properties.source;
                 initialProperties = properties;
                 delegateSource = delegate;
+                if (reloadRaster || loader.source !== delegateSource) {
+                    loader.source = "";
+                    if (loader.active) {
+                        loader.setSource(delegateSource, initialProperties);
+                    }
+                }
             } else {
                 initialProperties = {};
                 delegateSource = "";
+                loader.source = "";
             }
         }
     }
