@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-07 00:55+0000\n"
+"POT-Creation-Date: 2026-12-15 09:46+0000\n"
 "PO-Revision-Date: 2024-12-25 19:35+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -725,7 +725,7 @@ msgctxt "@item:intable"
 msgid "Comment"
 msgstr ""
 
-#: main.cpp:66
+#: main.cpp:71
 #, fuzzy, kde-kuit-format
 #| msgctxt "@title"
 #| msgid "<application>Photos</application>"
@@ -733,7 +733,7 @@ msgctxt "@title"
 msgid "<application>Koko</application>"
 msgstr "<application>फोटो</application> इति"
 
-#: main.cpp:68
+#: main.cpp:73
 #, fuzzy, kde-kuit-format
 #| msgctxt "@title"
 #| msgid "Photos is an image viewer for your image collection."
@@ -741,7 +741,7 @@ msgctxt "@title"
 msgid "Koko is an image viewer for your image collection."
 msgstr "फोटो भवतः चित्रसङ्ग्रहाय चित्रदर्शकः अस्ति ।"
 
-#: main.cpp:70
+#: main.cpp:75
 #, fuzzy, kde-kuit-format
 #| msgctxt "@info:credit"
 #| msgid "(c) 2013-2020 KDE Contributors"
@@ -749,61 +749,61 @@ msgctxt "@info:credit"
 msgid "(c) 2013-%1 KDE Contributors"
 msgstr "(ग) 2013-2020 केडीई योगदानकर्ता"
 
-#: main.cpp:77
+#: main.cpp:82
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Vishesh Handa"
 msgstr "विशेस हण्डा"
 
-#: main.cpp:77 main.cpp:79 main.cpp:81 main.cpp:83 main.cpp:86 main.cpp:91
-#: main.cpp:93
+#: main.cpp:82 main.cpp:84 main.cpp:86 main.cpp:88 main.cpp:91 main.cpp:96
+#: main.cpp:98
 #, kde-format, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Developer"
 msgstr "विकासकः"
 
-#: main.cpp:79
+#: main.cpp:84
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Atul Sharma"
 msgstr "अतुल शर्मा"
 
-#: main.cpp:81
+#: main.cpp:86
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Marco Martin"
 msgstr "मार्को मार्टिन्"
 
-#: main.cpp:83
+#: main.cpp:88
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Nicolas Fella"
 msgstr "निकोलस फेला"
 
-#: main.cpp:85
+#: main.cpp:90
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Carl Schwan"
 msgstr "कार्ल स्वान्"
 
-#: main.cpp:91
+#: main.cpp:96
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Mikel Johnson"
 msgstr "माइकेल् जॉन्सन्"
 
-#: main.cpp:93
+#: main.cpp:98
 #, kde-format
 msgctxt "@info:credit"
 msgid "Oliver Beard"
 msgstr ""
 
-#: main.cpp:101
+#: main.cpp:106
 #, kde-format
 msgid "Reset the database"
 msgstr "दत्तांशकोशं पुनः सेट् कुर्वन्तु"
 
-#: main.cpp:102
+#: main.cpp:107
 #, kde-format
 msgid "path of image you want to open"
 msgstr "भवन्तः उद्घाटयितुम् इच्छन्ति तस्य प्रतिबिम्बस्य मार्गः"
