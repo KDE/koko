@@ -6,12 +6,10 @@
 
 #include <QIcon>
 
+#include "kokoconfig.h"
 #include "koko_thumbnails_logging.h"
 
 #include "thumbnailmanager.h"
-
-// How large the thumbnail cache can be, set to 48 MiB.
-static constexpr qsizetype s_thumbnailCacheSize = 48 * 1024 * 1024;
 
 // How many preview jobs we allow to exist at the same time, so that KIO
 // is kept well-fed with thumbnailing work. Best kept low to avoid working
@@ -35,7 +33,15 @@ ThumbnailManager *ThumbnailManager::create(QQmlEngine *, QJSEngine *)
 ThumbnailManager::ThumbnailManager(QObject *parent)
     : QObject(parent)
 {
-    m_thumbnailCache.setMaxCost(s_thumbnailCacheSize);
+    Config *config = Config::self();
+
+    auto updateThumbnailCacheSize = [this, config]() {
+        m_thumbnailCache.setMaxCost(static_cast<qsizetype>(config->thumbnailCacheSize()) * 1024 * 1024);
+        qCDebug(KOKO_THUMBNAILS_LOG) << "Thumbnail cache max cost set to" << m_thumbnailCache.maxCost();
+    };
+
+    updateThumbnailCacheSize();
+    connect(config, &Config::ThumbnailCacheSizeChanged, this, updateThumbnailCacheSize);
 }
 
 void ThumbnailManager::requestThumbnail(ThumbnailItem *item, const KFileItem &fileItem, const QSize &size)

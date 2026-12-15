@@ -19,6 +19,7 @@ ecm_qt_declare_logging_category(photos_thumbnails_static
 target_link_libraries(photos_thumbnails_static PUBLIC
     Qt::Quick
     KF6::KIOGui
+    photos_settings_static
 )
 
 ecm_add_qml_module(photos_thumbnails_static

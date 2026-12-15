@@ -17,6 +17,12 @@ SPDX-License-Identifier: LGPL-2.1-or-later
         </entry>
     </group>
     <group name="General">
+        <entry name="ThumbnailCacheSize" type="Int">
+            <label>Cache size in MiB</label>
+            <min>0</min>
+            <max>256</max>
+            <default>48</default>
+        </entry>
         <entry name="IconSize" type="Int">
             <label>Thumbnail Size</label>
             <min>80</min>
