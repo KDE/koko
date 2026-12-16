@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 00:59+0000\n"
+"POT-Creation-Date: 2026-12-16 01:00+0000\n"
 "PO-Revision-Date: 2026-10-02 21:26+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -88,19 +88,15 @@ msgstr "Teckensnitt:"
 
 #: editor/AnnotationOptionsToolBarContents.qml:299
 #, kde-format
-msgctxt "%2 font family, %3 font style name, %1 font point size"
-msgid "%2 %3 %1pt"
-msgid_plural "%2 %3 %1pts"
-msgstr[0] "%2 %3 %1 punkt"
-msgstr[1] "%2 %3 %1 punkter"
+msgctxt "%1 font point size %2 font family, %3 font style name"
+msgid "%1pt %2 %3"
+msgstr ""
 
 #: editor/AnnotationOptionsToolBarContents.qml:300
 #, kde-format
-msgctxt "%2 font family %1 font point size"
-msgid "%2 %1pt"
-msgid_plural "%2 %1pts"
-msgstr[0] "%2 %1 punkt"
-msgstr[1] "%2 %1 punkter"
+msgctxt "%1 font point size %2 font family"
+msgid "%1pt %2"
+msgstr ""
 
 #: editor/AnnotationOptionsToolBarContents.qml:345
 #, kde-format
@@ -698,79 +694,79 @@ msgctxt "@item:intable"
 msgid "Comment"
 msgstr "Kommentar"
 
-#: main.cpp:66
+#: main.cpp:71
 #, kde-kuit-format
 msgctxt "@title"
 msgid "<application>Koko</application>"
 msgstr "<application>Koko</application>"
 
-#: main.cpp:68
+#: main.cpp:73
 #, kde-kuit-format
 msgctxt "@title"
 msgid "Koko is an image viewer for your image collection."
 msgstr "Koko är en bildvisare för din bildsamling."
 
-#: main.cpp:70
+#: main.cpp:75
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "(c) 2013-%1 KDE Contributors"
 msgstr "© 2013-%1 KDE-bidragsgivare"
 
-#: main.cpp:77
+#: main.cpp:82
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Vishesh Handa"
 msgstr "Vishesh Handa"
 
-#: main.cpp:77 main.cpp:79 main.cpp:81 main.cpp:83 main.cpp:86 main.cpp:91
-#: main.cpp:93
+#: main.cpp:82 main.cpp:84 main.cpp:86 main.cpp:88 main.cpp:91 main.cpp:96
+#: main.cpp:98
 #, kde-format, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Developer"
 msgstr "Utvecklare"
 
-#: main.cpp:79
+#: main.cpp:84
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Atul Sharma"
 msgstr "Atul Sharma"
 
-#: main.cpp:81
+#: main.cpp:86
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Marco Martin"
 msgstr "Marco Martin"
 
-#: main.cpp:83
+#: main.cpp:88
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Nicolas Fella"
 msgstr "Nicolas Fella"
 
-#: main.cpp:85
+#: main.cpp:90
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Carl Schwan"
 msgstr "Carl Schwan"
 
-#: main.cpp:91
+#: main.cpp:96
 #, kde-kuit-format
 msgctxt "@info:credit"
 msgid "Mikel Johnson"
 msgstr "Mikel Johnson"
 
-#: main.cpp:93
+#: main.cpp:98
 #, kde-format
 msgctxt "@info:credit"
 msgid "Oliver Beard"
 msgstr "Oliver Beard"
 
-#: main.cpp:101
+#: main.cpp:106
 #, kde-format
 msgid "Reset the database"
 msgstr "Nollställ databasen"
 
-#: main.cpp:102
+#: main.cpp:107
 #, kde-format
 msgid "path of image you want to open"
 msgstr "sökväg till bild som ska öppnas"
@@ -1071,7 +1067,7 @@ msgctxt "@action:button Play or pause video"
 msgid "Play/Pause Video"
 msgstr "Spela/pausa video"
 
-#: qml/ActionCollection.qml:102
+#: qml/ActionCollection.qml:102 qml/mediaview/MediaViewPage.qml:782
 #, kde-format
 msgctxt "@action:button"
 msgid "Previous image"
@@ -1085,7 +1081,7 @@ msgctxt "@info:tooltip"
 msgid "Show the previous image"
 msgstr "Föregående bild"
 
-#: qml/ActionCollection.qml:109
+#: qml/ActionCollection.qml:109 qml/mediaview/MediaViewPage.qml:783
 #, kde-format
 msgctxt "@action:button"
 msgid "Next image"
@@ -1582,133 +1578,189 @@ msgctxt "@action:button"
 msgid "Retry"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:188
+#: qml/mediaview/MediaViewPage.qml:192
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Share this video"
 msgstr "Dela videon"
 
-#: qml/mediaview/MediaViewPage.qml:190
+#: qml/mediaview/MediaViewPage.qml:194
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Share this image"
 msgstr "Dela bilden"
 
-#: qml/mediaview/MediaViewPage.qml:212
+#: qml/mediaview/MediaViewPage.qml:216
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "See information about this video"
 msgstr "Visa information om videon"
 
-#: qml/mediaview/MediaViewPage.qml:214
+#: qml/mediaview/MediaViewPage.qml:218
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "See information about this image"
 msgstr "Visa information om bilden"
 
-#: qml/mediaview/MediaViewPage.qml:231
+#: qml/mediaview/MediaViewPage.qml:235
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Actions"
 msgstr "Åtgärder"
 
-#: qml/mediaview/MediaViewPage.qml:382
+#: qml/mediaview/MediaViewPage.qml:386
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Enter immersive viewing mode"
 msgstr "Gå till fördjupat visningsläge"
 
-#: qml/mediaview/MediaViewPage.qml:383
+#: qml/mediaview/MediaViewPage.qml:387
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Exit immersive viewing mode"
 msgstr "Avsluta fördjupat visningsläge"
 
-#: qml/mediaview/MediaViewPage.qml:953
+#: qml/mediaview/MediaViewPage.qml:776
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Previous image"
+msgctxt "@action:button"
+msgid "Previous page"
+msgstr "Föregående bild"
+
+#: qml/mediaview/MediaViewPage.qml:777
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Next image"
+msgctxt "@action:button"
+msgid "Next page"
+msgstr "Nästa bild"
+
+#: qml/mediaview/MediaViewPage.qml:778
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "%1 of %2"
+msgctxt "@info:status"
+msgid "Page %1 of %2"
+msgstr "%1 av %2"
+
+#: qml/mediaview/MediaViewPage.qml:784
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "%1 of %2"
+msgctxt "@info:status"
+msgid "Image %1 of %2"
+msgstr "%1 av %2"
+
+#: qml/mediaview/MediaViewPage.qml:788
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Previous image"
+msgctxt "@action:button"
+msgid "Previous view"
+msgstr "Föregående bild"
+
+#: qml/mediaview/MediaViewPage.qml:789
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Next image"
+msgctxt "@action:button"
+msgid "Next view"
+msgstr "Nästa bild"
+
+#: qml/mediaview/MediaViewPage.qml:790
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "%1 of %2"
+msgctxt "@info:status"
+msgid "View %1 of %2"
+msgstr "%1 av %2"
+
+#: qml/mediaview/MediaViewPage.qml:1039
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "25%"
 msgstr "25 %"
 
-#: qml/mediaview/MediaViewPage.qml:954
+#: qml/mediaview/MediaViewPage.qml:1040
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "50%"
 msgstr "50 %"
 
-#: qml/mediaview/MediaViewPage.qml:955
+#: qml/mediaview/MediaViewPage.qml:1041
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "75%"
 msgstr "75 %"
 
-#: qml/mediaview/MediaViewPage.qml:956
+#: qml/mediaview/MediaViewPage.qml:1042
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "100%"
 msgstr "100 %"
 
-#: qml/mediaview/MediaViewPage.qml:957
+#: qml/mediaview/MediaViewPage.qml:1043
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "150%"
 msgstr "150 %"
 
-#: qml/mediaview/MediaViewPage.qml:958
+#: qml/mediaview/MediaViewPage.qml:1044
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "200%"
 msgstr "200 %"
 
-#: qml/mediaview/MediaViewPage.qml:959
+#: qml/mediaview/MediaViewPage.qml:1045
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "300%"
 msgstr "300 %"
 
-#: qml/mediaview/MediaViewPage.qml:960
+#: qml/mediaview/MediaViewPage.qml:1046
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "400%"
 msgstr "400 %"
 
-#: qml/mediaview/MediaViewPage.qml:961
+#: qml/mediaview/MediaViewPage.qml:1047
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "600%"
 msgstr "600 %"
 
-#: qml/mediaview/MediaViewPage.qml:962
+#: qml/mediaview/MediaViewPage.qml:1048
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "800%"
 msgstr "800 %"
 
-#: qml/mediaview/MediaViewPage.qml:1014
+#: qml/mediaview/MediaViewPage.qml:1100
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "%1%"
 msgstr "%1 %"
 
-#: qml/mediaview/MediaViewPage.qml:1030
+#: qml/mediaview/MediaViewPage.qml:1116
 #, kde-format
 msgctxt "@action"
 msgid "Zoom Out"
 msgstr "Zooma ut"
 
-#: qml/mediaview/MediaViewPage.qml:1039
+#: qml/mediaview/MediaViewPage.qml:1125
 #, kde-format
 msgctxt "@action"
 msgid "Zoom In"
 msgstr "Zooma in"
 
-#: qml/mediaview/MediaViewPage.qml:1049
+#: qml/mediaview/MediaViewPage.qml:1135
 #, kde-format
 msgctxt "@action:button Fit the whole image within the view"
 msgid "Fit"
 msgstr ""
 
-#: qml/mediaview/MediaViewPage.qml:1056
+#: qml/mediaview/MediaViewPage.qml:1142
 #, fuzzy, kde-format
 #| msgctxt "@label, annotation tool option"
 #| msgid "Fill:"
@@ -1716,13 +1768,13 @@ msgctxt "@action:button Fill the view with the image, cropping it if necessary"
 msgid "Fill"
 msgstr "Fyll:"
 
-#: qml/mediaview/MediaViewPage.qml:1298 qml/Settings/GeneralConfigPage.qml:255
+#: qml/mediaview/MediaViewPage.qml:1384 qml/Settings/GeneralConfigPage.qml:255
 #, kde-format
 msgctxt "@label:spinbox Slideshow image changing interval"
 msgid "Slideshow interval:"
 msgstr "Bildspelsintervall:"
 
-#: qml/mediaview/MediaViewPage.qml:1315 qml/Settings/GeneralConfigPage.qml:266
+#: qml/mediaview/MediaViewPage.qml:1401 qml/Settings/GeneralConfigPage.qml:266
 #, kde-format
 msgctxt "Slideshow image changing interval"
 msgid "1 second"
@@ -1730,48 +1782,48 @@ msgid_plural "%1 seconds"
 msgstr[0] "1 sekund"
 msgstr[1] "%1 sekunder"
 
-#: qml/mediaview/MediaViewPage.qml:1370 qml/mediaview/MediaViewPage.qml:1468
+#: qml/mediaview/MediaViewPage.qml:1456 qml/mediaview/MediaViewPage.qml:1554
 #, kde-format
 msgctxt "@option:check"
 msgid "Loop"
 msgstr "Upprepat"
 
-#: qml/mediaview/MediaViewPage.qml:1379 qml/mediaview/MediaViewPage.qml:1477
+#: qml/mediaview/MediaViewPage.qml:1465 qml/mediaview/MediaViewPage.qml:1563
 #: qml/Settings/GeneralConfigPage.qml:243
 #, kde-format
 msgctxt "@option:check"
 msgid "Randomize"
 msgstr "Slumpmässigt"
 
-#: qml/mediaview/MediaViewPage.qml:1391
+#: qml/mediaview/MediaViewPage.qml:1477
 #, kde-format
 msgid "Stop Slideshow"
 msgstr "Stoppa bildspel"
 
-#: qml/mediaview/MediaViewPage.qml:1402
+#: qml/mediaview/MediaViewPage.qml:1488
 #, kde-format
 msgid "Show All Controls"
 msgstr "Visa alla kontroller"
 
-#: qml/mediaview/MediaViewPage.qml:1431
+#: qml/mediaview/MediaViewPage.qml:1517
 #, kde-format
 msgctxt "@action: button"
 msgid "Stop"
 msgstr "Stoppa"
 
-#: qml/mediaview/MediaViewPage.qml:1431
+#: qml/mediaview/MediaViewPage.qml:1517
 #, kde-format
 msgctxt "@action: button"
 msgid "Start"
 msgstr "Starta"
 
-#: qml/mediaview/MediaViewPage.qml:1450
+#: qml/mediaview/MediaViewPage.qml:1536
 #, kde-format
 msgctxt "@label:Slideshow image changing interval"
 msgid "Interval:"
 msgstr "Intervall:"
 
-#: qml/mediaview/MediaViewPage.qml:1463
+#: qml/mediaview/MediaViewPage.qml:1549
 #, kde-format
 msgid "seconds"
 msgstr "sekunder"
@@ -2047,6 +2099,18 @@ msgstr ""
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
 msgstr ""
+
+#~ msgctxt "%2 font family, %3 font style name, %1 font point size"
+#~ msgid "%2 %3 %1pt"
+#~ msgid_plural "%2 %3 %1pts"
+#~ msgstr[0] "%2 %3 %1 punkt"
+#~ msgstr[1] "%2 %3 %1 punkter"
+
+#~ msgctxt "%2 font family %1 font point size"
+#~ msgid "%2 %1pt"
+#~ msgid_plural "%2 %1pts"
+#~ msgstr[0] "%2 %1 punkt"
+#~ msgstr[1] "%2 %1 punkter"
 
 #~ msgctxt "@info:tooltip, %1 is a size in pixels"
 #~ msgid "%1 px"
