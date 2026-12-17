@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:00+0000\n"
-"PO-Revision-Date: 2026-12-03 09:27-0300\n"
+"PO-Revision-Date: 2026-12-16 07:35-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -92,13 +92,13 @@ msgstr "Fonte:"
 #, kde-format
 msgctxt "%1 font point size %2 font family, %3 font style name"
 msgid "%1pt %2 %3"
-msgstr ""
+msgstr "%1pt %2 %3"
 
 #: editor/AnnotationOptionsToolBarContents.qml:300
 #, kde-format
 msgctxt "%1 font point size %2 font family"
 msgid "%1pt %2"
-msgstr ""
+msgstr "%1pt %2"
 
 #: editor/AnnotationOptionsToolBarContents.qml:345
 #, kde-format
@@ -1619,60 +1619,46 @@ msgid "Exit immersive viewing mode"
 msgstr "Saia do modo de visualização imersiva"
 
 #: qml/mediaview/MediaViewPage.qml:776
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous page"
-msgstr "Imagem anterior"
+msgstr "Página anterior"
 
 #: qml/mediaview/MediaViewPage.qml:777
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next page"
-msgstr "Próxima imagem"
+msgstr "Próxima página"
 
 #: qml/mediaview/MediaViewPage.qml:778
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Page %1 of %2"
-msgstr "%1 de %2"
+msgstr "Página %1 de %2"
 
 #: qml/mediaview/MediaViewPage.qml:784
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Image %1 of %2"
-msgstr "%1 de %2"
+msgstr "Imagem %1 de %2"
 
 #: qml/mediaview/MediaViewPage.qml:788
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous view"
-msgstr "Imagem anterior"
+msgstr "Visualização anterior"
 
 #: qml/mediaview/MediaViewPage.qml:789
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next view"
-msgstr "Próxima imagem"
+msgstr "Próxima visualização"
 
 #: qml/mediaview/MediaViewPage.qml:790
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "View %1 of %2"
-msgstr "%1 de %2"
+msgstr "Visualização %1 de %2"
 
 #: qml/mediaview/MediaViewPage.qml:1039
 #, kde-format

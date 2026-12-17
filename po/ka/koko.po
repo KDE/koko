@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:00+0000\n"
-"PO-Revision-Date: 2026-12-03 05:53+0100\n"
+"PO-Revision-Date: 2026-12-16 08:21+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -91,13 +91,13 @@ msgstr "ფონტი:"
 #, kde-format
 msgctxt "%1 font point size %2 font family, %3 font style name"
 msgid "%1pt %2 %3"
-msgstr ""
+msgstr "%1წრტ %2 %3"
 
 #: editor/AnnotationOptionsToolBarContents.qml:300
 #, kde-format
 msgctxt "%1 font point size %2 font family"
 msgid "%1pt %2"
-msgstr ""
+msgstr "%1წრტ %2"
 
 #: editor/AnnotationOptionsToolBarContents.qml:345
 #, kde-format
@@ -1616,60 +1616,46 @@ msgid "Exit immersive viewing mode"
 msgstr "გასვლა ჩამთრევი ხედის რეჟიმიდან"
 
 #: qml/mediaview/MediaViewPage.qml:776
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous page"
-msgstr "წინა გამოსახულება"
+msgstr "წინა გვერდი"
 
 #: qml/mediaview/MediaViewPage.qml:777
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next page"
-msgstr "შემდეგი გამოსახულება"
+msgstr "შემდეგი გვერდი"
 
 #: qml/mediaview/MediaViewPage.qml:778
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Page %1 of %2"
-msgstr "%1 %2-დან"
+msgstr "გვერდი %1 %2-დან"
 
 #: qml/mediaview/MediaViewPage.qml:784
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Image %1 of %2"
-msgstr "%1 %2-დან"
+msgstr "გამოსახულება %1 %2-დან"
 
 #: qml/mediaview/MediaViewPage.qml:788
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous view"
-msgstr "წინა გამოსახულება"
+msgstr "წინა ხედი"
 
 #: qml/mediaview/MediaViewPage.qml:789
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next view"
-msgstr "შემდეგი გამოსახულება"
+msgstr "შემდეგი ხედი"
 
 #: qml/mediaview/MediaViewPage.qml:790
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "View %1 of %2"
-msgstr "%1 %2-დან"
+msgstr "ხედი %1 %2-დან"
 
 #: qml/mediaview/MediaViewPage.qml:1039
 #, kde-format
