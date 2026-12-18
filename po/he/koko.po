@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:00+0000\n"
-"PO-Revision-Date: 2026-12-15 09:35+0200\n"
+"PO-Revision-Date: 2026-12-17 09:17+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -93,13 +93,13 @@ msgstr "גופן:"
 #, kde-format
 msgctxt "%1 font point size %2 font family, %3 font style name"
 msgid "%1pt %2 %3"
-msgstr ""
+msgstr "%1 נק׳ %2 %3"
 
 #: editor/AnnotationOptionsToolBarContents.qml:300
 #, kde-format
 msgctxt "%1 font point size %2 font family"
 msgid "%1pt %2"
-msgstr ""
+msgstr "%1 נק׳ %2"
 
 #: editor/AnnotationOptionsToolBarContents.qml:345
 #, kde-format
@@ -1630,60 +1630,46 @@ msgid "Exit immersive viewing mode"
 msgstr "יציאה ממצב הצגה משתלב"
 
 #: qml/mediaview/MediaViewPage.qml:776
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous page"
-msgstr "התמונה הקודמת"
+msgstr "העמוד הקודם"
 
 #: qml/mediaview/MediaViewPage.qml:777
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next page"
-msgstr "התמונה הבאה"
+msgstr "העמוד הבא"
 
 #: qml/mediaview/MediaViewPage.qml:778
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Page %1 of %2"
-msgstr "%1 מתוך %2"
+msgstr "עמוד %1 מתוך %2"
 
 #: qml/mediaview/MediaViewPage.qml:784
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Image %1 of %2"
-msgstr "%1 מתוך %2"
+msgstr "תמונה %1 מתוך %2"
 
 #: qml/mediaview/MediaViewPage.qml:788
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous view"
-msgstr "התמונה הקודמת"
+msgstr "התצוגה הקודצץ"
 
 #: qml/mediaview/MediaViewPage.qml:789
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next view"
-msgstr "התמונה הבאה"
+msgstr "התצוגה הבאה"
 
 #: qml/mediaview/MediaViewPage.qml:790
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "View %1 of %2"
-msgstr "%1 מתוך %2"
+msgstr "תצוגה %1 מתוך %2"
 
 #: qml/mediaview/MediaViewPage.qml:1039
 #, kde-format

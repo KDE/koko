@@ -1606,60 +1606,46 @@ msgid "Exit immersive viewing mode"
 msgstr "退出沉浸式查看模式"
 
 #: qml/mediaview/MediaViewPage.qml:776
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous page"
-msgstr "上一张图像"
+msgstr ""
 
 #: qml/mediaview/MediaViewPage.qml:777
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next page"
-msgstr "下一张图像"
+msgstr ""
 
 #: qml/mediaview/MediaViewPage.qml:778
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Page %1 of %2"
-msgstr "第 %1 个，共 %2 个"
+msgstr ""
 
 #: qml/mediaview/MediaViewPage.qml:784
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Image %1 of %2"
-msgstr "第 %1 个，共 %2 个"
+msgstr ""
 
 #: qml/mediaview/MediaViewPage.qml:788
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous view"
-msgstr "上一张图像"
+msgstr ""
 
 #: qml/mediaview/MediaViewPage.qml:789
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next view"
-msgstr "下一张图像"
+msgstr ""
 
 #: qml/mediaview/MediaViewPage.qml:790
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "View %1 of %2"
-msgstr "第 %1 个，共 %2 个"
+msgstr ""
 
 #: qml/mediaview/MediaViewPage.qml:1039
 #, kde-format
@@ -2080,13 +2066,3 @@ msgstr "展开侧边栏"
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
 msgstr "隐藏侧边栏"
-
-#~ msgctxt "%2 font family, %3 font style name, %1 font point size"
-#~ msgid "%2 %3 %1pt"
-#~ msgid_plural "%2 %3 %1pts"
-#~ msgstr[0] "%2 %3 %1p点"
-
-#~ msgctxt "%2 font family %1 font point size"
-#~ msgid "%2 %1pt"
-#~ msgid_plural "%2 %1pts"
-#~ msgstr[0] "%2 %1p 点"

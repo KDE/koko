@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:00+0000\n"
-"PO-Revision-Date: 2026-12-03 23:59+0100\n"
+"PO-Revision-Date: 2026-12-17 16:02+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -92,13 +92,13 @@ msgstr "Tipo de letra:"
 #, kde-format
 msgctxt "%1 font point size %2 font family, %3 font style name"
 msgid "%1pt %2 %3"
-msgstr ""
+msgstr "%2 %3 %1 pt"
 
 #: editor/AnnotationOptionsToolBarContents.qml:300
 #, kde-format
 msgctxt "%1 font point size %2 font family"
 msgid "%1pt %2"
-msgstr ""
+msgstr "%2 %1 pt"
 
 #: editor/AnnotationOptionsToolBarContents.qml:345
 #, kde-format
@@ -1619,60 +1619,46 @@ msgid "Exit immersive viewing mode"
 msgstr "Salir del modo de visión inmersiva"
 
 #: qml/mediaview/MediaViewPage.qml:776
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous page"
-msgstr "Imagen anterior"
+msgstr "Página anterior"
 
 #: qml/mediaview/MediaViewPage.qml:777
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next page"
-msgstr "Imagen siguiente"
+msgstr "Página siguiente"
 
 #: qml/mediaview/MediaViewPage.qml:778
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Page %1 of %2"
-msgstr "%1 de %2"
+msgstr "Página %1 de %2"
 
 #: qml/mediaview/MediaViewPage.qml:784
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "Image %1 of %2"
-msgstr "%1 de %2"
+msgstr "Imagen %1 de %2"
 
 #: qml/mediaview/MediaViewPage.qml:788
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous view"
-msgstr "Imagen anterior"
+msgstr "Vista anterior"
 
 #: qml/mediaview/MediaViewPage.qml:789
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next view"
-msgstr "Imagen siguiente"
+msgstr "Vista siguiente"
 
 #: qml/mediaview/MediaViewPage.qml:790
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "%1 of %2"
+#, kde-format
 msgctxt "@info:status"
 msgid "View %1 of %2"
-msgstr "%1 de %2"
+msgstr "Vista %1 de %2"
 
 #: qml/mediaview/MediaViewPage.qml:1039
 #, kde-format
@@ -2094,15 +2080,3 @@ msgstr "Mostrar el panel lateral"
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
 msgstr "Ocultar el panel lateral"
-
-#~ msgctxt "%2 font family, %3 font style name, %1 font point size"
-#~ msgid "%2 %3 %1pt"
-#~ msgid_plural "%2 %3 %1pts"
-#~ msgstr[0] "%2 %3 %1 pt"
-#~ msgstr[1] "%2 %3 %1 pts"
-
-#~ msgctxt "%2 font family %1 font point size"
-#~ msgid "%2 %1pt"
-#~ msgid_plural "%2 %1pts"
-#~ msgstr[0] "%2 %1 pt"
-#~ msgstr[1] "%2 %1 pts"
