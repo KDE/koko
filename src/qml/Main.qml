@@ -24,9 +24,9 @@ Kirigami.ApplicationWindow {
 
    property QtObject navigationActions: Koko.NavigationActions {}
 
-    readonly property QtObject configurationView: Koko.PhotosConfigurationView {
+    /*readonly property QtObject configurationView: Koko.PhotosConfigurationView {
         window: root
-    }
+    }*/
 
     //Update gallery folder icons on color palette changes
     //Dummy property referencing palette seems to be needed to actually activate handling of onPaletteChanged

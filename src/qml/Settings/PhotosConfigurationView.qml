@@ -7,7 +7,7 @@ import org.kde.koko as Koko
 import org.kde.kirigami as Kirigami
 import org.kde.kirigami.settings as KirigamiSettings
 
-KirigamiSettings.SettingsViewController {
+KirigamiSettings.SettingsView {
     id: root
 
     modules: [
