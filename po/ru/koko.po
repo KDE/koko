@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:00+0000\n"
-"PO-Revision-Date: 2026-12-16 07:47+0200\n"
+"PO-Revision-Date: 2026-12-19 09:00+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -586,7 +586,7 @@ msgstr "Масштаб:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Image Zoom"
-msgstr "Мастаб изображения"
+msgstr "Масштаб изображения"
 
 #: editor/ImageView.qml:197
 #, kde-format
