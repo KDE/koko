@@ -568,7 +568,7 @@ Kirigami.ScrollablePage {
             AC.ActionCollection.collection: "org.kde.globalactions"
             visible: Kirigami.Settings.isMobile && !mainWindow.wideScreen
             displayHint: Kirigami.DisplayHint.AlwaysHide
-            onTriggered: page.mainWindow.configurationView.open()
+            onTriggered: page.mainWindow.pageStack.pushDialogLayer(page.mainWindow.configurationView)
         }
     ]
 

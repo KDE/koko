@@ -445,7 +445,7 @@ Kirigami.Page {
             AC.ActionCollection.action: "Preferences"
             AC.ActionCollection.collection: "org.kde.globalactions"
             displayHint: Kirigami.DisplayHint.AlwaysHide
-            onTriggered: root.mainWindow.configurationView.open()
+            onTriggered: root.mainWindow.pageStack.pushDialogLayer(root.mainWindow.configurationView)
         }
     ]
 

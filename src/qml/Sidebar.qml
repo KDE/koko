@@ -104,7 +104,7 @@ Kirigami.OverlayDrawer {
                         Kirigami.Action {
                             AC.ActionCollection.action: "Preferences"
                             AC.ActionCollection.collection: "org.kde.globalactions"
-                            onTriggered: root.mainWindow.configurationView.open()
+                            onTriggered: root.mainWindow.pageStack.pushDialogLayer(root.mainWindow.configurationView)
                         }
 
                         Kirigami.Action {
