@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:00+0000\n"
+"POT-Creation-Date: 2026-12-26 01:04+0000\n"
 "PO-Revision-Date: 2026-12-22 01:23+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -1417,7 +1417,7 @@ msgctxt "@action:button"
 msgid "Forward"
 msgstr "Pirmyn"
 
-#: qml/Main.qml:83
+#: qml/Main.qml:81
 #, kde-format
 msgctxt "@title"
 msgid "Places"
@@ -2028,25 +2028,19 @@ msgctxt "@action:button"
 msgid "General"
 msgstr "Bendra"
 
-#: qml/Settings/PhotosConfigurationView.qml:22
-#, kde-format
-msgctxt "@action:button"
-msgid "Keyboard Shortcuts"
-msgstr "Spartieji klavišai"
-
-#: qml/Settings/PhotosConfigurationView.qml:30
+#: qml/Settings/PhotosConfigurationView.qml:25
 #, kde-format
 msgid "About Photos"
 msgstr "Apie Nuotraukas"
 
-#: qml/Settings/PhotosConfigurationView.qml:33
-#: qml/Settings/PhotosConfigurationView.qml:41
+#: qml/Settings/PhotosConfigurationView.qml:28
+#: qml/Settings/PhotosConfigurationView.qml:36
 #, kde-format
 msgctxt "@title:group"
 msgid "About"
 msgstr "Apie"
 
-#: qml/Settings/PhotosConfigurationView.qml:38
+#: qml/Settings/PhotosConfigurationView.qml:33
 #, kde-format
 msgid "About KDE"
 msgstr "Apie KDE"
@@ -2096,6 +2090,10 @@ msgstr "Rodyti šoninę juostą"
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
 msgstr "Slėpti šoninę juostą"
+
+#~ msgctxt "@action:button"
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "Spartieji klavišai"
 
 #~ msgctxt "%2 font family, %3 font style name, %1 font point size"
 #~ msgid "%2 %3 %1pt"

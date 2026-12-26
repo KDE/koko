@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:00+0000\n"
+"POT-Creation-Date: 2026-12-26 01:04+0000\n"
 "PO-Revision-Date: 2026-12-19 08:24+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -1425,7 +1425,7 @@ msgctxt "@action:button"
 msgid "Forward"
 msgstr "تقدّم"
 
-#: qml/Main.qml:83
+#: qml/Main.qml:81
 #, kde-format
 msgctxt "@title"
 msgid "Places"
@@ -2040,25 +2040,19 @@ msgctxt "@action:button"
 msgid "General"
 msgstr "عامّ"
 
-#: qml/Settings/PhotosConfigurationView.qml:22
-#, kde-format
-msgctxt "@action:button"
-msgid "Keyboard Shortcuts"
-msgstr "اختصارات لوحة المفاتيح"
-
-#: qml/Settings/PhotosConfigurationView.qml:30
+#: qml/Settings/PhotosConfigurationView.qml:25
 #, kde-format
 msgid "About Photos"
 msgstr "حول الصور"
 
-#: qml/Settings/PhotosConfigurationView.qml:33
-#: qml/Settings/PhotosConfigurationView.qml:41
+#: qml/Settings/PhotosConfigurationView.qml:28
+#: qml/Settings/PhotosConfigurationView.qml:36
 #, kde-format
 msgctxt "@title:group"
 msgid "About"
 msgstr "عن"
 
-#: qml/Settings/PhotosConfigurationView.qml:38
+#: qml/Settings/PhotosConfigurationView.qml:33
 #, kde-format
 msgid "About KDE"
 msgstr "حول كِيدِي"
@@ -2108,6 +2102,10 @@ msgstr "أظهر الشريط الجانبي"
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
 msgstr "اخفِ الشريط الجانبي"
+
+#~ msgctxt "@action:button"
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "اختصارات لوحة المفاتيح"
 
 #~ msgctxt "%2 font family, %3 font style name, %1 font point size"
 #~ msgid "%2 %3 %1pt"

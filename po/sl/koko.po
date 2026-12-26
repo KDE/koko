@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:00+0000\n"
+"POT-Creation-Date: 2026-12-26 01:04+0000\n"
 "PO-Revision-Date: 2026-12-16 09:29+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -1416,7 +1416,7 @@ msgctxt "@action:button"
 msgid "Forward"
 msgstr "Naprej"
 
-#: qml/Main.qml:83
+#: qml/Main.qml:81
 #, kde-format
 msgctxt "@title"
 msgid "Places"
@@ -2027,25 +2027,19 @@ msgctxt "@action:button"
 msgid "General"
 msgstr "Splošno"
 
-#: qml/Settings/PhotosConfigurationView.qml:22
-#, kde-format
-msgctxt "@action:button"
-msgid "Keyboard Shortcuts"
-msgstr "Bližnjice na tipkovnici"
-
-#: qml/Settings/PhotosConfigurationView.qml:30
+#: qml/Settings/PhotosConfigurationView.qml:25
 #, kde-format
 msgid "About Photos"
 msgstr "O programu Photos"
 
-#: qml/Settings/PhotosConfigurationView.qml:33
-#: qml/Settings/PhotosConfigurationView.qml:41
+#: qml/Settings/PhotosConfigurationView.qml:28
+#: qml/Settings/PhotosConfigurationView.qml:36
 #, kde-format
 msgctxt "@title:group"
 msgid "About"
 msgstr "O programu"
 
-#: qml/Settings/PhotosConfigurationView.qml:38
+#: qml/Settings/PhotosConfigurationView.qml:33
 #, kde-format
 msgid "About KDE"
 msgstr "O KDE"
@@ -2095,6 +2089,10 @@ msgstr "Prikaži stransko vrstico"
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
 msgstr "Skrij stransko vrstico"
+
+#~ msgctxt "@action:button"
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "Bližnjice na tipkovnici"
 
 #~ msgctxt "%2 font family, %3 font style name, %1 font point size"
 #~ msgid "%2 %3 %1pt"

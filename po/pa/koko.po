@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:00+0000\n"
+"POT-Creation-Date: 2026-12-26 01:04+0000\n"
 "PO-Revision-Date: 2021-05-01 23:35-0700\n"
 "Last-Translator: A S Alam <aalam@satluj.org>\n"
 "Language-Team: Punjabi <punjabi-users@lists.sf.net>\n"
@@ -1480,7 +1480,7 @@ msgctxt "@action:button"
 msgid "Forward"
 msgstr ""
 
-#: qml/Main.qml:83
+#: qml/Main.qml:81
 #, fuzzy, kde-format
 #| msgid "Places"
 msgctxt "@title"
@@ -2125,27 +2125,21 @@ msgctxt "@action:button"
 msgid "General"
 msgstr "ਆਮ:"
 
-#: qml/Settings/PhotosConfigurationView.qml:22
-#, kde-format
-msgctxt "@action:button"
-msgid "Keyboard Shortcuts"
-msgstr ""
-
-#: qml/Settings/PhotosConfigurationView.qml:30
+#: qml/Settings/PhotosConfigurationView.qml:25
 #, fuzzy, kde-format
 #| msgid "About"
 msgid "About Photos"
 msgstr "ਇਸ ਬਾਰੇ"
 
-#: qml/Settings/PhotosConfigurationView.qml:33
-#: qml/Settings/PhotosConfigurationView.qml:41
+#: qml/Settings/PhotosConfigurationView.qml:28
+#: qml/Settings/PhotosConfigurationView.qml:36
 #, fuzzy, kde-format
 #| msgid "About"
 msgctxt "@title:group"
 msgid "About"
 msgstr "ਇਸ ਬਾਰੇ"
 
-#: qml/Settings/PhotosConfigurationView.qml:38
+#: qml/Settings/PhotosConfigurationView.qml:33
 #, fuzzy, kde-format
 #| msgid "About"
 msgid "About KDE"
