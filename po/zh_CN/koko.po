@@ -2060,7 +2060,3 @@ msgstr "展开侧边栏"
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
 msgstr "隐藏侧边栏"
-
-#~ msgctxt "@action:button"
-#~ msgid "Keyboard Shortcuts"
-#~ msgstr "键盘快捷键"
