@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the koko package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: koko\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-26 01:04+0000\n"
-"PO-Revision-Date: 2025-09-24 15:22+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -32,7 +33,7 @@ msgstr "toms.trasuns@posteo.net"
 #, kde-format
 msgctxt "@label, annotation tool option"
 msgid "Stroke:"
-msgstr ""
+msgstr "Līnija:"
 
 #. i18n uses so it doesn't matter that much
 #. unless someone decides to set the locale for a specific
@@ -42,112 +43,108 @@ msgstr ""
 msgctxt "px: pixels"
 msgid "%1px"
 msgid_plural "%1px"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 px"
+msgstr[1] "%1 px"
+msgstr[2] "%1 px"
 
 #: editor/AnnotationOptionsToolBarContents.qml:97
 #, kde-format
 msgctxt "@label, annotation tool option"
 msgid "Stroke Width"
-msgstr ""
+msgstr "Līnijas biezums"
 
 #: editor/AnnotationOptionsToolBarContents.qml:127
 #, kde-format
 msgctxt "@label, annotation tool option"
 msgid "Stroke Color"
-msgstr ""
+msgstr "Līnijas krāsa"
 
 #: editor/AnnotationOptionsToolBarContents.qml:178
 #, kde-format
 msgctxt "@label, annotation tool option"
 msgid "Fill:"
-msgstr ""
+msgstr "Aizpildījums:"
 
 #: editor/AnnotationOptionsToolBarContents.qml:190
 #, kde-format
 msgctxt "@label"
 msgid "Fill Color"
-msgstr ""
+msgstr "Aizpildījuma krāsa"
 
 #: editor/AnnotationOptionsToolBarContents.qml:243
 #, kde-format
 msgctxt "@label:slider Strength of annotation tool effect"
 msgid "Strength:"
-msgstr ""
+msgstr "Stiprums:"
 
 #: editor/AnnotationOptionsToolBarContents.qml:261
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The strength of the effect."
-msgstr ""
+msgstr "Efekta stiprums."
 
 #: editor/AnnotationOptionsToolBarContents.qml:286
 #, kde-format
 msgctxt "@label"
 msgid "Font:"
-msgstr ""
+msgstr "Fonts:"
 
 #: editor/AnnotationOptionsToolBarContents.qml:299
 #, kde-format
 msgctxt "%1 font point size %2 font family, %3 font style name"
 msgid "%1pt %2 %3"
-msgstr ""
+msgstr "%1 pt %2 %3"
 
 #: editor/AnnotationOptionsToolBarContents.qml:300
 #, kde-format
 msgctxt "%1 font point size %2 font family"
 msgid "%1pt %2"
-msgstr ""
+msgstr "%1 pt %2"
 
 #: editor/AnnotationOptionsToolBarContents.qml:345
 #, kde-format
 msgctxt "@label"
 msgid "Font Color"
-msgstr ""
+msgstr "Fonta krāsa"
 
 #: editor/AnnotationOptionsToolBarContents.qml:398
 #, kde-format
 msgctxt "@label, annotation tool option"
 msgid "Number:"
-msgstr ""
+msgstr "Numurs:"
 
 #: editor/AnnotationOptionsToolBarContents.qml:417
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Number for number annotations"
-msgstr ""
+msgstr "Numurs numuru anotācijām"
 
 #: editor/AnnotationOptionsToolBarContents.qml:441
 #, kde-format
 msgctxt "@label, annotation tool option"
 msgid "Shadow"
-msgstr ""
+msgstr "Ēna"
 
 #: editor/AnnotationOptionsToolBarContents.qml:481
-#, fuzzy, kde-format
-#| msgctxt "@title:group for crop area position spinboxes"
-#| msgid "Position:"
+#, kde-format
 msgctxt "@label crop area position"
 msgid "Position:"
-msgstr "Atrašanās vieta:"
+msgstr "Novietojums:"
 
 #: editor/AnnotationOptionsToolBarContents.qml:502
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Crop area X position"
-msgstr ""
+msgstr "Apgriešanas apgabala X koordināta"
 
 #: editor/AnnotationOptionsToolBarContents.qml:518
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Crop area Y position"
-msgstr ""
+msgstr "Apgriešanas apgabala Y koordināta"
 
 #: editor/AnnotationOptionsToolBarContents.qml:533
-#, fuzzy, kde-format
-#| msgctxt "@title:group for crop area size spinboxes"
-#| msgid "Size:"
+#, kde-format
 msgctxt "@label crop area size"
 msgid "Size:"
 msgstr "Izmērs:"
@@ -156,203 +153,199 @@ msgstr "Izmērs:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Crop area width"
-msgstr ""
+msgstr "Apgriešanas apgabala platums"
 
 #: editor/AnnotationOptionsToolBarContents.qml:558
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Crop area height"
-msgstr ""
+msgstr "Apgriešanas apgabala augstums"
 
 #: editor/AnnotationOptionsToolBarContents.qml:573
 #, kde-format
 msgctxt "@label"
 msgid "Aspect Ratio:"
-msgstr ""
+msgstr "Malu attiecība:"
 
 #: editor/AnnotationOptionsToolBarContents.qml:604
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "Unlocked"
-msgstr ""
+msgstr "Nefiksēta"
 
 #: editor/AnnotationOptionsToolBarContents.qml:605
-#, fuzzy, kde-format
-#| msgid "Current rating %1"
+#, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "Current Image"
-msgstr "Pašreizējais vērtējums %1"
+msgstr "Pašreizējais attēls"
 
 #: editor/AnnotationOptionsToolBarContents.qml:606
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "Square"
-msgstr ""
+msgstr "Kvadrāts"
 
 #: editor/AnnotationOptionsToolBarContents.qml:607
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar"
-#| msgid "&Full Screen"
+#, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "This Screen"
-msgstr "&Pilnekrāns"
+msgstr "Šis ekrāns"
 
 #: editor/AnnotationOptionsToolBarContents.qml:608
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "16:9"
-msgstr ""
+msgstr "16:9"
 
 #: editor/AnnotationOptionsToolBarContents.qml:609
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "7:5"
-msgstr ""
+msgstr "7:5"
 
 #: editor/AnnotationOptionsToolBarContents.qml:610
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "3:2"
-msgstr ""
+msgstr "3:2"
 
 #: editor/AnnotationOptionsToolBarContents.qml:611
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "4:3"
-msgstr ""
+msgstr "4:3"
 
 #: editor/AnnotationOptionsToolBarContents.qml:612
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "5:4"
-msgstr ""
+msgstr "5:4"
 
 #: editor/AnnotationOptionsToolBarContents.qml:613
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "ISO Paper (Landscape)"
-msgstr ""
+msgstr "ISO papīrs (ainava)"
 
 #: editor/AnnotationOptionsToolBarContents.qml:614
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "US Letter (Landscape)"
-msgstr ""
+msgstr "US Letter (ainava)"
 
 #: editor/AnnotationOptionsToolBarContents.qml:615
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "9:16"
-msgstr ""
+msgstr "9:16"
 
 #: editor/AnnotationOptionsToolBarContents.qml:616
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "5:7"
-msgstr ""
+msgstr "5:7"
 
 #: editor/AnnotationOptionsToolBarContents.qml:617
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "2:3"
-msgstr ""
+msgstr "2:3"
 
 #: editor/AnnotationOptionsToolBarContents.qml:618
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "3:4"
-msgstr ""
+msgstr "3:4"
 
 #: editor/AnnotationOptionsToolBarContents.qml:619
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "4:5"
-msgstr ""
+msgstr "4:5"
 
 #: editor/AnnotationOptionsToolBarContents.qml:620
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "ISO Paper (Portrait)"
-msgstr ""
+msgstr "ISO papīrs (portrets)"
 
 #: editor/AnnotationOptionsToolBarContents.qml:621
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio"
 msgid "US Letter (Portrait)"
-msgstr ""
+msgstr "US Letter (portrets)"
 
 #: editor/AnnotationOptionsToolBarContents.qml:631
 #, kde-format
 msgctxt "@item:inlistbox aspect ratio placeholder"
 msgid "Width:Height"
-msgstr ""
+msgstr "Platums:augstums"
 
 #: editor/AnnotationOptionsToolBarContents.qml:665
 #, kde-format
 msgctxt "@action reset selection"
 msgid "Reset"
-msgstr ""
+msgstr "Atiestatīt"
 
 #: editor/AnnotationOptionsToolBarContents.qml:675
 #, kde-format
 msgctxt "@action accept selection"
 msgid "Accept"
-msgstr ""
+msgstr "Pieņemt"
 
 #: editor/AnnotationsToolBarContents.qml:92
 #, kde-format
 msgctxt "@action:intoolbar no tool, to allow dragging"
 msgid "None"
-msgstr ""
+msgstr "Nav"
 
 #: editor/AnnotationsToolBarContents.qml:99
-#, fuzzy, kde-format
-#| msgid "Select All"
+#, kde-format
 msgctxt "@action:intoolbar select annotation tool"
 msgid "Select"
-msgstr "Atlasīt visu"
+msgstr "Atlasīt"
 
 #: editor/AnnotationsToolBarContents.qml:108
 #, kde-format
 msgctxt "@action:intoolbar freehand line tool"
 msgid "Freehand"
-msgstr ""
+msgstr "Brīva roka"
 
 #: editor/AnnotationsToolBarContents.qml:109
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Shift: Snap to straight lines"
-msgstr ""
+msgstr "„Shift“ taustiņš: pielipt pie taisnām līnijām"
 
 #: editor/AnnotationsToolBarContents.qml:116
 #, kde-format
 msgctxt "@action:intoolbar highlighter line tool"
 msgid "Highlighter"
-msgstr ""
+msgstr "Izcelšanas rīks"
 
 #: editor/AnnotationsToolBarContents.qml:125
 #, kde-format
 msgctxt "@action:intoolbar straight line tool"
 msgid "Line"
-msgstr ""
+msgstr "Līnija"
 
 #: editor/AnnotationsToolBarContents.qml:126
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Shift: Snap to 45 degree increments"
-msgstr ""
+msgstr "„Shift“ taustiņš: apstāties ik pēc 45 grādiem"
 
 #: editor/AnnotationsToolBarContents.qml:133
 #, kde-format
 msgctxt "@action:intoolbar arrow line tool"
 msgid "Arrow"
-msgstr ""
+msgstr "Bulta"
 
 #: editor/AnnotationsToolBarContents.qml:142
 #, kde-format
 msgctxt "@action:intoolbar rectangle tool"
 msgid "Rectangle"
-msgstr ""
+msgstr "Taisnstūris"
 
 #: editor/AnnotationsToolBarContents.qml:144
 #, kde-format
@@ -361,43 +354,44 @@ msgid ""
 "Shift: Snap to diagonal movements\n"
 "Control: Resize from center"
 msgstr ""
+"„Shift“ taustiņš: pielipt pie diagonālām kustībām\n"
+"„Ctrl“ taustiņš: mainīt izmēru no centra"
 
 #: editor/AnnotationsToolBarContents.qml:151
 #, kde-format
 msgctxt "@action:intoolbar ellipse tool"
 msgid "Ellipse"
-msgstr ""
+msgstr "Elipse"
 
 #: editor/AnnotationsToolBarContents.qml:159
 #, kde-format
 msgctxt "@action:intoolbar pixelate tool"
 msgid "Pixelate"
-msgstr ""
+msgstr "Pikselēt"
 
 #: editor/AnnotationsToolBarContents.qml:167
 #, kde-format
 msgctxt "@action:intoolbar blur tool"
 msgid "Blur"
-msgstr ""
+msgstr "Aizmiglot"
 
 #: editor/AnnotationsToolBarContents.qml:175
 #, kde-format
 msgctxt "@action:intoolbar text tool"
 msgid "Text"
-msgstr ""
+msgstr "Teksts"
 
 #: editor/AnnotationsToolBarContents.qml:182
 #, kde-format
 msgctxt "@action:intoolbar number stamp tool"
 msgid "Number"
-msgstr ""
+msgstr "Numurs"
 
 #: editor/ConfirmDiscardingChanges.qml:17
-#, fuzzy, kde-format
-#| msgid "Discard changes"
+#, kde-format
 msgctxt "@title"
 msgid "Unsaved Changes"
-msgstr "Noraidīt izmaiņas"
+msgstr "Nesaglabātas izmaiņas"
 
 #: editor/ConfirmDiscardingChanges.qml:18
 #, kde-kuit-format
@@ -406,25 +400,24 @@ msgid ""
 "The image <filename>%1</filename> has been modified. Do you want to save "
 "your changes or discard them?"
 msgstr ""
+"Attēls <filename>%1</filename> ir mainīts. Vai vēlaties saglabāt izmaiņas "
+"vai tās atmest?"
 
 #: editor/EditorView.qml:42
 #, kde-kuit-format
 msgctxt "@title"
 msgid "Edit <filename>%1</filename>"
-msgstr ""
+msgstr "Rediģēt <filename>%1</filename>"
 
 #: editor/EditorView.qml:52 editor/EditorView.qml:1052
-#, fuzzy, kde-format
-#| msgid ""
-#| "Unable to save file. Check if you have the correct permission to edit "
-#| "this file."
+#, kde-format
 msgctxt "@label"
 msgid ""
 "Unable to save file. Check if you have the correct permissions to save this "
 "file."
 msgstr ""
-"Nevar saglabāt datni. Pārbaudiet, vai jums ir nepieciešamās atļaujas datnes "
-"rediģēšanai."
+"Nevar saglabāt datni. Pārbaudiet, vai jums ir nepieciešamās atļaujas šīs "
+"datnes saglabāšanai."
 
 #: editor/EditorView.qml:322
 #, kde-format
@@ -433,143 +426,133 @@ msgid "Resize"
 msgstr "Mainīt izmēru"
 
 #: editor/EditorView.qml:366
-#, fuzzy, kde-format
-#| msgctxt "@action:button Resize an image"
-#| msgid "Resize"
+#, kde-format
 msgctxt "@title:group for radio buttons to resize by type"
 msgid "Resize by:"
-msgstr "Mainīt izmēru"
+msgstr "Mainīt izmēru pēc:"
 
 #: editor/EditorView.qml:377
 #, kde-format
 msgctxt "@option:radio resize by pixels"
 msgid "Pixels"
-msgstr ""
+msgstr "Pikseļiem"
 
 #: editor/EditorView.qml:384
 #, kde-format
 msgctxt "@option:radio resize by percentage"
 msgid "Percentage"
-msgstr ""
+msgstr "Procentiem"
 
 #: editor/EditorView.qml:395
 #, kde-format
 msgctxt "@info:tooltip resize width spinbox"
 msgid "Width"
-msgstr ""
+msgstr "Platums"
 
 #: editor/EditorView.qml:447
 #, kde-format
 msgctxt "@info:tooltip resize height spinbox"
 msgid "Height"
-msgstr ""
+msgstr "Augstums"
 
 #: editor/EditorView.qml:468
 #, kde-format
 msgctxt "@option:check"
 msgid "Keep aspect ratio"
-msgstr ""
+msgstr "Saglabāt malu attiecību"
 
 #: editor/EditorView.qml:472
 #, kde-format
 msgctxt "@info"
 msgid "Original file size: %1"
-msgstr ""
+msgstr "Sākotnējais datnes izmērs: %1"
 
 #: editor/EditorView.qml:500
 #, kde-format
 msgctxt "@info"
 msgid "Estimated file size: %1"
-msgstr ""
+msgstr "Paredzamais datnes izmērs: %1"
 
 #: editor/EditorView.qml:507
 #, kde-format
 msgctxt "@action:button reset size spinboxes"
 msgid "Reset"
-msgstr ""
+msgstr "Atiestatīt"
 
 #: editor/EditorView.qml:518
-#, fuzzy, kde-format
-#| msgctxt "@action:button Resize an image"
-#| msgid "Resize"
+#, kde-format
 msgctxt "@action:button apply resize to image"
 msgid "Resize"
 msgstr "Mainīt izmēru"
 
 #: editor/EditorView.qml:568
-#, fuzzy, kde-format
-#| msgctxt "@action:button Rotate an image to the left"
-#| msgid "Rotate left"
+#, kde-format
 msgctxt "@action:button Rotate an image"
 msgid "Rotate"
-msgstr "Pagriezt pa kreisi"
+msgstr "Pagriezt"
 
 #: editor/EditorView.qml:593
-#, fuzzy, kde-format
-#| msgctxt "@action:button Mirror an image vertically"
-#| msgid "Flip"
+#, kde-format
 msgctxt "@action:button Flip/mirror an image"
 msgid "Flip"
-msgstr "Apvērst"
+msgstr "Apmest"
 
 #: editor/EditorView.qml:621
 #, kde-format
 msgctxt "@action:button Adjust the colors of an image"
 msgid "Adjust Colors"
-msgstr ""
+msgstr "Pielāgot krāsas"
 
 #: editor/EditorView.qml:685
 #, kde-format
 msgctxt "@label:slider"
 msgid "Brightness:"
-msgstr ""
+msgstr "Spilgtums:"
 
 #: editor/EditorView.qml:735
 #, kde-format
 msgctxt "@info:tooltip color brightness spinbox"
 msgid "Brightness"
-msgstr ""
+msgstr "Spilgtums"
 
 #: editor/EditorView.qml:766
 #, kde-format
 msgctxt "@label:slider"
 msgid "Contrast:"
-msgstr ""
+msgstr "Kontrasts:"
 
 #: editor/EditorView.qml:814
 #, kde-format
 msgctxt "@info:tooltip color contrast spinbox"
 msgid "Contrast"
-msgstr ""
+msgstr "Kontrasts"
 
 #: editor/EditorView.qml:835
 #, kde-format
 msgctxt "@label:slider"
 msgid "Gamma:"
-msgstr ""
+msgstr "Gamma:"
 
 #: editor/EditorView.qml:887
 #, kde-format
 msgctxt "@info:tooltip color gamma spinbox"
 msgid "Gamma"
-msgstr ""
+msgstr "Gamma"
 
 #: editor/EditorView.qml:913
 #, kde-format
 msgctxt "@action:button reset color adjustment controls"
 msgid "Reset"
-msgstr ""
+msgstr "Atiestatīt"
 
 #: editor/EditorView.qml:920
 #, kde-format
 msgctxt "@action:button apply color adjustment to image"
 msgid "Apply"
-msgstr ""
+msgstr "Lietot"
 
 #: editor/EditorView.qml:950
-#, fuzzy, kde-format
-#| msgctxt "@action:button Undo modification"
-#| msgid "Undo"
+#, kde-format
 msgctxt "@action:button"
 msgid "Undo"
 msgstr "Atsaukt"
@@ -578,7 +561,7 @@ msgstr "Atsaukt"
 #, kde-format
 msgctxt "@action:button"
 msgid "Redo"
-msgstr ""
+msgstr "Atkārtot"
 
 #: editor/EditorView.qml:972
 #, kde-format
@@ -587,8 +570,7 @@ msgid "Save"
 msgstr "Saglabāt"
 
 #: editor/EditorView.qml:980
-#, fuzzy, kde-format
-#| msgid "Save As"
+#, kde-format
 msgctxt "@action:button Save As image modification"
 msgid "Save As"
 msgstr "Saglabāt kā"
@@ -597,14 +579,13 @@ msgstr "Saglabāt kā"
 #, kde-format
 msgctxt "@label"
 msgid "Zoom:"
-msgstr ""
+msgstr "Tālummaiņa:"
 
 #: editor/EditorView.qml:1125
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Image Zoom"
-msgstr "Attēli"
+msgstr "Attēla tālummaiņa"
 
 #: editor/ImageView.qml:197
 #, kde-format
@@ -614,12 +595,15 @@ msgid ""
 "Double click the selection to accept and crop.\n"
 "Right click to clear the selection."
 msgstr ""
+"Noklikšķiniet un velciet, lai atlasītu apgabalu.\n"
+"Divreiz noklikšķiniet uz atlases, lai to pieņemtu un apgrieztu.\n"
+"Noklikšķiniet ar labo pogu, lai notīrītu atlasi."
 
 #: exiv2extractor.cpp:71 qml/PlacesPage.qml:22
 #, kde-format
 msgctxt "@title:group"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: exiv2extractor.cpp:73
 #, kde-format
@@ -714,20 +698,16 @@ msgid "Comment"
 msgstr "Komentārs"
 
 #: main.cpp:71
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title"
-#| msgid "<application>Photos</application>"
+#, kde-kuit-format
 msgctxt "@title"
 msgid "<application>Koko</application>"
-msgstr "<application>Fotogrāfijas</application>"
+msgstr "<application>Koko</application>"
 
 #: main.cpp:73
-#, fuzzy, kde-kuit-format
-#| msgctxt "@title"
-#| msgid "Photos is an image viewer for your image collection."
+#, kde-kuit-format
 msgctxt "@title"
 msgid "Koko is an image viewer for your image collection."
-msgstr "Fotogrāfijas ir attēlu skatītājs attēlu kolekcijai."
+msgstr "„Koko“ ir attēlu skatītājs jūsu attēlu kolekcijai."
 
 #: main.cpp:75
 #, kde-kuit-format
@@ -782,7 +762,7 @@ msgstr "Mikel Johnson"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Oliver Beard"
-msgstr ""
+msgstr "Oliver Beard"
 
 #: main.cpp:106
 #, kde-format
@@ -795,18 +775,16 @@ msgid "path of image you want to open"
 msgstr "ceļš uz atveramo attēlu"
 
 #: models/galleryallimagesmodel.cpp:23
-#, fuzzy, kde-format
-#| msgid "Select All"
+#, kde-format
 msgctxt "@title"
 msgid "All media"
-msgstr "Atlasīt visu"
+msgstr "Visa multivide"
 
 #: models/galleryfavoritesmodel.cpp:23
-#, fuzzy, kde-format
-#| msgid "Favorites"
+#, kde-format
 msgctxt "@title"
 msgid "Favorites"
-msgstr "Iecienītākās"
+msgstr "Izlase"
 
 #: models/galleryfoldermodel.cpp:64
 #, kde-format
@@ -819,37 +797,27 @@ msgid "Home"
 msgstr "Mājas"
 
 #: models/galleryfoldermodel.cpp:73
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation entry in sidebar"
-#| msgid "Trash"
+#, kde-format
 msgid "Trash"
 msgstr "Atkritne"
 
 #: models/galleryfoldermodel.cpp:77
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation entry in sidebar"
-#| msgid "Network"
+#, kde-format
 msgid "Network"
 msgstr "Tīkls"
 
 #: models/gallerylocationmodel.cpp:56 models/gallerylocationmodel.cpp:191
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation entry in sidebar"
-#| msgid "Countries"
+#, kde-format
 msgid "Countries"
 msgstr "Valstis"
 
 #: models/gallerylocationmodel.cpp:58 models/gallerylocationmodel.cpp:192
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation entry in sidebar"
-#| msgid "States"
+#, kde-format
 msgid "States"
 msgstr "Štati"
 
 #: models/gallerylocationmodel.cpp:60 models/gallerylocationmodel.cpp:193
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation entry in sidebar"
-#| msgid "Cities"
+#, kde-format
 msgid "Cities"
 msgstr "Pilsētas"
 
@@ -859,11 +827,10 @@ msgid "Locations"
 msgstr "Atrašanās vietas"
 
 #: models/galleryopenmodel.cpp:134
-#, fuzzy, kde-format
-#| msgid "Select All"
+#, kde-format
 msgctxt "@title"
 msgid "Selected Files"
-msgstr "Atlasīt visu"
+msgstr "Atlasītās datnes"
 
 #: models/gallerytagsmodel.cpp:37 qml/PlacesPage.qml:155 qml/Sidebar.qml:329
 #, kde-format
@@ -871,46 +838,35 @@ msgid "Tags"
 msgstr "Birkas"
 
 #: models/gallerytimemodel.cpp:58 models/gallerytimemodel.cpp:195
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation entry in sidebar"
-#| msgid "Years"
+#, kde-format
 msgid "Years"
 msgstr "Gadi"
 
 #: models/gallerytimemodel.cpp:60 models/gallerytimemodel.cpp:196
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation entry in sidebar"
-#| msgid "Months"
+#, kde-format
 msgid "Months"
 msgstr "Mēneši"
 
 #: models/gallerytimemodel.cpp:62 models/gallerytimemodel.cpp:197
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation entry in sidebar"
-#| msgid "Weeks"
+#, kde-format
 msgid "Weeks"
 msgstr "Nedēļas"
 
 #: models/gallerytimemodel.cpp:64 models/gallerytimemodel.cpp:198
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation entry in sidebar"
-#| msgid "Days"
+#, kde-format
 msgid "Days"
 msgstr "Dienas"
 
 #: models/gallerytimemodel.cpp:78
-#, fuzzy, kde-format
-#| msgid "Time"
+#, kde-format
 msgid "Times"
 msgstr "Laiks"
 
 #: navigationactions.cpp:24
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to videos"
+#, kde-format
 msgctxt "Navigation buttons actions group"
 msgid "Navigation"
-msgstr "Iet uz video"
+msgstr "Navigācija"
 
 #: navigationactions.cpp:52
 #, kde-format
@@ -925,12 +881,10 @@ msgid "Navigate to videos"
 msgstr "Iet uz video"
 
 #: navigationactions.cpp:59
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to videos"
+#, kde-format
 msgctxt "@action:button Navigation button"
 msgid "Navigate to all media"
-msgstr "Iet uz video"
+msgstr "Iet uz visu multividi"
 
 #: navigationactions.cpp:60
 #, kde-format
@@ -951,60 +905,46 @@ msgid "Navigate to the remote folders"
 msgstr "Iet uz attālajām mapēm"
 
 #: navigationactions.cpp:74
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to pictures sorted by countries"
+#, kde-format
 msgctxt "@action:button Navigation button"
 msgid "Navigate to pictures grouped by country"
-msgstr "Iet uz attēliem, kas kārtoti pēc valstīm"
+msgstr "Iet uz attēliem, kas grupēti pēc valstīm"
 
 #: navigationactions.cpp:79
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to pictures sorted by states"
+#, kde-format
 msgctxt "@action:button Navigation button, state as in country subdivision"
 msgid "Navigate to pictures grouped by state"
-msgstr "Iet uz attēliem, kas kārtoti pēc štatiem"
+msgstr "Iet uz attēliem, kas grupēti pēc štatiem"
 
 #: navigationactions.cpp:84
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to pictures sorted by cities"
+#, kde-format
 msgctxt "@action:button Navigation button"
 msgid "Navigate to pictures grouped by cities"
-msgstr "Iet uz attēliem, kas kārtoti pēc pilsētām"
+msgstr "Iet uz attēliem, kas grupēti pēc pilsētām"
 
 #: navigationactions.cpp:89
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to pictures sorted by years"
+#, kde-format
 msgctxt "@action:button Navigation button"
 msgid "Navigate to pictures grouped by year"
-msgstr "Iet uz attēliem, kas kārtoti pēc gadiem"
+msgstr "Iet uz attēliem, kas grupēti pēc gadiem"
 
 #: navigationactions.cpp:94
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to pictures sorted by months"
+#, kde-format
 msgctxt "@action:button Navigation button"
 msgid "Navigate to pictures grouped by month"
-msgstr "Iet uz attēliem, kas kārtoti pēc mēnešiem"
+msgstr "Iet uz attēliem, kas grupēti pēc mēnešiem"
 
 #: navigationactions.cpp:99
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to pictures sorted by weeks"
+#, kde-format
 msgctxt "@action:button Navigation button"
 msgid "Navigate to pictures grouped by week"
-msgstr "Iet uz attēliem, kas kārtoti pēc nedēļām"
+msgstr "Iet uz attēliem, kas grupēti pēc nedēļām"
 
 #: navigationactions.cpp:104
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to pictures sorted by days"
+#, kde-format
 msgctxt "@action:button Navigation button"
 msgid "Navigate to pictures grouped by day"
-msgstr "Iet uz attēliem, kas kārtoti pēc dienām"
+msgstr "Iet uz attēliem, kas grupēti pēc dienām"
 
 #: notificationmanager.cpp:16
 #, kde-format
@@ -1014,64 +954,58 @@ msgstr "Kopīgošana neizdevās"
 #: notificationmanager.cpp:22
 #, kde-format
 msgid "Shared url for image is <a href='%1'>%1</a>"
-msgstr "Kopīgotā attēla adrese ir <a href=\"%1\">%1</a>"
+msgstr "Kopīgotā attēla adrese ir <a href='%1'>%1</a>"
 
 #: qml/ActionCollection.qml:20
 #, kde-format
 msgctxt "Actions category"
 msgid "Gallery"
-msgstr ""
+msgstr "Galerija"
 
 #: qml/ActionCollection.qml:24
-#, fuzzy, kde-format
-#| msgid "Select All"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Select all media"
-msgstr "Atlasīt visu"
+msgstr "Atlasīt visu multividi"
 
 #: qml/ActionCollection.qml:29
-#, fuzzy, kde-format
-#| msgid "Deselect All"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Deselect all media"
-msgstr "Noņemt visu atlasi"
+msgstr "Noņemt atlasi visai multividei"
 
 #: qml/ActionCollection.qml:34
-#, fuzzy, kde-format
-#| msgid "Delete Selection"
+#, kde-format
 msgctxt "@action:button"
 msgid "Invert Selection"
-msgstr "Dzēst atlasīto"
+msgstr "Invertēt atlasi"
 
 #: qml/ActionCollection.qml:35
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Share the selected media"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Invert the selected media"
-msgstr "Kopīgot atlasīto multividi"
+msgstr "Invertēt multivides atlasi"
 
 #: qml/ActionCollection.qml:40
 #, kde-format
 msgctxt "@action:intoolbar"
 msgid "Show File Names"
-msgstr ""
+msgstr "Rādīt datņu nosaukumus"
 
 #: qml/ActionCollection.qml:41
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Toggle the visibility of file names"
-msgstr ""
+msgstr "Pārslēgt datņu nosaukumu redzamību"
 
 #: qml/ActionCollection.qml:48
 #, kde-format
 msgctxt "Actions category"
 msgid "Media View"
-msgstr ""
+msgstr "Multivides skats"
 
 #: qml/ActionCollection.qml:53
-#, fuzzy, kde-format
-#| msgid "Edit"
+#, kde-format
 msgctxt "@action:intoolbar Edit an image"
 msgid "Edit"
 msgstr "Rediģēt"
@@ -1083,25 +1017,19 @@ msgid "Edit this image"
 msgstr "Rediģēt šo attēlu"
 
 #: qml/ActionCollection.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "Share"
+#, kde-format
 msgctxt "@action:intoolbar Share an image/video"
 msgid "Share"
 msgstr "Kopīgot"
 
 #: qml/ActionCollection.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Show information about an image/video"
-#| msgid "&Info"
+#, kde-format
 msgctxt "@action:intoolbar Show information about an image/video"
 msgid "Info"
-msgstr "&Informācija"
+msgstr "Informācija"
 
 #: qml/ActionCollection.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Slideshow"
+#, kde-format
 msgctxt "@action:intoolbar Start a slideshow"
 msgid "Slideshow"
 msgstr "Slīdrāde"
@@ -1113,21 +1041,16 @@ msgid "Start slideshow"
 msgstr "Sākt slīdrādi"
 
 #: qml/ActionCollection.qml:78
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:intoolbar Toggle visibility of toolbars and other UI elements"
-#| msgid "Show &Controls"
+#, kde-format
 msgctxt "@action:intoolbar Toggle visibility of toolbars and other UI elements"
 msgid "Show Controls"
-msgstr "Rādīt &visas vadīklas"
+msgstr "Rādīt vadīklas"
 
 #: qml/ActionCollection.qml:83
-#, fuzzy, kde-format
-#| msgctxt "@action:intoolbar Toggle visibility of toolbar"
-#| msgid "Show &Thumbnail Toolbar"
+#, kde-format
 msgctxt "@action:intoolbar Toggle visibility of toolbar"
 msgid "Show Thumbnail Toolbar"
-msgstr "Rādīt &sīktēlu rīkjoslu"
+msgstr "Rādīt sīktēlu rīkjoslu"
 
 #: qml/ActionCollection.qml:84
 #, kde-format
@@ -1145,44 +1068,37 @@ msgstr "Slēpt sīktēlu rīkjoslu"
 #, kde-format
 msgctxt "@action:button Play or pause video"
 msgid "Play/Pause Video"
-msgstr ""
+msgstr "Atskaņot/pauzēt video"
 
 #: qml/ActionCollection.qml:102 qml/mediaview/MediaViewPage.qml:782
-#, fuzzy, kde-format
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous image"
 msgstr "Iepriekšējais attēls"
 
 #: qml/ActionCollection.qml:103
-#, fuzzy, kde-format
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the previous image"
-msgstr "Iepriekšējais attēls"
+msgstr "Rādīt iepriekšējo attēlu"
 
 #: qml/ActionCollection.qml:109 qml/mediaview/MediaViewPage.qml:783
-#, fuzzy, kde-format
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next image"
 msgstr "Nākamais attēls"
 
 #: qml/ActionCollection.qml:110
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Share this image"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Show the next image"
-msgstr "Kopīgot šo attēlu"
+msgstr "Rādīt nākamo attēlu"
 
 #: qml/ActionCollection.qml:117
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "File Size"
+#, kde-format
 msgctxt "Actions category"
 msgid "File"
-msgstr "Datnes izmērs"
+msgstr "Datne"
 
 #: qml/ActionCollection.qml:122
 #, kde-format
@@ -1191,8 +1107,7 @@ msgid "Favorite"
 msgstr "Pievienot izlasei"
 
 #: qml/ActionCollection.qml:131
-#, fuzzy, kde-format
-#| msgid "Open Containing Folder"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Containing Folder"
 msgstr "Atvērt saturošo mapi"
@@ -1201,48 +1116,40 @@ msgstr "Atvērt saturošo mapi"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Open With…"
-msgstr ""
+msgstr "&Atvērt ar…"
 
 #: qml/ActionCollection.qml:147
-#, fuzzy, kde-format
-#| msgctxt "@action:incontextmenu"
-#| msgid "Copy Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Location"
-msgstr "Kopēt vietu"
+msgstr "Kopēt atrašanās vietu"
 
 #: qml/ActionCollection.qml:167
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Properties"
-msgstr ""
+msgstr "Īpašī&bas"
 
 #: qml/ActionCollection.qml:175
 #, kde-format
 msgctxt "Actions category"
 msgid "Edit mode actions"
-msgstr ""
+msgstr "Rediģēšanas režīma darbības"
 
 #: qml/ActionCollection.qml:179
-#, fuzzy, kde-format
-#| msgctxt "@action:button Crop an image"
-#| msgid "Crop"
+#, kde-format
 msgctxt "@action:intoolbar crop image tool"
 msgid "Crop"
 msgstr "Apgriezt"
 
 #: qml/ActionCollection.qml:185
-#, fuzzy, kde-format
-#| msgctxt "@action:button Rotate an image to the left"
-#| msgid "Rotate left"
+#, kde-format
 msgctxt "@action:button Rotate an image to the left"
 msgid "Rotate Left"
 msgstr "Pagriezt pa kreisi"
 
 #: qml/ActionCollection.qml:191
-#, fuzzy, kde-format
-#| msgctxt "@action:button Rotate an image to the right"
-#| msgid "Rotate right"
+#, kde-format
 msgctxt "@action:button Rotate an image to the right"
 msgid "Rotate Right"
 msgstr "Pagriezt pa labi"
@@ -1251,13 +1158,13 @@ msgstr "Pagriezt pa labi"
 #, kde-format
 msgctxt "@action:button Flip/mirror an image horizontally"
 msgid "Flip Horizontally"
-msgstr ""
+msgstr "Apmest horizontāli"
 
 #: qml/ActionCollection.qml:203
 #, kde-format
 msgctxt "@action:button Flip/mirror an image vertically"
 msgid "Flip Vertically"
-msgstr ""
+msgstr "Apmest vertikāli"
 
 #: qml/BottomNavBar.qml:50 qml/PlacesPage.qml:27 qml/Sidebar.qml:228
 #, kde-format
@@ -1286,25 +1193,21 @@ msgstr "Vietas"
 #, kde-format
 msgid "1 item"
 msgid_plural "%1 items"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 vienums"
+msgstr[1] "%1 vienumi"
+msgstr[2] "%1 vienumu"
 
 #: qml/gallery/GalleryPage.qml:178 qml/mediaview/MediaViewPage.qml:75
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to the trash"
+#, kde-format
 msgctxt "@info"
 msgid "%1 item moved to trash"
 msgid_plural "%1 items moved to trash"
-msgstr[0] "Iet uz atkritni"
-msgstr[1] "Iet uz atkritni"
-msgstr[2] "Iet uz atkritni"
+msgstr[0] "Uz atkritni pārvietots %1 vienums"
+msgstr[1] "Uz atkritni pārvietoti %1 vienumi"
+msgstr[2] "Uz atkritni pārvietots %1 vienumu"
 
 #: qml/gallery/GalleryPage.qml:180
-#, fuzzy, kde-format
-#| msgctxt "@action:button Undo modification"
-#| msgid "Undo"
+#, kde-format
 msgctxt "@action:button Undo moving items to trash"
 msgid "Undo"
 msgstr "Atsaukt"
@@ -1313,80 +1216,64 @@ msgstr "Atsaukt"
 #, kde-format
 msgctxt "@action:button Restore the selected media from the trash"
 msgid "Restore"
-msgstr ""
+msgstr "Atjaunot"
 
 #: qml/gallery/GalleryPage.qml:194
-#, fuzzy, kde-format
-#| msgid "Restore selected items from trash"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Restore the selected media to their former locations"
-msgstr "Atjaunot atlasītos vienumus no atkritnes"
+msgstr "Atjaunot atlasīto multividi tās iepriekšējās atrašanās vietās"
 
 #: qml/gallery/GalleryPage.qml:213
 #, kde-format
 msgctxt "@action:button %1 is the selected sort order, e.g. Name"
 msgid "Sort: %1"
-msgstr ""
+msgstr "Kārtot: %1"
 
 #: qml/gallery/GalleryPage.qml:219
-#, fuzzy, kde-format
-#| msgctxt "@item:intable Image file name"
-#| msgid "Name"
+#, kde-format
 msgctxt "@action:inmenu An order to sort media items"
 msgid "Name"
 msgstr "Nosaukums"
 
 #: qml/gallery/GalleryPage.qml:226
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "@action:inmenu An order to sort media items"
 msgid "Size"
-msgstr "Lielums"
+msgstr "Izmērs"
 
 #: qml/gallery/GalleryPage.qml:233
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "Date Modified"
+#, kde-format
 msgctxt "@action:inmenu An order to sort media items"
 msgid "Modified"
-msgstr "Izmainīšanas datums"
+msgstr "Izmainīts"
 
 #: qml/gallery/GalleryPage.qml:234
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "Date Modified"
+#, kde-format
 msgctxt "@info:tooltip An order to sort media items"
 msgid "Date Modified"
 msgstr "Izmainīšanas datums"
 
 #: qml/gallery/GalleryPage.qml:241
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "Date Created"
+#, kde-format
 msgctxt "@action:inmenu An order to sort media items"
 msgid "Created"
-msgstr "Izveidošanas datums"
+msgstr "Izveidots"
 
 #: qml/gallery/GalleryPage.qml:242
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "Date Created"
+#, kde-format
 msgctxt "@info:tooltip An order to sort media items"
 msgid "Date Created"
 msgstr "Izveidošanas datums"
 
 #: qml/gallery/GalleryPage.qml:249
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "Date Accessed"
+#, kde-format
 msgctxt "@action:inmenu An order to sort media items"
 msgid "Accessed"
-msgstr "Piekļuves datums"
+msgstr "Piekļūts"
 
 #: qml/gallery/GalleryPage.qml:250
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "Date Accessed"
+#, kde-format
 msgctxt "@info:tooltip An order to sort media items"
 msgid "Date Accessed"
 msgstr "Piekļuves datums"
@@ -1395,77 +1282,73 @@ msgstr "Piekļuves datums"
 #, kde-format
 msgctxt "@action:inmenu Sort media items in ascending order"
 msgid "Ascending"
-msgstr ""
+msgstr "Augoši"
 
 #: qml/gallery/GalleryPage.qml:265
 #, kde-format
 msgctxt "@action:inmenu Sort media items by name in ascending order"
 msgid "A-Z"
-msgstr ""
+msgstr "A–Z"
 
 #: qml/gallery/GalleryPage.qml:267
 #, kde-format
 msgctxt "@action:inmenu Sort media items by size in ascending order"
 msgid "Smallest First"
-msgstr ""
+msgstr "Mazākie vispirms"
 
 #: qml/gallery/GalleryPage.qml:271
 #, kde-format
 msgctxt "@action:inmenu Sort media items by date in ascending order"
 msgid "Oldest First"
-msgstr ""
+msgstr "Vecākie vispirms"
 
 #: qml/gallery/GalleryPage.qml:274
 #, kde-format
 msgctxt "@info:tooltip Sort media items in ascending order"
 msgid "Ascending"
-msgstr ""
+msgstr "Augoši"
 
 #: qml/gallery/GalleryPage.qml:285
 #, kde-format
 msgctxt "@action:inmenu Sort media items in descending order"
 msgid "Descending"
-msgstr ""
+msgstr "Dilstoši"
 
 #: qml/gallery/GalleryPage.qml:287
 #, kde-format
 msgctxt "@action:inmenu Sort media items by name in descending order"
 msgid "Z-A"
-msgstr ""
+msgstr "Z–A"
 
 #: qml/gallery/GalleryPage.qml:289
 #, kde-format
 msgctxt "@action:inmenu Sort media items by size in descending order"
 msgid "Largest First"
-msgstr ""
+msgstr "Lielākie vispirms"
 
 #: qml/gallery/GalleryPage.qml:293
 #, kde-format
 msgctxt "@action:inmenu Sort media items by date in descending order"
 msgid "Newest First"
-msgstr ""
+msgstr "Jaunākie vispirms"
 
 #: qml/gallery/GalleryPage.qml:296
 #, kde-format
 msgctxt "@info:tooltip Sort media items in descending order"
 msgid "Descending"
-msgstr ""
+msgstr "Dilstoši"
 
 #: qml/gallery/GalleryPage.qml:315
-#, fuzzy, kde-format
-#| msgctxt "@action:button Bookmarks the current folder"
-#| msgid "Bookmark Folder"
+#, kde-format
 msgctxt "@action:button Bookmark the current folder"
 msgid "Bookmark Folder"
 msgstr "Pievienot mapi grāmatzīmēm"
 
 #: qml/gallery/GalleryPage.qml:316
-#, fuzzy, kde-format
-#| msgctxt "@action:button Bookmarks the current folder"
-#| msgid "Bookmark Folder"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Bookmark the current folder"
-msgstr "Pievienot mapi grāmatzīmēm"
+msgstr "Pievienot pašreizējo mapi grāmatzīmēm"
 
 #: qml/gallery/GalleryPage.qml:355 qml/mediaview/MediaViewPage.qml:142
 #, kde-format
@@ -1489,13 +1372,12 @@ msgstr "Kopīgot atlasīto multividi"
 #, kde-format
 msgid "%1 item"
 msgid_plural "%1 items"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 vienums"
+msgstr[1] "%1 vienumi"
+msgstr[2] "%1 vienumu"
 
 #: qml/gallery/GalleryPage.qml:994
-#, fuzzy, kde-format
-#| msgid "No Media Found"
+#, kde-format
 msgid "No media found"
 msgstr "Multivide nav atrasta"
 
@@ -1504,30 +1386,30 @@ msgstr "Multivide nav atrasta"
 msgctxt "@info:status"
 msgid "%1 item selected"
 msgid_plural "%1 items selected"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Atlasīts %1 vienums"
+msgstr[1] "Atlasīti %1 vienumi"
+msgstr[2] "Atlasīts %1 vienumu"
 
 #: qml/gallery/GalleryPage.qml:1025
 #, kde-format
 msgctxt "@info:status"
 msgid "%1 item"
 msgid_plural "%1 items"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 vienums"
+msgstr[1] "%1 vienumi"
+msgstr[2] "%1 vienumu"
 
 #: qml/gallery/NavigatorComponent.qml:53
 #, kde-format
 msgctxt "@action:button"
 msgid "Back"
-msgstr ""
+msgstr "Atpakaļ"
 
 #: qml/gallery/NavigatorComponent.qml:68
 #, kde-format
 msgctxt "@action:button"
 msgid "Forward"
-msgstr ""
+msgstr "Uz priekšu"
 
 #: qml/Main.qml:81
 #, kde-format
@@ -1538,7 +1420,7 @@ msgstr "Vietas"
 #: qml/mediaview/imagedelegate/VideoPlayer.qml:197
 #, kde-format
 msgid "Seek slider"
-msgstr "Meklēšanas slīdnis"
+msgstr "Pārtīšanas slīdnis"
 
 #: qml/mediaview/imagedelegate/VideoPlayer.qml:248
 #: qml/mediaview/imagedelegate/VideoPlayer.qml:271
@@ -1567,7 +1449,7 @@ msgstr "Apklusināt"
 #: qml/mediaview/imagedelegate/VideoPlayer.qml:301
 #, kde-format
 msgid "Volume slider"
-msgstr "Skaļums slīdnis"
+msgstr "Skaļuma slīdnis"
 
 #: qml/mediaview/imagedelegate/VideoPlayer.qml:322
 #, kde-format
@@ -1602,12 +1484,10 @@ msgid "Current rating %1"
 msgstr "Pašreizējais vērtējums %1"
 
 #: qml/mediaview/InfoDrawerSidebarBase.qml:226
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "Comment"
+#, kde-format
 msgctxt "@label"
 msgid "Comment:"
-msgstr "Komentārs"
+msgstr "Komentārs:"
 
 #: qml/mediaview/InfoDrawerSidebarBase.qml:247
 #, kde-format
@@ -1619,38 +1499,37 @@ msgstr "Birkas:"
 #, kde-format
 msgctxt "@action open tag dialog"
 msgid "Add…"
-msgstr ""
+msgstr "Pievienot…"
 
 #: qml/mediaview/InfoDrawerSidebarBase.qml:304
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search for tags or write a new tag…"
-msgstr ""
+msgstr "Meklējiet birkas vai ierakstiet jaunu birku…"
 
 #: qml/mediaview/InfoDrawerSidebarBase.qml:305
-#, fuzzy, kde-format
-#| msgid "No Media Found"
+#, kde-format
 msgctxt "@info:placeholder"
 msgid "No tag found."
-msgstr "Multivide nav atrasta"
+msgstr "Neviena birka nav atrasta."
 
 #: qml/mediaview/InfoDrawerSidebarBase.qml:330
 #, kde-format
 msgctxt "@title:group"
 msgid "Create New Tag"
-msgstr ""
+msgstr "Izveidot jaunu birku"
 
 #: qml/mediaview/InfoDrawerSidebarBase.qml:330
 #, kde-format
 msgctxt "@title:group"
 msgid "Existing Tags"
-msgstr ""
+msgstr "Esošās birkas"
 
 #: qml/mediaview/InfoDrawerSidebarBase.qml:366
 #, kde-format
 msgctxt "@action close tag dialog"
 msgid "Close"
-msgstr ""
+msgstr "Aizvērt"
 
 #: qml/mediaview/InfoDrawerSidebarBase.qml:413
 #, kde-format
@@ -1671,9 +1550,7 @@ msgid "—"
 msgstr "—"
 
 #: qml/mediaview/MediaViewPage.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@action:button Undo modification"
-#| msgid "Undo"
+#, kde-format
 msgctxt "Undo moving items to trash"
 msgid "Undo"
 msgstr "Atsaukt"
@@ -1682,7 +1559,7 @@ msgstr "Atsaukt"
 #, kde-format
 msgctxt "@info"
 msgid "%1 of %2"
-msgstr ""
+msgstr "%1 no %2"
 
 #: qml/mediaview/MediaViewPage.qml:123
 #, kde-kuit-format
@@ -1691,18 +1568,20 @@ msgid ""
 "Could not save changes to <filename>%1</filename>. The edited image was kept "
 "at <filename>%2</filename>."
 msgstr ""
+"Neizdevās saglabāt izmaiņas datnē <filename>%1</filename>. Rediģētais attēls "
+"ir saglabāts kā <filename>%2</filename>."
 
 #: qml/mediaview/MediaViewPage.qml:124
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Could not save changes to <filename>%1</filename>."
-msgstr ""
+msgstr "Neizdevās saglabāt izmaiņas datnē <filename>%1</filename>."
 
 #: qml/mediaview/MediaViewPage.qml:125
 #, kde-format
 msgctxt "@action:button"
 msgid "Retry"
-msgstr ""
+msgstr "Mēģināt vēlreiz"
 
 #: qml/mediaview/MediaViewPage.qml:192
 #, kde-format
@@ -1729,11 +1608,10 @@ msgid "See information about this image"
 msgstr "Skatīt informāciju par šo attēlu"
 
 #: qml/mediaview/MediaViewPage.qml:235
-#, fuzzy, kde-format
-#| msgid "Locations"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Actions"
-msgstr "Atrašanās vietas"
+msgstr "Darbības"
 
 #: qml/mediaview/MediaViewPage.qml:386
 #, kde-format
@@ -1748,142 +1626,136 @@ msgid "Exit immersive viewing mode"
 msgstr "Iziet no iesaistošā skatīšanās režīma"
 
 #: qml/mediaview/MediaViewPage.qml:776
-#, fuzzy, kde-format
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous page"
-msgstr "Iepriekšējais attēls"
+msgstr "Iepriekšējā lappuse"
 
 #: qml/mediaview/MediaViewPage.qml:777
-#, fuzzy, kde-format
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next page"
-msgstr "Nākamais attēls"
+msgstr "Nākamā lappuse"
 
 #: qml/mediaview/MediaViewPage.qml:778
 #, kde-format
 msgctxt "@info:status"
 msgid "Page %1 of %2"
-msgstr ""
+msgstr "%1. lappuse no %2"
 
 #: qml/mediaview/MediaViewPage.qml:784
 #, kde-format
 msgctxt "@info:status"
 msgid "Image %1 of %2"
-msgstr ""
+msgstr "%1. attēls no %2"
 
 #: qml/mediaview/MediaViewPage.qml:788
-#, fuzzy, kde-format
-#| msgid "Previous image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Previous view"
-msgstr "Iepriekšējais attēls"
+msgstr "Iepriekšējais skats"
 
 #: qml/mediaview/MediaViewPage.qml:789
-#, fuzzy, kde-format
-#| msgid "Next image"
+#, kde-format
 msgctxt "@action:button"
 msgid "Next view"
-msgstr "Nākamais attēls"
+msgstr "Nākamais skats"
 
 #: qml/mediaview/MediaViewPage.qml:790
 #, kde-format
 msgctxt "@info:status"
 msgid "View %1 of %2"
-msgstr ""
+msgstr "%1. skats no %2"
 
 #: qml/mediaview/MediaViewPage.qml:1039
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "25%"
-msgstr ""
+msgstr "25%"
 
 #: qml/mediaview/MediaViewPage.qml:1040
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "50%"
-msgstr ""
+msgstr "50%"
 
 #: qml/mediaview/MediaViewPage.qml:1041
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "75%"
-msgstr ""
+msgstr "75%"
 
 #: qml/mediaview/MediaViewPage.qml:1042
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "100%"
-msgstr ""
+msgstr "100%"
 
 #: qml/mediaview/MediaViewPage.qml:1043
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "150%"
-msgstr ""
+msgstr "150%"
 
 #: qml/mediaview/MediaViewPage.qml:1044
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "200%"
-msgstr ""
+msgstr "200%"
 
 #: qml/mediaview/MediaViewPage.qml:1045
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "300%"
-msgstr ""
+msgstr "300%"
 
 #: qml/mediaview/MediaViewPage.qml:1046
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "400%"
-msgstr ""
+msgstr "400%"
 
 #: qml/mediaview/MediaViewPage.qml:1047
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "600%"
-msgstr ""
+msgstr "600%"
 
 #: qml/mediaview/MediaViewPage.qml:1048
 #, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "800%"
-msgstr ""
+msgstr "800%"
 
 #: qml/mediaview/MediaViewPage.qml:1100
-#, fuzzy, kde-format
-#| msgctxt "@item:intable %1 is image width, %2 is image height"
-#| msgid "%1x%2"
+#, kde-format
 msgctxt "@item:inlistbox zoom percent"
 msgid "%1%"
-msgstr "%1×%2"
+msgstr "%1%"
 
 #: qml/mediaview/MediaViewPage.qml:1116
 #, kde-format
 msgctxt "@action"
 msgid "Zoom Out"
-msgstr ""
+msgstr "Tālināt"
 
 #: qml/mediaview/MediaViewPage.qml:1125
 #, kde-format
 msgctxt "@action"
 msgid "Zoom In"
-msgstr ""
+msgstr "Tuvināt"
 
 #: qml/mediaview/MediaViewPage.qml:1135
 #, kde-format
 msgctxt "@action:button Fit the whole image within the view"
 msgid "Fit"
-msgstr ""
+msgstr "Ietilpināt"
 
 #: qml/mediaview/MediaViewPage.qml:1142
 #, kde-format
 msgctxt "@action:button Fill the view with the image, cropping it if necessary"
 msgid "Fill"
-msgstr ""
+msgstr "Aizpildīt"
 
 #: qml/mediaview/MediaViewPage.qml:1384 qml/Settings/GeneralConfigPage.qml:255
 #, kde-format
@@ -1927,32 +1799,29 @@ msgstr "Rādīt visas vadīklas"
 #, kde-format
 msgctxt "@action: button"
 msgid "Stop"
-msgstr ""
+msgstr "Apturēt"
 
 #: qml/mediaview/MediaViewPage.qml:1517
 #, kde-format
 msgctxt "@action: button"
 msgid "Start"
-msgstr ""
+msgstr "Sākt"
 
 #: qml/mediaview/MediaViewPage.qml:1536
 #, kde-format
 msgctxt "@label:Slideshow image changing interval"
 msgid "Interval:"
-msgstr ""
+msgstr "Intervāls:"
 
 #: qml/mediaview/MediaViewPage.qml:1549
-#, fuzzy, kde-format
-#| msgctxt "Slideshow image changing interval"
-#| msgid "1 second"
-#| msgid_plural "%1 seconds"
+#, kde-format
 msgid "seconds"
-msgstr "%1 sekunde"
+msgstr "sekundes"
 
 #: qml/mediaview/TagInput.qml:66
 #, kde-format
 msgid "Add new tag…"
-msgstr "Jauna birka..."
+msgstr "Pievienot jaunu birku…"
 
 #: qml/PlacesPage.qml:53 qml/Sidebar.qml:246
 #, kde-format
@@ -2023,76 +1892,67 @@ msgstr "Dienas"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Color scheme:"
-msgstr ""
+msgstr "Krāsu shēma:"
 
 #: qml/Settings/GeneralConfigPage.qml:17
-#, fuzzy, kde-format
-#| msgid "Thumbnails size:"
+#, kde-format
 msgctxt "@label:slider"
 msgid "Thumbnail size:"
 msgstr "Sīktēlu izmērs:"
 
 #: qml/Settings/GeneralConfigPage.qml:37
-#, fuzzy, kde-format
-#| msgid "%1 px"
+#, kde-format
 msgctxt "@info:tooltip, %1 is a size in pixels"
 msgid "%1 px"
 msgstr "%1 px"
 
 #: qml/Settings/GeneralConfigPage.qml:48
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "File Type"
+#, kde-format
 msgctxt "@title:group"
 msgid "File types"
-msgstr "Datnes tips"
+msgstr "Datņu tipi"
 
 #: qml/Settings/GeneralConfigPage.qml:56
-#, fuzzy, kde-format
-#| msgctxt "@action:button Navigation button"
-#| msgid "Navigate to videos"
+#, kde-format
 msgctxt "@option:check"
 msgid "Images and videos"
-msgstr "Iet uz video"
+msgstr "Attēli un video"
 
 #: qml/Settings/GeneralConfigPage.qml:69
-#, fuzzy, kde-format
-#| msgid "Images"
+#, kde-format
 msgctxt "@option:check"
 msgid "Images only"
-msgstr "Attēli"
+msgstr "Tikai attēli"
 
 #: qml/Settings/GeneralConfigPage.qml:82
 #, kde-format
 msgctxt "@title:group"
 msgid "Gallery Sorting"
-msgstr ""
+msgstr "Galerijas kārtošana"
 
 #: qml/Settings/GeneralConfigPage.qml:90
 #, kde-format
 msgctxt "@option:radio As in, sorting mode"
 msgid "Natural sorting"
-msgstr ""
+msgstr "Dabiskā kārtošana"
 
 #: qml/Settings/GeneralConfigPage.qml:103
 #, kde-format
 msgctxt "@option:radio As in, sorting mode"
 msgid "Alphabetical (case insensitive)"
-msgstr ""
+msgstr "Alfabētiski (reģistrnejutīgi)"
 
 #: qml/Settings/GeneralConfigPage.qml:116
 #, kde-format
 msgctxt "@option:radio As in, sorting mode"
 msgid "Alphabetical (case sensitive)"
-msgstr ""
+msgstr "Alfabētiski (reģistrjutīgi)"
 
 #: qml/Settings/GeneralConfigPage.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Image View Background"
+#, kde-format
 msgctxt "@title:group"
 msgid "Image Background"
-msgstr "Attēlu skata fons"
+msgstr "Attēla fons"
 
 #: qml/Settings/GeneralConfigPage.qml:137
 #, kde-format
@@ -2104,7 +1964,7 @@ msgstr "Melns"
 #, kde-format
 msgctxt "@option:radio As in, background color"
 msgid "Gray"
-msgstr ""
+msgstr "Pelēks"
 
 #: qml/Settings/GeneralConfigPage.qml:163
 #, kde-format
@@ -2125,32 +1985,28 @@ msgid "Theme default"
 msgstr "Motīva noklusējums"
 
 #: qml/Settings/GeneralConfigPage.qml:195
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show a checkerboard background behind transparent images"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show a checkerboard behind transparent images"
 msgstr "Aiz caurspīdīgiem attēliem rādīt rūtiņas"
 
 #: qml/Settings/GeneralConfigPage.qml:207
-#, fuzzy, kde-format
-#| msgctxt "@item:intable"
-#| msgid "Image Size"
+#, kde-format
 msgctxt "@title:group"
 msgid "Image View"
-msgstr "Attēla izmērs"
+msgstr "Attēla skats"
 
 #: qml/Settings/GeneralConfigPage.qml:212
 #, kde-format
 msgctxt "@option:check"
 msgid "Enlarge images that are smaller than the viewport"
-msgstr ""
+msgstr "Palielināt attēlus, kas ir mazāki par skatlauku"
 
 #: qml/Settings/GeneralConfigPage.qml:225
 #, kde-format
 msgctxt "@option:check"
 msgid "Remember zoom level when switching between images"
-msgstr ""
+msgstr "Pārslēdzoties starp attēliem, atcerēties tālummaiņas līmeni"
 
 #: qml/Settings/GeneralConfigPage.qml:237
 #, kde-format
@@ -2162,7 +2018,7 @@ msgstr "Slīdrāde"
 #, kde-format
 msgctxt "@action:button"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: qml/Settings/PhotosConfigurationView.qml:25
 #, kde-format
@@ -2191,7 +2047,7 @@ msgstr "&Kopīgot"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Show menu"
-msgstr ""
+msgstr "Rādīt izvēlni"
 
 #: qml/Sidebar.qml:225
 #, kde-format
@@ -2199,43 +2055,43 @@ msgid "Folders"
 msgstr "Mapes"
 
 #: qml/Sidebar.qml:251
-#, fuzzy, kde-format
-#| msgid "Locations"
+#, kde-format
 msgid "Collections"
-msgstr "Atrašanās vietas"
+msgstr "Kolekcijas"
 
 #: qml/Sidebar.qml:259
-#, fuzzy, kde-format
-#| msgid "Select All"
+#, kde-format
 msgctxt "@action:button Navigation entry in sidebar"
 msgid "All media"
-msgstr "Atlasīt visu"
+msgstr "Visa multivide"
 
 #: qml/Sidebar.qml:359
 #, kde-format
 msgctxt "@info: button's text"
 msgid "Hide sidebar"
-msgstr ""
+msgstr "Slēpt sānu joslu"
 
 #: qml/Sidebar.qml:361
 #, kde-format
 msgctxt "@info: tooltip"
 msgid "Show sidebar"
-msgstr ""
+msgstr "Rādīt sānu joslu"
 
 #: qml/Sidebar.qml:361
 #, kde-format
 msgctxt "@info: tooltip"
 msgid "Hide sidebar"
-msgstr ""
+msgstr "Slēpt sānu joslu"
+
+#~ msgctxt "@action:button"
+#~ msgid "Keyboard Shortcuts"
+#~ msgstr "Tastatūras saīsnes"
 
 #~ msgctxt "@action:button Open settings dialog"
 #~ msgid "Settings"
 #~ msgstr "Iestatījumi"
 
 #, fuzzy
-#~| msgctxt "@action:intoolbar"
-#~| msgid "&Full Screen"
 #~ msgctxt "@action:intoolbar"
 #~ msgid "Full Screen"
 #~ msgstr "&Pilnekrāns"
@@ -2249,8 +2105,6 @@ msgstr ""
 #~ msgstr "Iziet no pilnekrāna"
 
 #, fuzzy
-#~| msgctxt "@title:group"
-#~| msgid "General"
 #~ msgid "General"
 #~ msgstr "Pamata"
 
@@ -2259,13 +2113,11 @@ msgstr ""
 #~ msgstr "Attālināti"
 
 #, fuzzy
-#~| msgid "Select All"
 #~ msgctxt "@action:button"
 #~ msgid "Select All"
 #~ msgstr "Atlasīt visu"
 
 #, fuzzy
-#~| msgid "Select All"
 #~ msgctxt "@action:button"
 #~ msgid "Select None"
 #~ msgstr "Atlasīt visu"
@@ -2298,7 +2150,6 @@ msgstr ""
 #~ msgstr "Izmērs:"
 
 #, fuzzy
-#~| msgid "Move selected items to trash"
 #~ msgctxt "@info:tooltip"
 #~ msgid "Move the selected media to the trash"
 #~ msgstr "Atlasītos vienumus pārvietot uz atkritni"
@@ -2419,7 +2270,6 @@ msgstr ""
 #~ msgstr "Video"
 
 #, fuzzy
-#~| msgid "Pinned Folders"
 #~ msgctxt "@title:group"
 #~ msgid "Pinned Folders"
 #~ msgstr "Piespraustās mapes"
